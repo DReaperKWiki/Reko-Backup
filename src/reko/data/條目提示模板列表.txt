@@ -14,7 +14,8 @@
 
 === CreateRestricted ===
 {{CreateRestricted}}
-* 出處：《[[機動戰士鋼彈OO]]》的能天使鋼彈
+{{CreateRestricted2}}
+* 出處：《[[機動戰士鋼彈OO]]》的能天使鋼彈，《鳴潮》
 * 使用時機：大致同上，預防特定條目建立用。
 * 若是條目建立後才發生筆戰，優先使用此模板作為警語。
 * 用法：<code><nowiki>{{</nowiki>[[Template:CreateRestricted|CreateRestricted]]<nowiki>}}</nowiki></code>

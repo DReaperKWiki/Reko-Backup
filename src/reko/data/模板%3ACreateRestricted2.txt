@@ -1,0 +1,12 @@
+{{Iumb
+| id = CreateRestricted2
+| bg = yellow
+| border size = 7.5px
+| border type = solid
+| border = Black
+| image = [[檔案:179596068130736 P29736771.jpg|200px]]
+| caption = '''Wiki是這樣的。使用者只需要全身心投入到寫作中，在條目裡加油添醋，奮力改寫就可以，可是管理員要考慮的事情就很多了。'''
+| message = 因涉及如下因素，管理層將特別監控此頁面。
+| comment = 此頁面容易發生破壞事件、編輯戰、或涉及[[繁中網絡名廚錄#Komica/Reko Wiki名廚|相關涉案人士]]或其分身之活動。<br>具體措施仍待決定，或有大幅更動甚至去留問題，需要使用者的格外關注。
+}}
+<noinclude>[[分類:條目提示模板]]</noinclude>

@@ -19,19 +19,38 @@
 
 == 可控角色 ==
 === 開拓者 ===
-{{Infobox
-| bodystyle = width:300px;
-| image = 
-<tabber> 
-|-| 
-星（同諧）=[[檔案:Character Trailblazer (F) Harmony Portrait.png|250px]]
-|-| 
-穹（同諧）=[[檔案:Character Trailblazer (M) Harmony Portrait.png|250px]]
-</tabber>
-}}
-* CV（穹）：秦且歌/[[榎木淳彌]]/Caleb Yen<br>CV（星）：陳婷婷/[[石川由依]]/Rachael Chau
+{| align="center" border="1"
+|-
+|
+<gallery widths="250px" heights="250px">
+檔案:開拓者（星）.png|星
+檔案:開拓者（穹）.png|穹
+</gallery>
+<gallery widths="250px" heights="250px">
+檔案:Character Trailblazer (F) Harmony Portrait.png|星（同諧）
+檔案:Character Trailblazer (M) Harmony Portrait.png|穹（同諧）
+</gallery>
+<gallery widths="250px" heights="250px">
+檔案:Character Trailblazer (F) Preservation Portrait.png|星（存護）
+檔案:Character Trailblazer (M) Preservation Portrait.png|穹（存護）
+</gallery>
+<gallery widths="250px" heights="250px">
+檔案:Character Trailblazer (F) Destruction Portrait.png|星（毀滅）
+檔案:Character Trailblazer (M) Destruction Portrait.png|穹（毀滅）
+</gallery>
+<gallery widths="250px" heights="250px">
+檔案:Character Trailblazer (F) Remembrance Portrait.png|星（記憶）
+檔案:Character Trailblazer (M) Remembrance Portrait.png|穹（記憶）
+</gallery>
+<gallery widths="250px" heights="250px">
+檔案:Character Trailblazer (F) Elation Portrait.png|星（歡愉）
+檔案:Character Trailblazer (M) Elation Portrait.png|穹（歡愉）
+</gallery>
+|}
 
-* '''命途：'''毀滅/存護/同諧/記憶；'''屬性：'''{{color|gray||'''物理}}/{{color|red||火}}/{{color|orange||虛數}}'''/{{color|1=#2D96D2|3='''冰'''}}'''
+* CV（穹）：秦且歌 / [[榎木淳彌]] / Caleb Yen<br>CV（星）：陳婷婷 / [[石川由依]] / Rachael Chau
+
+* '''命途：'''毀滅/存護/同諧/記憶/歡愉；'''屬性：'''{{color|gray||'''物理}}/{{color|red||火}}/{{color|orange||虛數}}'''/{{color|1=#2D96D2|3='''冰'''}}'''/{{color|purple||'''雷'''}
 
 * 本作的主角
 
@@ -84,7 +103,7 @@
 仙舟服飾=[[檔案:Character March 7th (The Hunt) Portrait.png|300px]]
 </tabber>
 }}
-* CV：諾亞/[[小倉唯]]/Skyler Davenport
+* CV：諾亞 / [[小倉唯]] / Skyler Davenport
 
 * '''命途：'''存護/巡獵/記憶；'''屬性：'''{{color|1=#2D96D2|3='''冰'''}}/{{color|orange||'''虛數'''}}/{{color|1=#2D96D2|3='''冰'''}}'''
 
@@ -117,13 +136,15 @@
 *** 雖然出傷倍率低，但是有冰屬性、凍結、追加攻擊、護盾等多功能性的機制，能穩定發揮模擬宇宙的記憶、歡愉和存護祝福效果，在高難度的「寰宇蝗災」或「黃金與機械」中都可以開發體驗相當不錯的玩法。
 ** 巡獵命途的三月七定位是帶有輔助效果的副打手，其機制重點在於可用戰技向隊友拜師學藝，成為「師傅」的角色和三月七本身將得到多元的強化增幅，在各種體系隊成型之前中都能充當免費的<s>知更鳥附傷or同諧主超擊破發射器</s>萬金油。
 ** <s>人有五名，五星角有四。三月，妳不是其中之一。(3.7為止)</s>
-==== 長夜月 ====
+==== [[崩壞：星穹鐵道/登場角色一覽-翁法羅斯#長夜月（エバーナイト_/_Evernight）|SP：長夜月]] ====
+[[檔案:Character Evernight Portrait.png|200px|right]]
 * {{censored|於3.7版本中實裝<s>三月七Alter</s>過去記憶象徵長夜月，為冰屬性記憶角色}}
-* 詳見[[崩壞：星穹鐵道/登場角色一覽-翁法羅斯#長夜月（エバーナイト_/_Evernight）|條目]]介紹
+* 詳見條目介紹
+{{-}}
 
 === 丹恆 ===
 [[檔案:Character Dan Heng Portrait.png|300px|right]]
-* CV：李春胤/伊東健人/Nicholas Leung
+* CV：李春胤 / 伊東健人 / Nicholas Leung
 
 * '''命途：'''巡獵/毀滅/存護；'''屬性：'''{{color|green||'''風'''}}/{{color|orange||'''虛數}}'''/{{color|gray||'''物理'''}}
 
@@ -150,13 +171,15 @@
 ** 他接受了額頂的崢嶸角冠，並接受那罪人所立的一切功過。
 {{-}}
 
-==== SP：丹恒•騰荒 ====
+==== [[崩壞：星穹鐵道/登場角色一覽-翁法羅斯#丹恆•騰荒（タン・ヘン・テンファン/Dan_Heng・Permansor_Terrae）|SP：丹恒•騰荒]] ====
+[[檔案:Character Dan Heng Permansor Terrae Splash Art.png|300px|right]]
 * 丹恆受困翁法羅斯輪迴之後、承接大地權柄的形態
-* 詳見[[崩壞：星穹鐵道/登場角色一覽-翁法羅斯#丹恆•騰荒（タン・ヘン・テンファン/Dan_Heng・Permansor_Terrae）|條目]]介紹
+* 詳見條目介紹
+{{-}}
 
 === 姬子 ===
 [[檔案:Character Himeko Portrait.png|300px|right]]
-* CV：林簌/[[田中理惠]]/Cia Court
+* CV：林簌 / [[田中理惠]] / Cia Court
 * '''命途：'''智識；'''屬性：'''{{color|red||'''火'''}}
 
 * 富有冒險精神的科學家，可靠的大人組一號，當前星穹列車的領航員以及實質上的領袖和代表。
@@ -172,11 +195,12 @@
 ** <s>人有五名，虛數屬性有四。姬子，妳不是其中之一。</s>
 
 * 對應《崩壞3rd》姬子的星鐵宇宙版同位體。
+==== SP：姬子•啓行 ====
 {{-}}
 
 === 瓦爾特•楊 ===
 [[檔案:Character Welt Portrait.png|300px|right]]
-* CV：彭博/[[細谷佳正]]/Corey Landis
+* CV：彭博 / [[細谷佳正]] / Corey Landis
 * '''命途：'''虛無；'''屬性：'''{{color|orange||'''虛數'''}}
 
 * 列車組的智囊，擁有豐富經歷的老前輩，可靠的大人組二號。原名約阿希姆•諾基安維塔寧，無論被擊倒多少次都會<s>楊臥起坐</s>重新站起來，繼承了「世界」之名的男人。
@@ -192,12 +216,15 @@
 * 遊戲中是常駐的五星虛數屬性虛無角色，戰技和終結技可對敵方造成減速、禁錮和行動延後等控制效果，以此大幅降低對方出手頻率。
 {{-}}
 
-=== 星期日 ===
+=== [[崩壞：星穹鐵道/登場角色一覽-匹諾康尼#星期日（Sunday）|星期日]] ===
+[[檔案:Character Sunday Portrait.png|300px|right]]
 * 匹諾康尼篇登場的角色，於2026年4.4版本以後正式上車<s>，也是作為諧星的開始</s>
+* 詳見條目介紹
+{{-}}
 
 == 劇情角色 ==
 === 帕姆 ===
-* CV：蔣麗/長澤美樹/Christine Sposato
+* CV：蔣麗 / 長澤美樹 / Christine Sposato
 
 * 星穹列車的列車長，短小可愛的謎之兔型生物，列車組乃至全《星鐵》宇宙的吉祥物。沒人知道它到底什麼時後出現的，但它就一直在車上見證著列車的乘客更替。
 
@@ -207,6 +234,8 @@
 
 * 本遊戲的抽卡演出也是由帕姆來負責<s>歐非命運見證者</s>，抽中五星時，可愛的列車長會被列車出入口爆發的金色氣場吹飛，因此臉黑的開拓者也被戲稱是帕姆守護者。
 
+* 與停云的中文CV都是蔣麗（小N），由於兩者聲域相差極大而令玩家感慨。
+** <s>一會兒是可愛吉祥物，一會兒是能讓玩家集體化身紂王的妖媚狐人，聲優真是神奇的職業</s>
 == 備註 ==
 <references/>
  
