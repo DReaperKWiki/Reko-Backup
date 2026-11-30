@@ -12,15 +12,15 @@
 *** 後來「跳舞機」這一名詞也開始泛用至其他跳舞類音樂遊戲（包含街機、家用機）
 
 ==基本玩法==
-* 音符和判定框分別以⬅️⬇️⬆️➡️四個箭頭表示，只要音符與判定框重合就得馬上踏下相對應的踏板
+* 遊戲判定點以⬅️⬇️⬆️➡️四個箭頭表示，只要作為音符的箭頭與判定框重合就得馬上踏下相對應的踏板
 ** 判定以踩中時機分別為MARVELOUS!!!、PERFECT!!!、GREAT!!、GOOD、BOO/ALMOST、MISS
-*** 只要有連續以GREAT以上踩中音符就會算COMBO，反之GOOD以下就會中斷（2013版開始放寬至GOOD也會計算）
+*** 只要有連續以GREAT以上踩中箭頭就會算COMBO，反之GOOD以下就會中斷（2013版開始放寬至GOOD也會計算）
 *** 2013開始則是將BOO/ALMOST與MISS統合
-** 除了單踏以外，有時音符也會同時出現兩個，此時需同時踩兩個相對應的踏板
-*** 除了MAX～EXTREME的雙踏音符計算為2COMBOS以外其他代數皆計算為1COMBO
-*** SOLO因為有6鍵的關係（亦因為踏板設計而可達成'''4踏'''），變成1個音符計算1COMBO並分開判定
-** MAX開始導入FREEZE長踏音符，必須完整踩住才算O.K，反之太早放開一下子（約半秒左右）會判定為N.G
-*** FREEZE在判定為GOOD和BOO/ALMOST也會算在內
+** 除了單踏以外，有時箭頭也會同時出現兩個，此時需同時踩兩個相對應的踏板
+*** 除了MAX～EXTREME的雙踏箭頭計算為2COMBOS以外其他代數皆計算為1COMBO
+*** SOLO因為有6鍵的關係（亦因為踏板設計而可達成'''4踏'''），變成1個箭頭計算1COMBO並分開判定
+** MAX開始導入FREEZE長踏箭頭，必須完整踩住才算O.K，反之太早放開一下子（約半秒左右）會判定為N.G
+*** FREEZE在判定為GOOD和BOO/ALMOST也會算在內，但會斷COMBO（2013開始放寬為GOOD也不會斷），FREEZE箭頭N.G雖然不算斷COMBO但之後不會算FULL COMBO
 ** 玩家的能量條會視判定作增減，基本上判定為GREAT以上就會增加能量，反之BOO以下會扣減，GOOD則不變（2013版放寬至GOOD判定也能增加能量）
 *** 除了簡單模式以外，任何模式只要能量條歸零就直接關門GAME OVER（後續代數也會以E評價來顯示）
 *** 而後的作品進入EXTRA STAGE時，能量條會變成4 LIFE，此時GOOD判定以下會強制扣能量，無法回復；One More Extra Stage/Encore Extra Stage則是只有1能量的RISKY，GOOD判定以下直接關門
@@ -53,7 +53,7 @@
 |Dance Dance Revolution
 |1998年9月26日（無印）<br>1998年11月18日（IR版）<br>1999年8月（北美版、亞洲版）
 |9（無印）<br>11（IR版）<br>13+1（北美版、亞洲版）
-|最初作，一切的開端<br>為擴大音樂遊戲市場的受眾，本作為版權曲多於原創歌曲的一代<ref>無印版本的原創曲只有PARANOiA一首，後來的IR版新增MAKE IT BETTER和TRIP MACHINE，後來的亞版和北美版則再先行追加AM-3P、BRILLIANT 2U、PUT YOUR FAITH IN ME、PUT YOUR FAITH IN ME (Jazz Groov)、BRILLIANT 2U (Orchestra-Groov)以及MAKE IT BETTER (So-REAL Mix)</ref><br>本作譜面難度選擇須在難度選擇畫面輸入密技<ref>ANOTHER譜面：⬆️⬆️⬇️⬇️⬆️⬆️⬇️⬇️；MANIAC譜面：⬅️⬅️➡️➡️⬅️⬅️➡️➡️</ref><br>分為無印版和IR版（網路排名版），兩者之間有極大差異：<br>無印沒有MANIAC譜面，IR版才追加<br>無印版無論有沒有踩中音符皆沒有判定特效，IR版才追加<br>此外因為版權問題，後來的北美版和亞洲版的收錄歌曲會有一些差異<ref>最主要在版全曲方面：北美版獨家先行收錄BOOM BOOM DOLLAR，亞版則是維持收錄STRICTLY BUSINESS</ref><br>本作到2ndMIX的跳舞娃娃的選擇方式為投幣後先踩住⬅️或➡️踏板或是按住⬅️或➡️選擇鍵再按開始鍵即可<br>而後有移植至PS，除了系統沿用IR版以外，並新增ARRANGE模式：除了上述的判定以外，多了一個只要踩空就會出現的OUCH判定，該判定也會扣能量和斷COMBO
+|最初作，一切的開端<br>為擴大音樂遊戲市場的受眾，本作為版權曲多於原創歌曲的一代<ref>無印版本的原創曲只有PARANOiA一首，後來的IR版新增MAKE IT BETTER和TRIP MACHINE，後來的亞版和北美版則再先行追加AM-3P、BRILLIANT 2U、PUT YOUR FAITH IN ME、PUT YOUR FAITH IN ME (Jazz Groov)、BRILLIANT 2U (Orchestra-Groov)以及MAKE IT BETTER (So-REAL Mix)</ref><br>本作譜面難度選擇須在難度選擇畫面輸入密技<ref>ANOTHER譜面：⬆️⬆️⬇️⬇️⬆️⬆️⬇️⬇️；MANIAC譜面：⬅️⬅️➡️➡️⬅️⬅️➡️➡️</ref><br>分為無印版和IR版（網路排名版），兩者之間有極大差異：<br>無印沒有MANIAC譜面，IR版才追加<br>無印版無論有沒有踩中箭頭皆沒有判定特效，IR版才追加<br>此外因為版權問題，後來的北美版和亞洲版的收錄歌曲會有一些差異<ref>最主要在版全曲方面：北美版獨家先行收錄BOOM BOOM DOLLAR，亞版則是維持收錄STRICTLY BUSINESS</ref><br>本作到2ndMIX的跳舞娃娃的選擇方式為投幣後先踩住⬅️或➡️踏板或是按住⬅️或➡️選擇鍵再按開始鍵即可<br>而後有移植至PS，除了系統沿用IR版以外，並新增ARRANGE模式：除了上述的判定以外，多了一個只要踩空就會出現的OUCH判定，該判定也會扣能量和斷COMBO
 |-
 |Dance Dance Revolution 2ndMIX
 |1998年11月18日（無印）<br>1999年4月28日（LINK版）
@@ -78,12 +78,12 @@
 |Dance Dance Revolution Solo BASS MIX
 |1999年8月19日
 |22
-|如同其名，本次以單板6鍵為主<br>6鍵配置除了原本的⬅️⬇️⬆️➡️以外新增↖️↗️兩鍵，因此部分高難度譜面甚至也會出現3鍵或4鍵同時踏的音符<br>雖說是SOLO機，但兩台框體可聯機<br>本作首次導入多首歌曲合一的MEGAMIX歌曲，算是後來NONSTOP模式的雛形
+|如同其名，本次以單板6鍵為主<br>6鍵配置除了原本的⬅️⬇️⬆️➡️以外新增↖️↗️兩鍵，因此部分高難度譜面甚至也會出現3鍵或4鍵同時踏的箭頭<br>雖說是SOLO機，但兩台框體可聯機<br>本作首次導入多首歌曲合一的MEGAMIX歌曲，算是後來NONSTOP模式的雛形
 |-
 |Dance Dance Revolution 3rdMIX
 |1999年10月30日（無印）<br>2000年4月1日（韓版）<br>2000年6月21日（加強版）
 |72（日版、韓版）<br>65（亞洲版）<br>81（韓版第二版）<br>88（加強版）
-|本作開始主機板更換成搭載數位音源輸出版的System 573<br>播報員語音換新直至5thMix<br>唯一有顯示歌詞的一代（3rdMIX模式限定，可在遊戲途中按開始鍵關閉或開啟）<br>本作開始可直接選擇跳舞娃娃<br>3rdMIX模式只能玩當代收錄曲，不過可在標題畫面以機台上的⬅️➡️選擇鍵輸入⬅️⬅️➡️➡️切換成2ndMIX模式遊玩前兩代的歌曲（要切換回來則是輸入⬅️➡️⬅️）<br>譜面難度選擇改變+簡化：變成選曲時踏⬆️⬆️或⬇️⬇️選擇，通常可選的譜面難度變成BASIC和ANOTHER，MANIAC除了可在2ndMIX模式的選曲畫面選擇以外，3rdMIX方面必須在標題畫面用選擇鍵輸入⬅️⬅️⬅️➡️➡️➡️⬅️➡️切換成Step Step Revolution（SSR）模式才可遊玩（加強版直接統合，變成任何模式可玩MANIAC譜面）<br>首次實裝單人雙踏板的DOUBLE模式以及連續遊玩多曲的NONSTOP模式<br>獨家收錄從COUPLE變體的UNISON模式：<br>紅音符需要1P踩、藍音符需要2P踩、黃音符需1P、2P兩邊同時踩<br>加強版部分版權曲因為授權到期而刪除<br>韓版兩個版本獨家收錄韓國當地版權曲
+|本作開始主機板更換成搭載數位音源輸出版的System 573<br>播報員語音換新直至5thMix<br>唯一有顯示歌詞的一代（3rdMIX模式限定，可在遊戲途中按開始鍵關閉或開啟）<br>本作開始可直接選擇跳舞娃娃<br>3rdMIX模式只能玩當代收錄曲，不過可在標題畫面以機台上的⬅️➡️選擇鍵輸入⬅️⬅️➡️➡️切換成2ndMIX模式遊玩前兩代的歌曲（要切換回來則是輸入⬅️➡️⬅️）<br>譜面難度選擇改變+簡化：變成選曲時踏⬆️⬆️或⬇️⬇️選擇，通常可選的譜面難度變成BASIC和ANOTHER，MANIAC除了可在2ndMIX模式的選曲畫面選擇以外，3rdMIX方面必須在標題畫面用選擇鍵輸入⬅️⬅️⬅️➡️➡️➡️⬅️➡️切換成Step Step Revolution（SSR）模式才可遊玩（加強版直接統合，變成任何模式可玩MANIAC譜面）<br>首次實裝單人雙踏板的DOUBLE模式以及連續遊玩多曲的NONSTOP模式<br>獨家收錄從COUPLE變體的UNISON模式：<br>紅箭頭需要1P踩、藍箭頭需要2P踩、黃箭頭需1P、2P兩邊同時踩<br>加強版部分版權曲因為授權到期而刪除<br>韓版兩個版本獨家收錄韓國當地版權曲
 |-
 |Dance Dance Revolution Solo 2000
 |1999年12月16日
@@ -93,7 +93,7 @@
 |Dancing Stage featuring DREAMS COME TRUE
 |1999年12月25日
 |13
-|與吉田美和及中川正人創立的日本偶像團體「美夢成真（DREAMS COME TRUE）」的聯名作<br>'''少數沒有KONAMI自家原創歌曲的代數'''<br>首次可選擇音符樣式
+|與吉田美和及中川正人創立的日本偶像團體「美夢成真（DREAMS COME TRUE）」的聯名作<br>'''少數沒有KONAMI自家原創歌曲的代數'''<br>首次可選擇箭頭樣式
 |-
 |Dance Dance Revolution 4thMIX
 |2000年8月24日（無印）<br>2000年12月28日（加強版）
@@ -123,7 +123,7 @@
 |DDRMAX -Dance Dance Revolution 6thMIX-
 |2001年11月24日
 |42
-|選曲介面方面譜面難度數值廢止、新增難度雷達<br>播報員語音再次更改，由Londell "Taz" Hicks配音<br>首次導入FREEZE長踏音符，並且音符樣式些許改變（尾端從凹陷改為凸起）、判定新增MARVELOUS、譜面特效選擇與歷代遊戲相比大幅簡化和改變：選歌後持續按開始鍵即可進入特效調整選項，此外譜面的速度也可進行調整，大幅增加部分譜面的可視度<br>家用版3代～5代部分歌曲逆流回本代，同時EXTRA STAGE機制復活<br>因應主機板負荷，初代以來的跳舞娃娃角色全數刪除
+|選曲介面方面譜面難度數值廢止、新增難度雷達<br>播報員語音再次更改，由Londell "Taz" Hicks配音<br>首次導入FREEZE長踏箭頭，並且箭頭樣式些許改變（尾端從凹陷改為凸起）、判定新增MARVELOUS、譜面特效選擇與歷代遊戲相比大幅簡化和改變：選歌後持續按開始鍵即可進入特效調整選項，此外譜面的速度也可進行調整，大幅增加部分譜面的可視度<br>家用版3代～5代部分歌曲逆流回本代，同時EXTRA STAGE機制復活<br>因應主機板負荷，初代以來的跳舞娃娃角色全數刪除
 |-
 |DDRMAX2 -Dance Dance Revolution 7thMIX-
 |2002年5月1日
@@ -158,7 +158,7 @@
 |Dance Dance Revolution X
 |2008年12月24日（日版）<br>2009年6月3日（美版）<br>2009年6月9日（歐版）
 |392（日版）<br>388（歐、美版）
-|主機板更新為Bemani PC Type 4 system<br>標題名稱從本作開始一律統一為Dance Dance Revolution<br>框體方面雖有新框體，但可兼容舊框體<br>播報員語音改由美國搖滾樂團Ozomatli的成員Justin與Wil-Dog擔綱<br>大部分過往BEMANI歌曲刪除，Dancemania版權曲以X-edit版重新編譜<br>難度數值刷新，最高指數提高到20，並且新增SHOCK音符：一踩到直接算MISS，同時譜面會全隱1秒左右，跳過會算COMBO<br>NAOKI最後主導的代數
+|主機板更新為Bemani PC Type 4 system<br>標題名稱從本作開始一律統一為Dance Dance Revolution<br>框體方面雖有新框體，但可兼容舊框體<br>播報員語音改由美國搖滾樂團Ozomatli的成員Justin與Wil-Dog擔綱<br>大部分過往BEMANI歌曲刪除，Dancemania版權曲以X-edit版重新編譜<br>難度數值刷新，最高指數提高到20，並且新增SHOCK箭頭：一踩到直接算MISS，同時譜面會全隱1秒左右，跳過會算COMBO<br>NAOKI最後主導的代數
 |-
 |Dance Dance Revolution X2
 |2010年7月7日（日版）<br>2010年12月31日（美版）<br>2011年5月13日（歐版）
@@ -187,7 +187,7 @@
 |Dance Dance Revolution
 |2013年3月14日（2013）<br>2014年5月12日（2014）
 |610（2013）<br>682（2014）
-|由於本作屬於大重啟性質，故沒有標明代數，因此粉絲間以2013或2014稱呼之<br>本作開始追加樂曲採用更新制<br>2014版選曲畫面大幅刷新並將難度指數顯示簡化（不再有幾隻腳計算）<br>音符判定大改（見上面玩法一欄）<br>結算畫面的卡路里消耗計算系統明確化：會計算玩家當前消耗的卡路里相當於哪種食物的熱量<br>NAOKI最後提供自創曲目的代數，之後NAOKI離社
+|由於本作屬於大重啟性質，故沒有標明代數，因此粉絲間以2013或2014稱呼之<br>本作開始追加樂曲採用更新制<br>2014版選曲畫面大幅刷新並將難度指數顯示簡化（不再有幾隻腳計算）<br>箭頭判定大改（見上面玩法一欄）<br>結算畫面的卡路里消耗計算系統明確化：會計算玩家當前消耗的卡路里相當於哪種食物的熱量<br>NAOKI最後提供自創曲目的代數，之後NAOKI離社
 |-
 |Dance Dance Revolution A<ref>寫作A，唸作Ace</ref>
 |2016年3月30日（日版、亞洲版）<br>2016年4月4日（韓版）<br>2016年7月6日（美版）<br>2017年12月15日（歐版）
@@ -287,7 +287,7 @@
 |Dance Dance Revolution MUSIC FIT
 |2010年1月28日
 |52
-|北美為HOTTEST PARTY3，差別在於部分（ry<br>其中一個妨害要素為部分⬅️➡️音符替換成類似SOLO的↖️↗️音符，部分樂曲才會出現<s>變相的SOLO譜面</s><br>另有收錄支援Wii平衡板的獨家模式
+|北美為HOTTEST PARTY3，差別在於部分（ry<br>其中一個妨害要素為部分⬅️➡️箭頭替換成類似SOLO的↖️↗️箭頭，部分樂曲才會出現<s>變相的SOLO譜面</s><br>另有收錄支援Wii平衡板的獨家模式
 |-
 |Dance Dance Revolution 2ndMIX Dreamcast Edition
 |2000年2月17日
@@ -383,7 +383,7 @@
 |2010年11月16日（美版）<br>2010年11月16日（歐版）<br>2011年4月12日
 |Wii<br>PS3<br>X360
 |56（Wii）<br>50+DLC 30（PS3、X360）
-|首款跨平台的DDR家用機遊戲<br>三種版本共用同個曲目表，但UI介面以及系統完全不同：<br>PS3與X360使用相同介面，Wii則是獨立出來，但體感操作只有PS3和Wii才有，此外Hottest Party以來的妨害要素完全刪除<br>Wii版雖沿用Music Fit/Hottest Party3之前的介面並新修以外，COMBO判定為事先將GOOD列入COMBO計算（之後才沿用到下述以及本傳的2013）<br>PS3/X360版的雙踏變成2 COMBO之餘FREEZE音符押完O.K.也會算COMBO，難度指數又改回上限為10，此外因應PS3機能，只有支援單版遊玩，另外未加入譜面編輯模式<br><br>兩邊的獨家模式不盡相同：<br>Wii：新增Choreograph模式，玩法可說是Hottest Party以來的體感模式的進化版，有時會出現需使用Wii手把及雙節棍擺舞步的音符，此外也有支援Wii平衡板，另外該模式只有部分歌曲能玩<br>PS3、X360：除了PS3版本限定的PS Move遊玩模式以外，新增獨家的'''單版8鍵'''（除了⬅️⬇️⬆️➡️以外多了↖️↙️↘️↗️4個鍵）的Octo-Mode<ref>雖然說韓國方面的F2 System推出的DDR仿作Techno Motion是最先引入單版8鍵的玩法...</ref>
+|首款跨平台的DDR家用機遊戲<br>三種版本共用同個曲目表，但UI介面以及系統完全不同：<br>PS3與X360使用相同介面，Wii則是獨立出來，但體感操作只有PS3和Wii才有，此外Hottest Party以來的妨害要素完全刪除<br>Wii版雖沿用Music Fit/Hottest Party3之前的介面並新修以外，COMBO判定為事先將GOOD列入COMBO計算（之後才沿用到下述以及本傳的2013）<br>PS3/X360版的雙踏變成2 COMBO之餘FREEZE箭頭押完O.K.也會算COMBO，難度指數又改回上限為10，此外因應PS3機能，只有支援單版遊玩，另外未加入譜面編輯模式<br><br>兩邊的獨家模式不盡相同：<br>Wii：新增Choreograph模式，玩法可說是Hottest Party以來的體感模式的進化版，有時會出現需使用Wii手把及雙節棍擺舞步的音符，此外也有支援Wii平衡板，另外該模式只有部分歌曲能玩<br>PS3、X360：除了PS3版本限定的PS Move遊玩模式以外，新增獨家的'''單版8鍵'''（除了⬅️⬇️⬆️➡️以外多了↖️↙️↘️↗️4個鍵）的Octo-Mode<ref>雖然說韓國方面的F2 System推出的DDR仿作Techno Motion是最先引入單版8鍵的玩法...</ref>
 |-
 |DanceDanceRevolution II<br><br>Dance Dance Revolution hottest party5
 |2011年10月11日（美版）<br>2011年11月25日（歐版）
@@ -505,7 +505,7 @@
 |2026年5月7日
 |AC
 |28
-|彩票機版本，目前僅在北美地區稼動<br>一切操作只能使用踏板<br>音符和判定點構成變成類似MaiMai或WACCA的由內往外<br>因為是彩票機，所以沒有對應e-amusement pass紀錄系統，遊戲也不會關門且可以接關直到獲得大獎為止<br>除了PARANOiA: STOMP, STOMP, STOMP以外所有樂曲長度只有45秒，但也可以進入業務模式切換成非彩票模式遊玩整曲以及非彩票模式的限定曲<br>不同難度踩到一定數量的音符會增加彩票數，遊戲結束時會進入超級獎勵挑戰（SUPER BONUS CHALLENGE），會依玩家踩中的音符總數量產生30、500點點數，踩到對應點數可獲得相對應的彩票，接關到一定次數會出現1000點，踩中該點數除了得到大獎以外遊戲也會直接結束<br>本作的獨家樂曲PARANOiA: STOMP, STOMP, STOMP後來逆移植回本家
+|彩票機版本，目前僅在北美地區稼動<br>一切操作只能使用踏板<br>箭頭和判定點構成變成類似MaiMai或WACCA的由內往外<br>因為是彩票機，所以沒有對應e-amusement pass紀錄系統，遊戲也不會關門且可以接關直到獲得大獎為止<br>除了PARANOiA: STOMP, STOMP, STOMP以外所有樂曲長度只有45秒，但也可以進入業務模式切換成非彩票模式遊玩整曲以及非彩票模式的限定曲<br>不同難度踩到一定數量的箭頭會增加彩票數，遊戲結束時會進入超級獎勵挑戰（SUPER BONUS CHALLENGE），會依玩家踩中的箭頭總數量產生30、500點點數，踩到對應點數可獲得相對應的彩票，接關到一定次數會出現1000點，踩中該點數除了得到大獎以外遊戲也會直接結束<br>本作的獨家樂曲PARANOiA: STOMP, STOMP, STOMP後來逆移植回本家
 |}
 {{hidef|}}
 
@@ -523,7 +523,7 @@
 *** SINGLE EXPERT: Healing-D-Vision (pre-DanceDanceRevolution X) EXPERT→SILVER☆DREAM EXPERT→The legend of MAX EXPERT→Anti-Matter EXPERT→TRIP MACHINE PhoeniX EXPERT→MAX 300 EXPERT→MAX 300 (X-Special) CHALLENGE→Fascination MAXX EXPERT/CHALLENGE→on the bounce EXPERT→Trigger→PARANOiA EXPERT→PARANOiA MAX～DIRTY MIX～ EXPERT→PARANOiA Rebirth EXPERT→PARANOIA EVOLUTION EXPERT→PARANOiA ETERNAL old EXPERT/X-Special CHALLENGE→PARANOIA survivor EXPERT→PARANOIA survivor MAX CHALLENGE→PARANOiA ～HADES～ CHALLENGE→New Decade CHALLENGE→POSSESSION CHALLENGE→MAXX UNLIMITED EXPERT→CANDY☆ EXPERT→BRILLIANT 2U(Orchestra Groove) EXPERT→Fascination ～eternal love mix～ CHALLENGE→Pluto Relinquish CHALLENGE→Valkyrie dimension EXPERT
 *** DOUBLE EXPERT: Healing-D-Vision (pre-DanceDanceRevolution X) EXPERT→SILVER☆DREAM EXPERT→The legend of MAX EXPERT→Anti-Matter EXPERT→TRIP MACHINE PhoeniX EXPERT→POSSESSION EXPERT→MAX 300 EXPERT→Fascination MAXX EXPERT→on the bounce EXPERT→Trigger→PARANOiA Mirror EXPERT→PARANOiA MAX～DIRTY MIX～ EXPERT→PARANOiA Rebirth EXPERT→PARANOIA EVOLUTION Mirror EXPERT→PARANOiA ETERNAL Mirror EXPERT→PARANOIA Survivor EXPERT→PARANOIA Survivor MAX CHALLENGE→PARANOiA ～HADES～ CHALLENGE→New Decade EXPERT→Arrabbiata DIFFICULT→MAXX UNLIMITED EXPERT→CANDY☆ EXPERT→SABER WING (Akira Ishihara Headshot mix) EXPERT→Fascination ～eternal love mix～ EXPERT→Pluto Relinquish EXPERT→Valkyrie dimension EXPERT
 ** 至於CHALLENGE譜面則是只有中間會出現PARANOiA的一小段譜面以外其他都是完全原創譜面，而且更加鬼畜
-*** 如果是在2ndMIX模式遊玩該曲，原本有FREEZE音符的部分則改成一般音符
+*** 如果是在2ndMIX模式遊玩該曲，原本有FREEZE長踏箭頭的部分則改成一般箭頭
 ** 除了上面的譜面特徵以外，音樂方面的特別之處跟MAX.(period)一樣：中間和最後會穿插初代～2ndMIX的音效和播報員語音，情懷感拉滿
 ** 作者名「CLIMAX OF MAXX 360」，對應該曲最高BPM為360
 *** 實際作者為TAG
@@ -541,24 +541,24 @@
 * {{Size|36|Why do you need KONAMI ORIGINAL songs?}}
 * 初登場於家用版EXTREME，該作的One more EXTRA STAGE魔王曲，BPM 300，作者為2MB（U1-ASAMi）
 ** 可說是MAX300的混音版，樂曲特徵在開頭甚至途中會不時出現上述的英文語音，中間會穿插PARANOiA的一小部分樂段以及初代～2ndMIX的播報員語音，EXPERT以上難度的譜面到了該樂段也會出現一小部分PARANOiA譜面
-** EXPERT譜面方面除了上述的中間部分，前半兩部分有連續雙踏，其餘就類似MAX300的譜面構成（8分音符居多），最後還會出現提高2倍速的高速BPM+連續8分音符環節
+** EXPERT譜面方面除了上述的中間部分，前半兩部分有連續雙踏，其餘就類似MAX300的譜面構成（8分箭頭居多），最後還會出現提高2倍速的高速BPM+連續8分箭頭環節
 * 2014回歸後再次成為該作的ENCORE EXTRA STAGE魔王曲之一，在遊戲中特有的EXTRA STAGE活動「Replicant D-ignition」中以AA或以上評分完成EXPERT或以上難度的「EGOISM 440」後即可挑戰
-**新修的CHALLENGE譜面的最後高速BPM環節改得更鬼畜：譜面之中除了連續8分音符以外還混有<s>疑似被EGOISM 440帶壞的</s>16分音符的高速連踏
+**新修的CHALLENGE譜面的最後高速BPM環節改得更鬼畜：譜面之中除了連續8分箭頭以外還混有<s>疑似被EGOISM 440帶壞的</s>16分箭頭的高速連踏
 ** 在2015年3月26日隨著「Replicant D-ignition」進入第二階段下放到EXTRA STAGE，[[#Over_The_"Period"|而在EXTRA STAGE以AA或以上評分完成或EXPERT以上難度的本曲以後......]]
 
 ====ΔMAX====
 * 原本出自以Stepmania製作的同人版DDR《DDR Forever》，後來被官方正式承認並移植到UNIVERSE3，而後逆移植回X2至今
 ** 同時也是MAX系列'''唯一非由BEMANI音樂人作曲的樂曲'''，作者為DM Ashura
-* 樂曲和譜面特徵在於一開始會以100BPM開始，之後會隨著進度慢慢加快，最後達到最高速的573BPM（代表Konami）收尾，EXPERT譜面的總音符數也剛好落在573
+* 樂曲和譜面特徵在於一開始會以100BPM開始，之後會隨著進度慢慢加快，最後達到最高速的573BPM（代表Konami）收尾，EXPERT譜面的總箭頭數也剛好落在573
 ** 樂曲背景也會同步播放當前BPM的數字
 
 ====MAX 360====
 * 初登場於A，為MAX 300的混音版，作者為BEMANI Sound Team "[𝑥]"（DJ TAKA）
-** CHALLENGE譜面首次音符數突破'''1000'''
+** CHALLENGE譜面首次箭頭數突破'''1000'''
 
 ====Superior MAXXX====
 * 初登場於GRAND PRIX／WORLD，作者為DJ TOTTO
-** 目前CHALLENGE譜面音符數最多（'''1001'''）
+** 目前CHALLENGE譜面箭頭數最多（'''1001'''）
 
 ===Pluto系列===
 ====Pluto====
@@ -568,13 +568,13 @@
 ====Pluto The First====
 * 初登場於家用機Hottest Party，Pluto的混音版之一，為該代的魔王曲之一，作者名WHITE WALL（NAOKI）
 ** BPM與原版一樣會變來變去，同樣也有大量停拍
-* X2追加CHALLENGE譜面：EXPERT譜面的部分雙踏甚至空拍改成或追加SHOCK音符
+* X2追加CHALLENGE譜面：EXPERT譜面的部分雙踏甚至空拍改成或追加SHOCK箭頭
 
 ====Pluto Relinquish====
 * 初登場同樣於SuperNOVA2，Pluto的混音版之二，同樣為該代的ENCORE EXTRA STAGE魔王曲之一，作者為2MB（U1-ASAMi）
 ** BPM表記'''100-806'''，與上兩者不同的是沒有停拍部分，反而有大量的瞬間加速環節以及一部分及慢速環節
 *** 開頭更是初見殺：進入譜面的時間也將近半秒左右，不少初見玩家更因此遭到關門
-** EXPERT難度以上的譜面的終盤會出現大量高速8分音符尾殺
+** EXPERT難度以上的譜面的終盤會出現大量高速8分箭頭尾殺
 
 ===EVOLVED系列===
 * 初登場為家用機Hottest Party的系列，也是首次有譜面分岐的歌曲系列，所有曲名前半段皆取自不同國家的不同地名：{{ruby|tokyo|東京}}EVOLVED、{{ruby|osaka|大阪}} EVOLVED -毎度、おおきに！-、{{ruby|roppongi|六本木}} EVOLVED、{{ruby|New York|紐約}} EVOLVED、{{ruby|London|倫敦}} EVOLVED、{{ruby|Tohoku|東北}} EVOLVED
@@ -587,6 +587,25 @@
 ** 主要是因為該曲是作為緬懷於2011年的311大地震受難的災民（音樂不時會聽到疑似與前者有關聯的雜音），'''如果開WAVE特效會無法遊玩及解禁該曲，原因就如同特效名稱'''
 ** 此外也是首個BPM有破千的樂曲（後面的瞬間加速環節的BPM達到'''1021'''）
 
+===[[Undertale]]聯名相關===
+* 初登場於A3，共4首
+
+====MEGALOVANIA====
+* Sans戰專用曲，首次CHALLENGE譜面以外其他難度的譜面也有Shock箭頭的曲目，雙踏板CHALLENGE譜面更是創下Shock箭頭最多的曲目（266個）
+* 譜面就如原作一樣相當鬼畜，不少高速環節甚至有相當多的Shock箭頭
+
+====Battle Against a True Hero====
+* Undyne the Undying戰專用曲，同時創下了單踏板CHALLENGE譜面Shock箭頭最多的紀錄（147個）
+* 跟上者一樣，完全還原原作與Undyne the Undying一戰的模式，尤其EXPERT以上的譜面有著相當明顯的致敬
+
+====Death By Glamour====
+* Mettaton EX戰專用曲，首個CHALLENGE難度LV17就有Shock箭頭的曲目，也是該難度指數裡面Shock箭頭最多的
+** 單踏板CHALLENGE難度就有119個Shock箭頭，雙踏板CHALLENGE難度則是有164個
+
+====Finale====
+*Omega Flowey戰後半戰專用曲<ref>也就是主角撐過Omega Flowey的6波攻擊之後，6個靈魂給予主角力量之後主角大反擊的橋段</ref>
+* 所有聯名曲目中算難度最低，主要難點在最開始的慢速和之後突入的高速
+
 ===其他===
 ====Butterfly====
 *初登場為初代，由瑞典雙人女子組合SMiLE.dk所作
@@ -596,7 +615,7 @@
 
 ====Uh La La La====
 * 僅登場於歐版初代IR版，ALEXIA所唱
-** MANIAC譜面疑似灌水（一大堆四分、八分音符），同時中間部分更是出現史無前例的'''3踏'''（⬅️⬇️➡️同時踏）
+** MANIAC譜面疑似灌水（一大堆四分、八分箭頭），同時中間部分更是出現史無前例的'''3踏'''（⬅️⬇️➡️同時踏）
 *** 之所以出現這種狀況可能歸咎於當時編譜系統的不完善，之後隨著系統改善就近乎不再出現上面所述的現象
 
 ====DROP OUT====
@@ -607,7 +626,7 @@
 ====bag====
 *初登場於EXTREME，作者為RevenG（NAOKI），首個極慢速譜面曲，BPM為'''65'''
 *曲風為如同其名的以風笛演奏的蘇格蘭風
-**DIFFICULT以下的譜面乍看還好，但EXPERT以上的譜面卻是12分、24分、48分音符擠在一塊的'''箭頭海'''
+**DIFFICULT以下的譜面乍看還好，但EXPERT以上的譜面卻是12分、24分、48分箭頭擠在一塊的'''箭頭海'''
 ***<s>其實只要開高速特效就「露餡」了</s>
 
 ====Dance Dance Revolution====
@@ -644,7 +663,7 @@
 ====EGOISM 440====
 * 初登場於2014，該作的EXTRA STAGE魔王曲，作者名U1 High-Speed（U1-ASAMi），最高BPM如同曲名一般接近440(CHALLENGE以外)及其倍數(CHALLENGE）
 ** 需要在遊戲中特有的EXTRA STAGE活動「Replicant D-ignition」中解鎖前5首歌曲，並以AA或以上評分完成EXPERT難度以獲得對應的獎章，之後同樣以前述方法通關此曲就能於該作解禁MAX.(period)
-* CHALLENGE譜面的難度同樣高達LV19，幾乎沒有休息區的高速物量譜面、還有長達16小節的440BPM8分音符尾殺，高難度譜面鬼畜化之始
+* CHALLENGE譜面的難度同樣高達LV19，幾乎沒有休息區的高速物量譜面、還有長達16小節的440BPM8分箭頭尾殺，高難度譜面鬼畜化之始
 
 ====Over The "Period"====
 * {{Size|36|[[#MAX.(period)|Why do you need KONAMI ORIGINAL songs?]]<br>Because ...}}
@@ -652,17 +671,18 @@
 * 在遊戲中特有的EXTRA STAGE活動「Replicant D-ignition」的第二階段中，以AA或以上評分完成或EXPERT以上難度的MAX.(period)以後即可挑戰
 ** 雖然EXPERT譜的難度只有15，但必須'''PERFECT全連通關'''，打出哪怕一個GREAT都會立即關店
 *** '''\ATTACK PERFECT FULL COMBO!!/'''
-*** 進入譜面的時間只有不到一秒，而且起手就是低速音符壓境，[https://www.nicovideo.jp/watch/sm25883670 初見即關店]的情況極為常見
+*** 進入譜面的時間只有不到一秒，而且起手就是低速箭頭壓境，[https://www.nicovideo.jp/watch/sm25883670 初見即關店]的情況極為常見
 
 ====鳳====
 * 初登場於A3，該作BABY-LON'S GALAXY活動的ENCORE EXTRA STAGE
 * 首次出現Constant突現特效：
-** 該特效會依當前BPM速度變動，BPM愈慢，音符突現的時間也會愈晚
+** 該特效會依當前BPM速度變動，BPM愈慢，箭頭突現的時間也會愈晚
 ** 此後該特效正式於WORLD實裝
 
 ==== び ====
 * SDVX移植曲
-* CHALLENGE譜面有著跟SDVX一樣的要連踩'''高達117次的下箭頭16分音符'''（代表B的意思）的配置，店員的惡夢
+* CHALLENGE譜面有著跟SDVX一樣的要連踩'''高達117次的16分下箭頭'''（代表B的意思）的配置，店員的惡夢
+
 
 ==== Lachryma《{{Ruby|Re:Queen'M|Requiem}}》 ====
 * SDVX移植曲
