@@ -123,7 +123,7 @@
 |DDRMAX -Dance Dance Revolution 6thMIX-
 |2001年11月24日
 |42
-|選曲介面方面譜面難度數值廢止、新增難度雷達<br>播報員語音再次更改，由Londell "Taz" Hicks配音<br>首次導入FREEZE長踏箭頭，並且箭頭樣式些許改變（尾端從凹陷改為凸起）、判定新增MARVELOUS、譜面特效選擇與歷代遊戲相比大幅簡化和改變：選歌後持續按開始鍵即可進入特效調整選項，此外譜面的速度也可進行調整，大幅增加部分譜面的可視度<br>家用版3代～5代部分歌曲逆流回本代，同時EXTRA STAGE機制復活<br>因應主機板負荷，初代以來的跳舞娃娃角色全數刪除
+|選曲介面方面譜面難度數值廢止、新增難度雷達、同時所有難度名稱大更改：Basic改為LIGHT、TRICK改為STANDARD、MANIAC改為HEAVY<br>播報員語音再次更改，由Londell "Taz" Hicks配音<br>首次導入FREEZE長踏箭頭，並且箭頭樣式些許改變（尾端從凹陷改為凸起）、判定新增MARVELOUS、譜面特效選擇與歷代遊戲相比大幅簡化和改變：選歌後持續按開始鍵即可進入特效調整選項，此外譜面的速度也可進行調整，大幅增加部分譜面的可視度<br>家用版3代～5代部分歌曲逆流回本代，同時EXTRA STAGE機制復活<br>因應主機板負荷，初代以來的跳舞娃娃角色全數刪除
 |-
 |DDRMAX2 -Dance Dance Revolution 7thMIX-
 |2002年5月1日
@@ -148,7 +148,7 @@
 |Dance Dance Revolution SuperNOVA
 |2006年4月28日（歐版）<br>2006年5月15日（美版）<br>2006年7月12日（日版、亞洲版）
 |304
-|睽違4年的新作，首發於歐洲<br>主機板更新為BEMANI Python 2，首次支援網路排名，並且日版與亞洲版同時支援KONAMI本家的ID卡系統「e-amusement pass」<br>介面再度大翻新，跳舞娃娃回歸，並且部分歌曲會有專屬MV<br>譜面難度名稱部分更改：TRICK改為HARD、MANIAC改成EXPERT
+|睽違4年的新作，首發於歐洲<br>主機板更新為BEMANI Python 2，首次支援網路排名，並且日版與亞洲版同時支援KONAMI本家的ID卡系統「e-amusement pass」<br>介面再度大翻新，跳舞娃娃回歸，並且部分歌曲會有專屬MV<br>譜面難度名稱再度更改：LIGHT改回BASIC、STANDARD改為DIFFICULT、HEAVY改為EXPERT
 |-
 |Dance Dance Revolution SuperNOVA2
 |2007年8月22日（日版）<br>2008年1月18日（美版）
