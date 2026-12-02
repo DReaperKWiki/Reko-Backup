@@ -1,0 +1,29 @@
+{{Navbox
+| name =Arknights
+| title = <big>''明日方舟系列''</big>
+| state = uncollapsed
+|titlestyle=background:#000;color:white;-webkit-text-fill-color:#EEE;border-left:2px solid #2BF;border-right:2px solid #2BF;
+|groupstyle =  text-align: center;background:#000;color:white;
+|evenstyle = background:#7F7F7F1A;
+|liststyle  = background:#ffffff;
+| group1 = 系列作
+| list1 =[[明日方舟]]・[[明日方舟：終末地]]
+| group2 = 登場角色
+| list2 =
+{{Navbox|child|
+|titlestyle=background:#000;color:white;-webkit-text-fill-color:#EEE;border-left:2px solid #2BF;border-right:2px solid #2BF;
+|groupstyle =  text-align: center;background:#000;color:white;
+|liststyle  = background:#ffffff;
+| group1 = [[明日方舟/登場角色一覽|{{color|white||明日方舟登場角色}}]]
+| list1 =[[明日方舟/登場幹員列表/先鋒|先鋒]]・[[明日方舟/登場幹員列表/特種|特種]]・[[明日方舟/登場幹員列表/狙擊|狙擊]]・[[明日方舟/登場幹員列表/術師|術師]]・[[明日方舟/登場幹員列表/輔助|輔助]]・[[明日方舟/登場幹員列表/近衛|近衛]]（[[明日方舟/登場幹員列表/近衛(Part1)|Part1]]・[[明日方舟/登場幹員列表/近衛(Part2)|Part2]]）・[[明日方舟/登場幹員列表/醫療|醫療]]・[[明日方舟/登場幹員列表/重裝|重裝]]
+| group2 = [[明日方舟：終末地/登場角色一覽|{{color|white||終末地登場角色}}]]
+| list2 =[[明日方舟：終末地/登場角色一覽-近衛|近衛]]・[[明日方舟：終末地/登場角色一覽-術師|術師]]・[[明日方舟：終末地/登場角色一覽-重裝|重裝]]・[[明日方舟：終末地/登場角色一覽-先鋒|先鋒]]・[[明日方舟：終末地/登場角色一覽-突擊|突擊]]・[[明日方舟：終末地/登場角色一覽-突擊|突擊]]・[[明日方舟：終末地/登場角色一覽-輔助|突輔助]]
+<!--
+| group3 = 劇情角色
+| list3 =
+-->
+}}
+| group3 = 其他
+| list3 =[[明日方舟/專有名詞|專有名詞]]
+}}
+<noinclude>[[分類:特定主題使用模板]]</noinclude>
