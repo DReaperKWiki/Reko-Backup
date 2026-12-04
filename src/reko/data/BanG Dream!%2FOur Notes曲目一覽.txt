@@ -1,4 +1,4 @@
-{{h0|[[BanG Dream!]]/Our Notes曲目一覽}}
+{{h0|[[BanG Dream!]]/Our Notes<s>東邦</s>曲目一覽}}
 {| class="wikitable" style="margin: 0 auto;" 
 |本條目歡迎各位有關注BanG Dream!的島民補完。
 |}
@@ -7,6 +7,7 @@
 * 本條目為[[BanG Dream!]]的子條目。
 * 作中樂團於LIVE、動畫演唱的曲目等、遊戲實裝的翻唱曲都會記載於此，並以樂團作區分。
 ** 分類以首發EP為準。
+* 標註★表示曾被企劃其他團體翻唱的曲目。
 
 ==MyGO!!!!!==
 ===迷星叫===
@@ -173,7 +174,7 @@
 * 青春コンプレックス
 ** 動畫《[[孤獨搖滾！]]》OP，有製作{{youtube|V_PDo4_K8OI|MV}}。
 ** <s>雜踏以後又一首烤羊素材</s>
-* シャルル
+* ★シャルル
 ** バルーン製作的VOCALOID傳說曲，有製作{{youtube|IKtjzy0uDkQ|MV}}。
 * 空に歌えば
 ** 動畫《僕のヒーローアカデミア》二期OP
@@ -217,6 +218,7 @@ TEENAGE RIOT
 * Georgette Me, Georgette You
 ** 動畫《BanG Dream! Ave Mujica》ED。
 ** <s>順著白銀的絲線.mp3</s>
+** 明日方舟合作活動作為首頁BGM
 ==='S/' The Way / Sophie===
 * 'S/' The Way
 ** 用作「卡片戰鬥先導者Divine Z」第四季的輪替ED10，有製作{{youtube|p6ptNdglySk|MV}}。
@@ -297,7 +299,7 @@ TEENAGE RIOT
 ** {{youtube|_SWjjX0ocPw|MV|}}由bilibili端製作。
 * ファタール
 ** 動畫《[[我推的孩子|【推しの子】]]》二期OP。
-* 怪物
+* ★怪物
 ** 動畫《BEASTARS》二期OP
 
 {{hidef}}
@@ -387,13 +389,13 @@ TEENAGE RIOT
 * UNDEAD
 ** 動畫《〈物語〉シリーズ オフ＆モンスターシーズン》ED。
 * オリオンをなぞる
-** 動畫《TIGER & BUNNY》OP1。有製作{{youtube|ekZUC5KaJFw|MV}}。
+** 動畫《[[Tiger and Bunny]]》OP1。有製作{{youtube|ekZUC5KaJFw|MV}}。
 * 唱
 ** 由Ado演唱的網路名曲。
-* 六兆年と一夜物語
+* ★六兆年と一夜物語
 ** kemu製作的VOCALOID傳說曲。
-** <s>我看你是刁難我阿拉蕾。</s>
-* ちゅ、多様性。
+** <s>我看你是刁難我阿拉蕾</s>
+* ★ちゅ、多様性。
 ** 動畫《チェンソーマン》ED7
 * 熱風海陸ブシロード～熱き咆哮～
 ** 動畫《熱風海陸ブシロード》ED
@@ -423,14 +425,18 @@ TEENAGE RIOT
 * ロウワー
 ** ぬゆり製作的VOCALOID傳說曲。<s>從隔壁[[世界計畫 繽紛舞台！ feat.初音未來]]的25時、ナイトコードで。搬來的</s>
 ** 有製作{{youtube|jOopfZgVxek|(期間限定)MV}}。
-* unravel
+* ★unravel
 ** 動畫《東京喰種トーキョーグール》OP。
-* Pretender
-** 電影《コンフィデンスマンJP ロマンス編》主題曲。有製作{{youtube|FZhB4f7wmzk|MV}}。
+* ★Pretender
+** 電影《コンフィデンスマンJP ロマンス編》主題曲。
+** 有製作{{youtube|FZhB4f7wmzk|MV}}。
 * 青のすみか
 ** 動畫《[[咒術迴戰|呪術廻戦 懐玉・玉折]]》OP
 * Stellar Stellar
-** 星街すいせいsolo曲，有製作{{youtube|ygfd-2Be0DA|MV}}。
+** [[星街彗星]]solo曲，有製作{{youtube|ygfd-2Be0DA|MV}}。
+* ★ドラマツルギー
+** Eve製作的VOCALOID傳說曲，同時是電視劇《フォローされたら終わり》主題曲
+** 有製作{{youtube|k6DqehuKFu0|MV}}。
 
 {{hidef}}
 
@@ -450,7 +456,7 @@ TEENAGE RIOT
 ** 動畫《ダンダダン》2期OP，有製作{{youtube|RQ9JDmerqTo|MV}}。
 * イケナイ太陽
 ** 電視劇《花ざかりの君たちへ〜イケメン♂パラダイス〜》(2007年版)OP，有製作{{youtube|Gwwcu8sSIkM|MV}}。
-* サムライハート (Some Like It Hot!!)
+* ★サムライハート (Some Like It Hot!!)
 ** 動畫《[[銀魂|銀魂']]》ED1，有製作{{youtube|jklgiZWYLlg|MV}}，蕾葉獨唱曲。
 * Mela!
 ** 搖滾樂團緑黄色社会演唱的歌曲

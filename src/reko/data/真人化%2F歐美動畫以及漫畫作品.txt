@@ -222,8 +222,14 @@
 | （待定）
 | <s>島~灰~</s><br>由李奧納多·狄卡皮歐主導
 |-
-| colspan="2" |太空超人
-(Masters of the Universe)
+| rowspan="2"|太空超人<br>(Masters of the Universe)
+| Master of the Universe/<br>決勝時空戰區
+|1987
+|電影
+|黑歷史
+|<center>\Heman, Heman!/ \What the hell is That!?/</center>由杜夫朗格主演，<br>將當時已經讓路給上列其他新銳兒少卡通IP的[[異世界]]英雄與其團隊挪移到當代[[地球]]，<br>由於賣弄[[兄貴|男♂體]]的鏡頭偏多，<br>也隨著原本就已經基味四射的Heman相關評論而一併遭到有色眼光…<br><s>畢竟出品公司是以[https://www.youtube.com/results?search_query=the+cannon+group+logo ♂為Logo]的Cannon影業</s>
+|-
+| 太空超人(Master of the Universe)
 |2026
 |電影
 |贊否兩論

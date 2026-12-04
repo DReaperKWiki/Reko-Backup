@@ -1,0 +1,22 @@
+{{Navbox
+| name =Star Rail
+| title = [[絕區零|{{color|white||<big>絕區零</big>}}]]
+| state = uncollapsed
+|titlestyle=background:#000;color:white;-webkit-text-fill-color:#EEE;border-left:2px solid #2BF;border-right:2px solid #2BF;
+    |groupstyle = background:#ff981b;
+    |liststyle  = background:#ffffff;
+| group1 = 登場角色
+| list1 =
+{{Navbox|child|
+    |titlestyle = background:#3e3e3e;-webkit-text-fill-color:#D8FA00;
+    |groupstyle = background:#ff981b;
+    |liststyle  = background:#ffffff;
+| group1 = 主線人物
+| list1 = [[絕區零/登場人物一覽-法厄同|法厄同・Random Play成員]]
+| group2 = 代理人
+| list2 =[[絕區零/代理人一覽-第一季|第一季登場]]・[[絕區零/代理人一覽-第二季|第二季登場]]・[[絕區零/代理人一覽-第三季|第三季登場]]
+| group3 = 劇情角色
+| list3 =[[絕區零/NPC一覽|NPC及各地居民一覽]]
+}}
+}}
+<noinclude>[[分類:特定主題使用模板]]</noinclude>

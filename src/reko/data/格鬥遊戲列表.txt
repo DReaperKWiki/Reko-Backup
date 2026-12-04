@@ -1106,7 +1106,8 @@
 * 最初於DOS平台發行，隨後由Mental Drink Ltd於2024年發行於Steam、Switch平台
 ** 網路對戰對應版目前尚在開發中
 * 系統基本上類似《超級快打旋風II X》，但也有加入《拳皇》的集氣系統，此外也有實裝類似《真人快打》的終結技（Dementiality）
-* 於 EVO JAPAN 2025宣布逆移植至EXA街機
+* 於 EVO JAPAN 2025宣布逆移植至EXA街機，2026年12月1日推出，正式名稱《FIGHT 'N' JOKES ABSURD COMEDY》
+** 與原版相比，除了新增一些角色以外系統大改：任何招式可以取消連段，此外也加入類似《殺手本能》的Combo Breaker系統
 
 ===Slap Happy Rhythm Busters／スラップハッピーリズムバスターズ===
 * Ask發行，開發團隊為製作過ファイターズインパクト的ポリゴンマジック，僅推出PS版
