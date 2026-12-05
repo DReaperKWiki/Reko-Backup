@@ -1,0 +1,11 @@
+<noinclude>{{documentation}}</noinclude>{{Navbox
+|name   = R.E.D
+|listclass=hlist
+|titlestyle = background:red;
+|groupstyle = background:#FF4040;text-align:center;line-height:1.4em;
+|title  = <big>''[[PROJECT R.E.D系列|<span style="color:black">PROJECT R.E.D</span>]]''</big>
+|group1 =系列作
+|list1  = [[超宇宙刑事ギャバン インフィニティ]]・[[角醒ハンターオメガホーン]]<!--・[[鉄火ノ超理人 メシアガレイド--> 
+}}
+
+<noinclude>[[分類:特定主題使用模板]]</noinclude>
