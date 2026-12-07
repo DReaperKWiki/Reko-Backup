@@ -20,10 +20,10 @@
 |group3 = V系列
 | list3 =  [[卡片戰鬥先導者 (2018版)|2018(重啓)]]・[[卡片戰鬥先導者 新右衛門篇|新右衛門篇]]・[[卡片戰鬥先導者Extra Story -IF-|Extra Story -IF-]]
 |group4 = D系列
-| list4 =[[卡片戰鬥先導者overDress|overDress]]・[[卡片戰鬥先導者overDress|will+Dress]]・[[卡片戰鬥先導者Divine Z|Divine Z]]
+| list4 =[[卡片戰鬥先導者overDress|overDress]]・[[卡片戰鬥先導者overDress|will+Dress]]・[[卡片戰鬥先導者Divine Z|Divine Z]]・[[卡片戰鬥先導者Veil Lift|Veil Lift]]
 }}
 | group2 = 外傳動畫
-| list2 =  [[百慕達三角～多彩田園曲～]]
+| list2 =  [[百慕達三角～多彩田園曲～]]・[[幽靈遇見女孩！]]
 <!-- | group3 = 人物介紹
 | list3 =[[先導愛知]]・[[新導刻]]・[[新右衛門]]・[[近導遊悠]] -->
 }}

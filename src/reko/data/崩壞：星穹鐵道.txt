@@ -1307,5 +1307,5 @@
 
 [[分類:智慧型手機遊戲]]
 [[category:米哈遊]]
-[[category:崩壞：星穹鐵道]]
+[[category:崩壞：星穹鐵道|*]]
 {{Star Rail}}

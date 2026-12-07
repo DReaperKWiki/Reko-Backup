@@ -1482,5 +1482,5 @@
 {{pcomment}}
 ==備註==
 <references/>
-
+{{Arknights}}
 [[分類:明日方舟|角]]
