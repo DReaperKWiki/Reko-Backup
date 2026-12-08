@@ -13,8 +13,26 @@
 ** 然而儘管如此，在神話中提豐最終還是輸給了宙斯，這一點又對應了這張卡的攻擊力、守備力比《天霆號阿宙斯》稍差，可以被《天霆號阿宙斯》一拳打死的情況。
 ** 卡圖可以確認周圍纏繞的蒼炎像無數的蛇，也是借鑒了神話中描述的提豐的特徵和代表動物。
 *** 同時與擁有著機械族的設計的《阿宙斯》卡圖的特徵相反，種族成為惡魔族也是為了對應神話中的妖魔身份。
-** 是颱風（Typhoon）一詞的語源。
+*** 設定上是擬態為人類造物的魔物，彷彿是為了匡正人類的傲慢一般，現身於弒神兵器的面前。
+** 英文颱風一詞的語源，《戰錘40k》系列帶領死亡守衛軍團原體莫塔里安投靠邪神納垢、以得到其加護的戰士長也以此為名。
 
+{| class="mw-collapsible mw-collapsed wikitable"
+!背景故事
+|-
+|以下為隱藏的內容
+|-
+|<div style="text-align: center;">
+「神」是盜取者：它披上人的外衣，揮舞著人的武器
+
+「神」是吞噬者：它吞噬人的生命，它吞噬人的死亡
+
+「神」是悲痛者：它熱愛人的悲傷，它詛咒人的愛
+
+「神」是亡者：它毀滅人類，它被人類毀滅
+
+「神」是生者：無數次，無數次
+</div>
+|}
 <gallery widths="150px" heights="150px">
 檔案:災厄的魔神_提豐.jpg|25週年動畫中的登場
 檔案:F1b7gPRaQAAsXQZ.jpg|官方設定圖
@@ -26,9 +44,9 @@
 | image = 
 <tabber> 
 |-| 
-卡圖1=[[檔案:Stellar Nemesis T-PHON - Doomsday Star.jpg|250px]]
+卡圖1=[[檔案:Stellar Nemesis T-PHON - Doomsday Star.jpg|250px|right]]
 |-| 
-LOCR異畫=[[檔案:Super Starslayer TY-PHON - Sky Crisis(LOCR).jpg|250px]]
+LOCR異畫=[[檔案:Super Starslayer TY-PHON - Sky Crisis(LOCR).jpg|250px|right]]
 </tabber>
 }}
 
