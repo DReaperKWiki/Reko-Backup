@@ -418,6 +418,56 @@
 ===[http://usimitu.com/ うしみつバナナ組]→[https://x.com/kouzirou?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Escreen-name%3Akouzirou%7Ctwcon%5Es1_c1 光路郎] ===
 *君が見た光系列
 
+{{hideh|1代簡介}}
+* C75發表
+* 射擊分為常速和低速(收束)、火力隨著精靈石收集而增強
+** A為直向、B為散射誘導
+* 魔法A為緩彈用的千年眼（ミレニアムアイ）、B則是部份消彈的光之壁
+* 故事：
+ 看是隨處可見的普通女高中生「天橋 光」 然而，與一般人稍有不同的是，她生來就有操縱光的神秘魔法 
+ 有一天當光回到家時，他看到原本好好的母親水星卻痛苦地躺在床上 
+ 從那天起身體一天比一天衰弱、光不知道該怎麼辦 
+ 有一名男子出現在光面前 
+ 男子：「如果你想救你的母親、就收集四塊石頭吧。」 
+ 光：「我的母親那樣還有救嗎？！」 
+ 光相信了他的話、去收集四塊石頭來拯救他的母親…
+
+* Boss
+
+**鳳凰院 焰<br>[[File:Char_homura.jpg|200px]]
+***持有火之石的中華女孩，拳法高手
+
+**地御前 舞<br>[[File:Char_mai.jpg|200px]]
+***持土之石的巫女，具有靈力操控大地的能力
+
+**龍水 帝<br>[[File:Char_mikado.jpg|200px]]
+***持有水之石的伊賀忍者後裔、能操縱水
+
+**光風台 楓<br>[[File:Char_kaede.jpg|200px]]
+***持有風之石的女劍士，與祖父居深山里練習劍術
+
+**天空橋 水星<br>[[File:Char_mizubosi.jpg|200px]]
+***光的{{censored|非親生}}母親，錬金術教授
+
+* 關卡
+{| class="wikitable" style="margin: 0 auto;" 
+|-
+! '''Stage''' !! '''Boss'''
+|-
+| 01<br>石を求めて三千里/尋石三千里||焰
+|-
+| 02<br>巫女さんほ女子高生/巫女和女子高生||舞
+|-
+| 03<br>かくれ忍者 帝/隱藏的忍者||帝
+|-
+| 04<br>ひきこもり 劍士/家裡蹲劍士||楓
+|-
+| 05<br>母が見た光/母親見到的光芒||水星
+|}
+
+{{hidef}}
+
+
 {{hideh|2代簡介}}
 * C81發表
 * 射擊分為常速和低速(收束)、火力隨著精靈石收集而增強
@@ -770,8 +820,8 @@
 ** 劍士蒔(直向)和舞孃蒂爾(散射，Steam版加件外衣)，S射程短偏強、可惜對真Boss不適用(拉近會開屏障)
 {{hidef}}
 
-===[http://web.archive.org/web/20170908000338/http://www.h7.dion.ne.jp/~icewind/yuki-usa/ ふろーずんおーぶ]===
-*Diadra Empty
+===[http://web.archive.org/web/20170908000338/http://www.h7.dion.ne.jp/~icewind/yuki-usa/ ふろーずんおーぶ]→[https://x.com/icewind_bell ねずみくす]===
+* [[Diadra Empty]]
 
 ===[http://web.archive.org/web/20200117161450/http://temperancelance.under.jp/category/product TemperanceLance]===
 *Patriot Dark
@@ -972,6 +1022,10 @@
 * Gigantic Blast
 * SPIN DRIVE -The Flying Battle Saw-
 * Blood Empire
+
+===[https://www.namikaze.org/ Namikaze Project]→[https://x.com/yo_namikaze 南風曜]===
+{{hideh|[https://www.namikaze.org/software/idinaloq/index.html イディナローク レストア]}}
+{{hidef}}
 
 {{hidef}}
 

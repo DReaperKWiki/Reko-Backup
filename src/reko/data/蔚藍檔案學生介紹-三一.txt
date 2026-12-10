@@ -50,7 +50,8 @@
 ==== 桐藤渚(桐藤ナギサ) ====
 * CV：[[早見沙織]]（日）/木雅瑞林（中）/김순미（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''7月4日｜'''身高：'''160cm｜'''興趣：'''收集茶葉、製作點心、整理庭園｜
-* '''武器：'''手槍「Royal Blend」｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#6633CC|3=振動}}（泳裝）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#6633CC|3=彈力裝甲}}（泳裝）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''打手、輔助（泳裝）
+* '''武器：'''手槍「Royal Blend」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''打手、輔助（泳裝）
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#6633CC|3=振動}}（泳裝）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#6633CC|3=彈力裝甲}}（泳裝）
 * 現役主席，{{ruby|聖子派|菲利烏斯}}代表，聖亞出意外無法進駐而遞補上位，在三人中最擅長政治權謀方面的操作。
 ** 跟彌香是幼馴染關係，對於有時脫線的彌香會以「往口中塞瑞士捲」要脅讓對方冷靜。
 ** 日步美是茶會以外少數的好友，甚至到寵愛的程度<s>，在二創普遍被刻畫成無可救藥的日步美控</s>。
@@ -118,12 +119,13 @@
 * 光環的造型為荊棘王冠，宗教符號強烈，可能是藉由捏他「猶太人的王」反映了「茶會主席」這個身分。
 ** 另一個意義上王冠也有基督忍受痛苦和嘲弄的意涵<s>[[成句/現在想想這也是理所當然的事|這樣想想茶會主席竟然淪為諧星也是理所當然的事...]]</s>
 * 少數立繪有經過翻新更換的學生之一，於2023年1月22日左右的更新中實裝。
-** 原先的版本線條過於生硬、甚至反而比較像男性，新版重新調整了臉部的輪廓與五官比例、上半身和頭髮的線條描繪，以及將臀部線條做了些許縮減，使整體輪廓線條更為柔和、形象更加賢淑端莊。
+** 原先版本線條過於生硬、甚至反而比較像男性，新版重新調整了臉部的輪廓與五官比例、上半身和頭髮的線條描繪，以及將臀部線條做了些許縮減，使整體輪廓線條更為柔和、形象更加賢淑端莊。
 
 ==== 聖園彌香(聖園ミカ) ====
 * CV：[[東山奈央]]（日）/龜娘（中）/강은애（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''5月8日｜'''身高：'''157cm｜'''興趣：'''聊天、收集飾品｜
-* '''武器：'''衝鋒槍「Quis ut Deus」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#6633CC|3=振動}}（泳裝）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（泳裝）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+* '''武器：'''衝鋒槍「Quis ut Deus」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#6633CC|3=振動}}（泳裝）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（泳裝）
 * 通稱<s>三力</s>咪卡，{{ruby|聖父派|帕特爾}}代表；民間譯名多為「未花」或「美香」
 * 天真爛漫又直率，雖然稱不上笨卻毫無大局觀和政治意識。
 ** 相反的個人戰力極強，有單手破牆的事蹟<s>老娘這拳下去看你要求主垂憐還是求我垂憐</s>，實力最少與弦生並列或之上。
@@ -205,7 +207,8 @@
 ==== 百合園聖亞(百合園セイア) ====
 * CV：[[種崎敦美]]（日）/花鈴（中）/이이로（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''9月29日｜'''身高：'''149cm｜'''興趣：'''解謎、讀書｜
-* '''武器：'''手槍「銳利光彩」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|1=#6633CC|3=彈力裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（泳裝）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''輔助
+* '''武器：'''手槍「銳利光彩」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''輔助
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|1=#6633CC|3=彈力裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（泳裝）
 * {{ruby|聖靈派|桑庫特斯}}代表，原定茶會主席，現負責擔任外務工作，為三人之中最聰明，但也因為說話像謎語而跟另外兩人交談中總有點距離。
 ** 三一的預言者，擁有預知夢的能力，也能通過清醒夢跟他人交流，{{censored|因為預見到奇普托斯毀滅的未來，}}性格也因而變得有些消極厭世。
 * 1-Vol.3開始前因為病弱住院而缺席茶會，而彌香聲稱她遭遇襲擊，光環已經破碎。
@@ -306,7 +309,8 @@
 ==== 劍先弦生(剣先ツルギ) ====
 * CV：[[小林優]]（日）/劉婧犖（中）/천지선（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''6月24日｜'''身高：'''162cm｜'''興趣：'''電影鑑賞、讀書（戀愛小說）｜
-* '''武器：'''霰彈槍｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#2D96D2|3=神秘}}（泳裝）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（泳裝）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+* '''武器：'''霰彈槍「Blood & Gunpowder」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#2D96D2|3=神秘}}（泳裝）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（泳裝）
 * 委員長，民間譯名多為「鶴城」。
 * 三一明面上的最強戰力，號稱是三一的戰略兵器、在戰場上如同破壞神一般將所有敵對目標悉數破壞的狂人。
 ** 擁有超常的恢復能力，受到巡弋飛彈轟炸+聖徒會圍攻重傷後只是卧床一會就恢復全盛狀態。
@@ -335,7 +339,8 @@
 ==== 羽川蓮實(羽川ハスミ) ====
 * CV：[[瀨戶麻沙美]]（日）/張琦（中）/박리나（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''12月12日｜'''身高：'''179cm｜'''興趣：'''讀書、觀察人類｜
-* '''武器：'''狙擊槍「Impalement」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#2D96D2|3=神秘}}（體育服）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（體育服）、{{color|1=#ED2C3D|3=輕裝甲}}（泳裝）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+* '''武器：'''狙擊槍「Impalement」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#2D96D2|3=神秘}}（體育服）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（體育服）、{{color|1=#ED2C3D|3=輕裝甲}}（泳裝）
 * 副委員長，平日代替弦生處理事務，相當於平時首領，在社內備受敬畏。
 ** 民間譯名多為「蓮見」。
 ** 「文武雙全、才色兼備，還很有品味的優秀前輩。只是生氣的時候真的很可怕......」by小春
@@ -369,7 +374,8 @@
 ==== 靜山麻白(静山マシロ) ====
 * CV：[[鬼頭明里]]（日）/柳知蕭（中）/비주언（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''6月5日｜'''身高：'''155cm｜'''興趣：'''爬到高處、寫觀察日記｜
-* '''武器：'''狙擊槍「正義的顯現」｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#2D96D2|3=神秘}}（泳裝）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（泳裝）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''打手
+* '''武器：'''狙擊槍「正義的顯現」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#2D96D2|3=神秘}}（泳裝）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（泳裝）
 * 民間譯名多為「真白」。
 * 在正實委中相對普通的人，僅在涉及到「正義」相關的話題時會變得比較多話。
 ** 對正義的看法最開始是非黑即白，可是在察覺到現實沒有那麼簡單後則感覺很苦惱。
@@ -390,7 +396,8 @@
 ==== 仲正一花(仲正イチカ) ====
 * CV：鷲見友美ジェナ（日）/沐霏（中）/방시우（韓）
 * '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''11月11日｜'''身高：'''163cm｜'''興趣：'''幫助他人、嘗試各種挑戰｜
-* '''武器：'''突擊步槍「Red Dragon」｜'''攻擊類型：'''{{color|1=#6633CC|3=振動}}／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（泳裝）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（泳裝）｜'''職業：'''打手、輔助（泳裝）
+* '''武器：'''突擊步槍「Red Dragon」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（泳裝）｜'''職業：'''打手、輔助（泳裝）
+** '''攻擊類型：'''{{color|1=#6633CC|3=振動}}／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（泳裝）
 * 初登場於1-Vol.3。社內負責仲裁的角色，介於基層部員和高級幹部之間類似中層主管性質的存在，對其他學校之間的關係較為良好。
 ** 課程表唯一會出現在格黑娜學園中央區的實現正義部成員。
 *** 骨子裡討厭格黑娜，只是平常對外壓抑著念頭而沒表現出來。
@@ -432,7 +439,8 @@
 ==== 蒼森美禰(蒼森ミネ) ====
 * CV：[[堀江由衣]]（日）/菊花花（中）/안영미（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''11月23日｜'''身高：'''168cm｜'''興趣：'''收集醫療用品｜
-* '''武器：'''霰彈槍｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（偶像）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''坦克
+* '''武器：'''霰彈槍「救護的證明」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''坦克
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（偶像）
 * 團長，通稱護士長，同時也是次於三大派的有力派系「約翰派」現任首長。
 ** 擁有出席茶會的資格，但因為忙碌於騎士團工作而婉拒。
 *** 伊甸條約簽訂事件後彌香、聖亞都因故無法出席茶會時，在渚的要求下和修女會領導人櫻子一起暫時成為茶會代表，但口直心快的個性讓渚難以應對。
@@ -480,14 +488,15 @@
 ==== 鷲見芹奈(鷲見セリナ) ====
 * CV：涼本あきほ（日）/多多poi（中）/이달래（韓）
 * '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''1月6日｜'''身高：'''156cm｜'''興趣：'''醫院的志工｜
-* '''武器：'''突擊步槍「Tactical Therapy」｜'''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#DA8D34|3=貫穿}}（聖誕節）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（聖誕節）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（聖誕節）｜'''職業：'''治癒師、輔助（聖誕節）
+* '''武器：'''突擊步槍「Tactical Therapy」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（聖誕節）｜'''職業：'''治癒師、輔助（聖誕節）
+** '''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#DA8D34|3=貫穿}}（聖誕節）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（聖誕節）
 * 通稱小護士。
 * 性格善良，沒辦法放著受傷的人不管，另一方面，對健康相關的話題有時會如同母親一般嘮叨。
 * 行動上接近神出鬼沒，總是能夠在老師健康出問題時迅速到來，似乎還能避開監視設備，怎麼現身仍是個謎。
 ** 《It's our Engine!》序幕在夏萊救助了因營養失調與疲勞而昏倒的良奈<s>並讓老師感到納悶「到底是從哪進來的？」</s>
 ** <s>為此二創常被描寫成老師就算只是小小割傷也會突然冒出來替老師治療的病嬌跟蹤狂</s>
 *** 也因此獲得別名「護士系忍者(救護系ニンジャ)」
-** 但個性仍然是個與年齡相符的女生，要早起緊急出動會哭也怕鬼。
+** 但個性仍然是個與年齡相符的女生，會哭也怕鬼。
 * 1-Vol.3中，有路人學生罵救護騎士團是一群瘋子而感到非常在意並幫美禰作辯駁回說：「團長才不是瘋子！她只是“生錯時代”而已。」
 * 鬢角左側掛著一片粉紅色的羽毛髮飾，因為跟髮色一致常被誤認為是頭髮的一部分。
 * 原版是常駐一星，可在主線H20-1、H24-1、H29-1刷碎片。
@@ -501,7 +510,8 @@
 ==== 朝顏花繪(朝顔ハナエ) ====
 * CV：優木かな（日）/栗噔噔（中）/민아（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''5月12日｜'''身高：'''150cm｜'''興趣：'''跳舞、啦啦隊｜
-* '''武器：'''突擊步槍「Happy Smiley」｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#2D96D2|3=神秘}}（聖誕節）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（聖誕節）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''治癒師
+* '''武器：'''突擊步槍「Happy Smiley」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''治癒師
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#2D96D2|3=神秘}}（聖誕節）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（聖誕節）
 * 通稱大護士。<s>至於哪裡大哪裡小嘛......</s>
 * 專業能力上沒有芹奈那麼優秀，但樂觀又活力滿點的性格總是能鼓舞傷患，而這些傷患總是如同奇蹟一般地逐漸治癒。
 * 因為是朝顏，所以喜歡牽牛花(半無誤)。
@@ -529,7 +539,8 @@
 ==== 歌住櫻子(歌住サクラコ) ====
 * CV：[[加隈亞衣]]（日）/唐雅菁（中）/이다은（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''10月4日｜'''身高：'''160cm｜'''興趣：'''祈禱｜
-* '''武器：'''突擊步槍「淨化之手」｜'''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#ED2C3D|3=爆炸}}（偶像）／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（偶像）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手、輔助（偶像）
+* '''武器：'''突擊步槍「淨化之手」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手、輔助（偶像）
+** '''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#ED2C3D|3=爆炸}}（偶像）／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（偶像）
 * 修女會的領導人，通稱修女長<s>、哇比、覺悟</s>。
 ** 有著優秀的政治手腕，另外還有閱讀古代語的能力。
 *** 不過修女會已經很久沒有介入三一政治圈，伊甸條約事件後為了能盡快熟悉環境請花子當顧問，可是對花子開黃腔與破天荒的發言非常困惑。
@@ -561,7 +572,8 @@
 ==== 若葉日向(若葉ヒナタ) ====
 * CV：[[日高里菜]]（日）/李婢妃（中）/송하림（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''5月17日｜'''身高：'''166cm｜'''興趣：'''祈禱、整理整頓｜
-* '''武器：'''手槍｜'''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#ED2C3D|3=爆炸}}（泳裝）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（泳裝）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（泳裝）｜'''職業：'''打手
+* '''武器：'''手槍「Blessing」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（泳裝）｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#ED2C3D|3=爆炸}}（泳裝）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（泳裝）
 * 通稱大修女。<s>大與小的標準請參照芹奈和花繪</s>
 **<s>論服裝上比其他修女更不知羞恥，形象卻沒比其他兩位露臉的更加崩壞</s>
 * 有著比常人更大的力量，1-Vol.3中掀起大片瓦礫將壓在下面的老師救出來。
@@ -582,7 +594,8 @@
 ==== 伊落瑪麗(伊落マリー) ====
 * CV：[[小澤亞李]]（日）/曹雅雯（中）/신나리（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''9月12日｜'''身高：'''151cm｜'''興趣：'''祈禱、思考｜
-* '''武器：'''手槍「Piety」｜'''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#ED2C3D|3=爆炸}}（偶像）／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（偶像）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（體育服、偶像）｜'''職業：'''輔助、治癒師（體育服、偶像）
+* '''武器：'''手槍「Piety」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（體育服、偶像）｜'''職業：'''輔助、治癒師（體育服、偶像）
+** '''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#ED2C3D|3=爆炸}}（偶像）／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（偶像）
 * 修女會的...總之就是修女。通稱小修女。
 ** 手持武器的原型很明顯是知名的大火力手槍「沙漠之鷹」，但甚少人見過她開槍。
 ** 體育服版揭示把手槍當成發令槍使用，有時會把槍口指向不良學生。
@@ -636,7 +649,8 @@
 ==== 杏山千紗(杏山カズサ) ====
 * CV：夏吉ゆうこ（日）/星狸（中）/박시윤（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''8月5日｜'''身高：'''155cm｜'''興趣：'''「平凡地」吃甜點｜
-* '''武器：'''機槍「馬比諾吉昂」<ref>彙編自中世紀威爾斯語手稿或口傳的故事集，書中收錄了威爾斯神話以及亞瑟王傳說的故事等等，其中就有包含凱西帕魯格的詩作；另外韓國MMORPG《瑪奇》的標題就是源自於這個故事集</ref>｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}（樂團）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（樂團）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+* '''武器：'''機槍「馬比諾吉昂」<ref>彙編自中世紀威爾斯語手稿或口傳的故事集，書中收錄了威爾斯神話以及亞瑟王傳說的故事等等，其中就有包含凱西帕魯格的詩作；另外韓國MMORPG《瑪奇》的標題就是源自於這個故事集</ref>｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}（樂團）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（樂團）
 * 看起來有些冷酷的女孩，通稱甜點貓。
 ** 因為個人劇情和每週小劇場的女友氣場實在太過強大，又名女友貓。<s>愛莉覺醒後被壓制，又變成女友養的貓</s>
 ** 雖然是貓娘但不是很喜歡貓，有貓舌頭而吃不了太熱的食物。
@@ -669,14 +683,14 @@
 ==== 柚鳥夏(柚鳥ナツ) ====
 * CV：[[長繩麻理亞|長縄麻理亞]]（日）/魚一（中）/강새봄（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''12月4日｜'''身高：'''152cm｜'''興趣：'''浪漫的事物、思索｜
-* '''武器：'''衝鋒槍「Beyond the Lumination」｜'''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#ED2C3D|3=爆炸}}（樂團）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（樂團）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''坦克、治癒師（樂團）
+* '''武器：'''衝鋒槍「Beyond the Lumination」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''坦克、治癒師（樂團）
+** '''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#ED2C3D|3=爆炸}}（樂團）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（樂團）
 * 有點電波和中二的女孩。通常是甜點部的事件啟動者。
 ** 「Sugar rush」的鼓手。
 * 時常沒來由地進行帶有些許哲學性質的發問，但學識尚且不足導致沒有中心思想，以至這些發問最後常常淪為廢話<s>簡單來說就是幹話王</s>
 * 個人劇情中會向老師傳授甜點的浪漫之處，教材包括阿芙佳朵<ref>是一種以咖啡為基底的義大利甜點。一杯阿芙佳朵包括杯底的義大利濃縮咖啡和覆蓋在上面的冰淇淋</ref>等甜點。
 * 與喜美相反，非常的喜歡牛奶。
-* 最常拿「凱西‧帕魯格」揶揄千紗<s>也因此常常被揍</s>。
-** <s>夏：「我是不會向暴力屈服的！」</s>
+* 最常拿「凱西‧帕魯格」揶揄千紗<s>也因此常常被揍</s>。<s>夏：「我是不會向暴力屈服的！」</s>
 * 《Serenade Promenade》後日談裡一句「為什麼不願意放下可愛，要讓自己成為真正的怪物啊！」惹怒千紗跟喜美，之後被狠狠教訓直到愛莉勸阻才作罷。
 * 《Code Box 逼近千年的黑影 ～一個問題與兩個答案～》中與屬性相近的聖亞在無言中達成了共識，讓喜美直呼可怕。
 * 原版是常駐三星。EX技是<s>喝牛奶</s>自體回復+弱化解除。
@@ -695,7 +709,8 @@
 ==== 栗村愛莉(栗村アイリ) ====
 * CV：水森ちこ<ref>原藝名「杉村ちか子」，2024/07/01之後更換藝名為「水森ちこ」。</ref>（日）/張宇琦（中）/오로아（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''1月30日｜'''身高：'''160cm｜'''興趣：'''採訪甜點店、茶會｜
-* '''武器：'''衝鋒槍「清爽薄荷巧克力」｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（樂團）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（樂團）｜'''職業：'''輔助、打手（樂團）
+* '''武器：'''衝鋒槍「清爽薄荷巧克力」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（樂團）｜'''職業：'''輔助、打手（樂團）
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（樂團）
 * 看起來溫和開朗的女孩，在社團裡擔任剎車定位。
 ** 喜歡巧克力薄荷，曾經買過巧克力薄荷口味的泡麵...<s>奇普托斯連這種東西也有賣啊？</s>
 * 甜點部和「Sugar rush」兩方創設者，可說是實質上的骨幹，但本人毫無自覺。
@@ -723,13 +738,14 @@
 ==== 伊原木喜美(伊原木ヨシミ) ====
 * CV：真野あゆみ（日）/趙佚（中）/김순미（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''8月29日｜'''身高：'''146cm｜'''興趣：'''參加活動、收集限定版甜點｜
-* '''武器：'''突擊步槍「Sweet Driver」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}（樂團）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（樂團）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（樂團）｜'''職業：'''打手
+* '''武器：'''突擊步槍「Sweet Driver」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（樂團）｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}（樂團）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（樂團）
 * 對自己的身高(146cm)有些在意的女孩。
 ** 由於身高因素常被人當吉祥物看待，即使做出威嚇的表情也沒有任何壓制力。
 ** 不喜歡牛奶，為了早日變成真正的大人而天天喝至少一公升，但幾乎沒有效果……
 * 在甜點部中算是常識人，受個性問題很容易被戲弄後爆炸。
 ** 對老師有好感，但非常介意自己的嬌小體型不受喜歡，相處時也往往因為傲嬌發作而逃走。
-** 相比其他學生，算是老師在三一裡少數會直接調侃的對象
+** 相比其他三一學生，算是老師少數會直接調侃的對象
 * 擅於觀察外理解力很強，像是很快就看穿澪紗常跑來找千紗其實是怕寂寞。
 ** 除此之外也是甜點部裡最擅長和外人溝通交流，即使是剛認識沒多久的他校學生也能很快成為朋友<s>，只是單獨面對澪紗時還是會尷尬</s>。
 * 「Sugar rush」的吉他手。雖是倉促下組成的樂團，但抱持著要做就要做好的理念。樂團標誌、象徵與服裝都是她設計出來的。
@@ -754,7 +770,8 @@
 ==== 守月鈴美(守月スズミ) ====
 * CV：社本悠（日）/小瑾（中）/김윤채（韓）
 * '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''8月31日｜'''身高：'''162cm｜'''興趣：'''巡邏、散步｜
-* '''武器：'''突擊步槍「Safety」｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#6633CC|3=振動}}（魔法少女）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（魔法少女）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''輔助
+* '''武器：'''突擊步槍「Safety」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''輔助
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#6633CC|3=振動}}（魔法少女）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（魔法少女）
 * 與冷靜的外表相反，有著強烈正義感的女孩。
 ** 對自己的女子力評價很低，被老師當成女孩子對待時反而會不知所措。
 * 因為愛用閃光彈而被人稱「三一的行走閃光彈」。
@@ -785,7 +802,8 @@
 ==== 宇澤澪紗(宇沢レイサ) ====
 * CV：根本京里（日）/虚元（中）/채림（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''5月31日｜'''身高：'''153cm｜'''興趣：'''申請決鬥、自我介紹｜
-* '''武器：'''霰彈槍「SHOOTING☆STAR」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#6633CC|3=振動}}（魔法少女）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（魔法少女）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（魔法少女）｜'''職業：'''坦克、治癒師（魔法少女）
+* '''武器：'''霰彈槍「SHOOTING☆STAR」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（魔法少女）｜'''職業：'''坦克、治癒師（魔法少女）
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#6633CC|3=振動}}（魔法少女）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（魔法少女）
 * 有點中二病的成員。給自己取了「自警團的ACE」、「大家的偶像」、「正義的使徒」、「三一的審判者」、「三一的騎士」等雜七雜八的稱號。
 ** 「熱血笨蛋。」 by 杏山千紗
 * 因髮色而暱稱「芋頭」或「芋泥」。
@@ -802,9 +820,12 @@
 *** <s>之後把鈴美也找來，使其成為第六人。</s>
 * 外貌看起來偏幼，實際上比千紗還要大兩個多月。
 *《魔法少女Heavy Caliber ～艾拉的野心與正義的資格～》中提及過去曾被鈴美所救而憧憬對方，因此加入自警團。
-** 聽到鈴美一度想要退出自警團而極力勸說，後日談裡鈴美決定留在自警團後放下擔憂。
+** 聽到鈴美一度想要退出自警團而極力勸說，後日談鈴美決定留在自警團後放下擔憂。
 ** 同時也是魔法少女Heavy Caliber的愛好者，可以洋洋灑灑地說出一長串內容，令鈴美聽得似懂非懂。
-* 原版是常駐三星。EX技是三個扇形攻擊+自解一個弱化狀態。
+* <s>被虐狂屬性疑惑</s>
+** 日版在魔法少女版志美子實裝後，如果隊伍內有魔法少女版鈴美、魔法少女版澪紗的話會有勝利互動畫面
+*** 整體畫面是從[https://www.facebook.com/photo?fbid=982201267651445&set=a.284833587388220 官方四格逆流回來]<s>，然而踩屁股時居然有愛心特效</s>
+* 原版是常駐三星，EX技是3費三個扇形攻擊+自解一個弱化狀態。
 ** 攻擊方式是右擊→左擊→中央擊。只有正中一條線的目標會吃到三發。
 ** 子技能與EX技連動，使被擊中的目標降防+挑釁。
 ** 星野+夏的混合形態，做為機能角的應用力不錯，但論專用度比不上上述兩人。
@@ -831,7 +852,8 @@
 ==== 古關憂(古関ウイ) ====
 * CV：[[後藤沙緒里]]（日）/蒜蓉汪汪（中）/이새아（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''4月23日｜'''身高：'''165cm｜'''興趣：'''讀書、管理書、古書研究｜
-* '''武器：'''狙擊槍「消音器」｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#DA8D34|3=貫穿}}（泳裝）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#6633CC|3=彈力裝甲}}（泳裝）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''輔助
+* '''武器：'''狙擊槍「消音器」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''輔助
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#DA8D34|3=貫穿}}（泳裝）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#6633CC|3=彈力裝甲}}（泳裝）
 * 委員長，人稱「古書館的魔術師」<s>、「[[帕邱莉‧諾蕾姬|不動的大圖書館]]」、「蔚藍的文香」</s>。
 * 大部份時間都住在古書館內進行古書解讀、管理和保養。比起接觸人更喜歡接觸書本，會以「這孩子」稱呼館內藏書。
 ** 學識造詣極高，除了讀寫古代語的能力之外還精通歷史、考古學和神學，所以常被要求破譯古文或是修復古物的工作。
@@ -873,9 +895,10 @@
 ==== 圓堂志美子(円堂シミコ) ====
 * CV：[[富田美憂]]（日）/白燈（中）/김나혜（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''11月30日｜'''身高：'''157cm｜'''興趣：'''讀書、做書籤｜
-* '''武器：'''突擊步槍「Library Roller」｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''輔助
+* '''武器：'''突擊步槍「Library Roller」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（魔法少女）｜'''職業：'''輔助、打手（魔法少女）
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}
 * 將三一圖書館藏書全數閱讀的書痴，與他人互動時總是思考著「這個人會適合讀什麼書」。
-** 有驚人的速讀功力，能在不到一分鐘內就看完一本漫畫，動畫也能以30倍速只花50秒就看完一集，整套共600集的動畫被她熬夜用八小時看完。
+** 有驚人的速讀功力，能在一分鐘內看完一本漫畫，動畫也能以30倍速只花50秒就看完一集，整套共600集的動畫被她熬夜用八小時看完。
 * 會定時前往古書館和憂換班，強迫平日宅在古書館的憂到外面去透個氣。
 ** <s>待機畫面總是會打開窗簾讓憂見光死</s>
 * <s>比起憂，她才是真正的隱藏巨乳</s>{{ref|其實在設定集中的小人草圖就能看到這點}}
@@ -886,11 +909,16 @@
 ** 不論是服裝下半身部分的開叉角度還是總體恥度都更甚於櫻子的「覺悟套裝」，消息釋出當下X上就以「{{ruby|志美子的覺悟|シミコの覚悟}}」tag登上了趨勢榜。
 ** 後日談寫到為了把角色扮演好做了相當多的預習：除了魔法少女的漫畫，還看了現代犯罪心理學、大眾煽動術、乙級服裝設計等書籍，並親自設計戲服與進行排練。<s>突然大喝把躲起來偷看的憂嚇暈了</s>
 ** 生放送後隔天Pixiv日閱覽數暴增到十五萬以上<s>，[https://x.com/ayamy_garubinu/status/1979936963600748876? 連繪師都感動落淚發文]</s>
-** <s>畢竟要演反派若沒有如此毅力是不可能擔當的，但都讓觀眾看見其覺悟了卻要等到隔年才有機會實裝，根本是露骨的飢餓行銷</s>
-* 遊戲中是常駐一星。EX技是丟書堆當掩體+強化友軍防禦力。
-** 相對於靜子，其他技能都是防禦導向。乍看之下好像比較符合定位，但在極端攻擊導向的遊戲系統下毫無用處。
+** <s>畢竟要演反派若沒有如此毅力是不可能擔當的，但都讓觀眾看見其覺悟了卻要等到隔年復刻才得以實裝，根本是露骨的飢餓行銷</s>
+* 原版是常駐一星，EX技是3費丟書堆當掩體+強化友軍防禦力。
+** 相對於靜子技能都是防禦導向。乍看之下好像比較符合定位，但在極端攻擊導向的遊戲系統下毫無用處。
 ** <s>愛書的圖書委員拿書堆擋子彈...這應該怎麼吐槽？</s>
 ** <s>[https://www.bilibili.com/video/BV1Lg411E7Xw/ 角色性能已經低到連負責的繪師都嫌棄自己這個女兒的程度。]</s>
+* 魔法少女版是常駐三星，EX技是圓形範圍攻擊。
+** 基本技是一定時間圓形範圍內給予除自己外的我方'''爆傷抵抗率下降'''，並提升自己的攻擊力
+** 子技能是對中型敵人有額外傷害加成
+** <s>用繩子綁住目標時會連自己也綁起來，可見沒有玩SM的才能。</s>
+** <s>專用家具互動是以這副打扮在拍棉被。(無誤)</s>
 
 === 補課部 ===
 * 由渚設立，將課業成績不理想學生強制編入的社團，邀請老師作顧問就此揭開1-Vol.3序幕。
@@ -908,13 +936,13 @@
 ** 實際緣由是比賽前晚日步美想到了使用乾冰充當製冷劑來暫時頂替損壞的蒸發器，但幫忙送包裹的伊吹把房號616與919看顛倒，於是她們反而收到了原本要送到真琴房間的兩套賽車女郎裝。
 ** 原本與對策委員會打的兩敗俱傷，同時發現從遠處偷襲的「肅清君」和想趁機溜過但不慎被抓包的「小狗號」
 *** 本來日步美衡量過戰車狀態後打算見死不救，看在小春提出驚人點子下決定幫忙
-*** 在「肅清君」打算開火時直接捨身衝撞，雖然「十字軍醬」因此受到砲擊報廢，也替「小狗號」爭取了點時間反擊
+*** 在「肅清君」打算開火時直接捨身衝撞，雖然「十字軍醬」因此受到砲擊報廢，也替「小狗號」爭取些許時間反擊
 
 ==== 阿慈谷日步美(阿慈谷ヒフミ) ====
 * CV：[[本渡楓]]（日）/米糊zzZ（中）/박신희（韓）
 * '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''11月27日｜'''身高：'''158cm｜'''興趣：'''收集佩洛洛商品、購物、與人談心｜
 * '''武器：'''突擊步槍「My Necessity」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（泳裝）｜'''職業：'''輔助、T.S.（泳裝）、打手（賽車）
-* '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}（賽車）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（泳裝）、{{color|1=#2D96D2|3=特殊裝甲}}（賽車）
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}（賽車）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（泳裝）、{{color|1=#2D96D2|3=特殊裝甲}}（賽車）
 * 一名外貌和成績都不出眾，為人圓滑且品性善良、感情豐富的少女。
 ** 看似童顏嬌小，其身高158cm比白子和優香高一點。
 ** 有點冒失且迷糊，總是因算錯日子或時間而翹掉重要考試去買Momo Friends限時周邊。
@@ -945,7 +973,7 @@
 *** 梓「關於這點，我不予置評。」
 *** 舞彩「這樣的反應，好像已經算是一種回答了呢.....」
 ** 由千秋透漏是「格黑娜盃」長期盤據第二名外號「{{Ruby|妖精女王|Titania}}」的車手，連潔莉諾都不敢輕忽大意
-*** 在車內可光靠聽力就能辨別砲彈種類，連梓都不禁感嘆
+*** 在車內可光靠聽力就能辨別砲彈種類，讓梓都不禁感嘆
 *** <s>即便如此她還是會強調自己是平凡人</s>
 * 偶像團體イタズラ☆ストレート成員之一。
 **<s>於2025年6月23日小劇場東窗事發，雖然渚氣到想用蛋糕捲對老師嚴刑逼供，最後還是開心地拿著螢光棒看筆電裡的表演</s>
@@ -971,7 +999,7 @@
 * CV：[[種田梨沙]]（日）/葛子瑞（中）/김예림（韓）
 * '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''12月26日｜'''身高：'''149cm｜'''興趣：'''無→就快決定了……應該吧（賽車）｜
 * '''武器：'''突擊步槍「Et Omnia Vanitas」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（賽車）｜'''職業：'''打手、輔助（賽車）
-* '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#2D96D2|3=神秘}}（泳裝）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（泳裝）、{{color|1=#2D96D2|3=特殊裝甲}}（賽車）｜
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#2D96D2|3=神秘}}（泳裝）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（泳裝）、{{color|1=#2D96D2|3=特殊裝甲}}（賽車）
 * 轉學生，在學校相當於國家的奇普托斯裡是很稀有的存在。
 * 編入原因除了考試成績不及格，還有多次與其他學生起衝突。
 ** 因為少言寡語、表情淡漠和與其他人械鬥而被不明真相的學生稱為「冰之魔女」，是讓正實委感到頭痛的問題學生之一。
@@ -1021,7 +1049,8 @@
 ==== 下江小春(下江コハル) ====
 * CV：赤尾ひかる（日）/小魚乾（中）/김성화（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''4月16日｜'''身高：'''148cm｜'''興趣：'''幻想、妄想、收集色情雜誌｜
-* '''武器：'''狙擊槍｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#2D96D2|3=神秘}}（泳裝）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''治癒師、打手（泳裝）
+* '''武器：'''狙擊槍「Justice Black」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''治癒師、打手（泳裝）
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#2D96D2|3=神秘}}（泳裝）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}
 * 正實委成員，因為成績下滑面臨留級危機而被編入補課部。是唯一一個身兼兩社團的學生，遊戲中以補課部為主。
 ** 私下向老師自稱是派來監視補課部運作的間諜，但本人確實是缺乏學科學習能力，真正需要補習的學生。
 ** 與其他三人相比並沒有特別被懷疑的地方，但傳聞蓮實<s>因為被說胖</s>跟格黑娜不和，渚為了避免正實委在條約締結準備期間搗亂，就把跟蓮實較為親近的小春當人質併入補課部。
@@ -1053,7 +1082,8 @@
 ==== 浦和花子(浦和ハナコ) ====
 * CV：豊田萌絵（日）/王雅涵（中）/이새아（韓）
 * '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''1月3日｜'''身高：'''161cm｜'''興趣：'''散步｜
-* '''武器：'''突擊步槍「Honest Wish」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#6633CC|3=振動}}（泳裝）／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（泳裝）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（泳裝）｜'''職業：'''治癒師、打手（泳裝）
+* '''武器：'''突擊步槍「Honest Wish」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（泳裝）｜'''職業：'''治癒師、打手（泳裝）
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#6633CC|3=振動}}（泳裝）／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（泳裝）
 * 看起來是個淑女，實際上是個淑女(意味深)，人稱車王。
 ** {{ruby|默如天才，語如變態，行如暴露狂|黙れば天才、喋ると変態、歩く姿は露出狂}}。
 ** 對各種色情話題和行動毫不忌諱，對話中滿滿的性暗示，本人也會公然在校區穿泳裝四處走動，1-Vol.3開場就是因此而被正實委抓起來。

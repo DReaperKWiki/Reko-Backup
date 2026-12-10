@@ -46,13 +46,14 @@
 ==== 調月莉央(調月リオ) ====
 * CV：[[Lynn]]（日）/（中）/김푸름（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''6月6日｜'''身高：'''171cm｜'''興趣：'''設計｜
-* '''武器：'''手槍「立案者」｜'''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#ED2C3D|3=爆炸}}（臨戰）／'''裝甲類型：'''{{color|1=#6633CC|3=彈力裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（臨戰）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（臨戰）｜'''職業：'''輔助、打手（臨戰）
+* '''武器：'''手槍「立案者」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（臨戰）｜'''職業：'''輔助、打手（臨戰）
+** '''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#ED2C3D|3=爆炸}}（臨戰）／'''裝甲類型：'''{{color|1=#6633CC|3=彈力裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（臨戰）
 * 會長，控管千年的{{wp|一九八四|{{ruby|大姐頭|Big Sister}}}}，擁有一支龐大的AMAS機器兵團，只有陽葵級別的駭客才有能耐奪取操控權限。
 ** <s>在劇情裡表現得像是千年公敵，全校叫得出名的學生除了季之外都和她做對</s>。
-*** 對自己不受歡迎之事也有自覺，看似無所謂，其實很渴望他人認同，也對沒有人能理解自己感覺很受傷。
-* 技術高超的駭客與天才程式設計員，設下的密碼程式即使是陽葵也難以破解，唯獨小雪能靠直覺與天份成功解析。
+*** 對自己不受歡迎之事有自覺，然而內心其實很渴望獲得他人認同，也對沒有人能理解自己感覺很受傷。
+* 有著高超的程式設計與駭客技術，設下的密碼程式即使是陽葵也難以破解，唯獨小雪能靠直覺與天份成功解析。
 ** 除此之外還擅長機械工程、藥物學，是千年最出色且近乎全能的天才。
-* 典型的效益主義者，決定好目標就會毫不猶豫執行，為了達成目的不惜運用強硬手段，優香與乃愛都無法理解她的想法，在1-Vol.2-2擔當反派留下不少惡評。
+* 典型的效益主義者，決定好目標就會毫不猶豫執行，為了達成目的不惜運用強硬手段，連優香與乃愛都無法理解她的想法，在1-Vol.2-2擔當反派留下不少惡評。
 ** 其實是因為不太能理解他人的感情，所以比起花時間說服，不如直接強硬支配還更有效率。
 *** 1-Vol.2-1藉由與陽葵合作安排研討會和遊戲開發部起爭議來探查愛麗絲，從中得到其存在會引導奇普托斯走向毀滅的結論而囚禁了意見不同的陽葵
 ** [[蝙蝠俠|凡事皆有預備方案、像是對本校最強戰力準備了在不聽令時可以壓制她的人，身邊的親隨也準備好了萬一對方叛變的反制手段。]]
@@ -73,7 +74,7 @@
 * 1-Vol.Ex-3尾聲回到千年，被優香帶去一對一「談話」。
 ** 雖然被正論辯駁到精神憔悴，但論其貢獻和才能在千年無人可及下能省去估計四天三夜的開會流程等原因，迴避掉被免職的下場
 *** 「有一件事...我清楚的明白了...。真相...有時...是會收割人的精神的...」（倒地）
-* 除了數秘術的黑服之外，目前已知唯一向「無名諸神」相關進行研究的角色，甚至自詡是全奇普托斯最理解無名諸神的人。
+* 除了數秘術的黑服之外，是目前已知唯一向「無名諸神」相關進行研究的學生，甚至自詡是全奇普托斯最理解無名諸神的人。
 ** 早在故事開始前就已經研究其遺產，著手於應對威脅奇普托斯的危機。
 *** 小雪破解金庫密碼肆意用研討會名義發放債券風波時<ref>即C&C兔女郎活動。</ref>，趁亂挪動資金建造了要塞都市埃里都<ref>埃利都在現實中是座位於兩河流域南部的古城，傳說是美索不達米亞文明乃至全人類歷史上最古老的城市。</ref>。
 ** {{censored|就是因為對「無名諸神」的研究很深，才能破解方舟阿特拉哈希斯內的空間跳躍程式，反過來將其作為方舟攻略組在烏特納匹什提姆失去動力後無法撤離方舟的逃脫手段。}}
@@ -127,7 +128,8 @@
 ==== 早瀨優香(早瀬ユウカ) ====
 * CV:春花らん（日）/小敢（中）/신나리（韓）
 * '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''3月14日｜'''身高：'''156cm｜'''興趣：'''計算｜
-* '''武器：'''衝鋒槍「Logic & Reason」｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#2D96D2|3=神秘}}（體育服）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（體育服）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''坦克
+* '''武器：'''衝鋒槍「Logic & Reason」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''坦克
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#2D96D2|3=神秘}}（體育服）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（體育服）
 * 會計，有著適合職務的強大計算能力。
 ** 即使時刻替C&C與工程師部收拾善後、被內鬼侵吞大筆資金也能撐住千年財務不至於破產，營運能力可能遠超老師們的想像。
 ** 不過因過度重視數字計算有時會顯得不近人情，本人也有自覺。
@@ -183,7 +185,8 @@
 ==== 生鹽乃愛(生塩ノア) ====
 * CV:[[鈴代紗弓]]（日）/陳雨（中）/채림（韓）
 * '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''4月13日｜'''身高：'''161cm｜'''興趣：'''讀書、背誦｜
-* '''武器：'''手槍「書記的表決」｜'''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#DA8D34|3=貫穿}}（睡衣）／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（睡衣）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''輔助、打手（睡衣）
+* '''武器：'''手槍「書記的表決」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''輔助、打手（睡衣）
+** '''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#DA8D34|3=貫穿}}（睡衣）／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（睡衣）
 * 書記，有著適合職務的強大記憶力。
 ** 能夠記住曾經審核過的各種專利申請文件，甚至單靠設計圖推測成品的型態和機能。
 ** 個人劇情中更顯示她對老師的觀察紀錄可以重述其一舉一動且精準到秒，讓老師顯得非常的不自在。
@@ -220,7 +223,8 @@
 ==== 黑崎小雪(黒崎コユキ) ====
 * CV：乾夏寧（日）/曾彤（中）/김보나（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''2月14日｜'''身高：'''149cm｜'''興趣：'''測試運氣、逃稅｜
-* '''武器：'''機槍「『銃』來」<ref>日文為「マリ・ガン」，名字來源可能是「マリガン（mulligan）」，意指非正式高爾夫球場合的不計罰桿重打一次行為，與卡牌遊戲手牌的開局重抽</ref>｜'''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（睡衣）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（睡衣）｜'''職業：'''打手、輔助（睡衣）
+* '''武器：'''機槍「『銃』來」<ref>日文為「マリ・ガン」，名字來源可能是「マリガン（mulligan）」，意指非正式高爾夫球場合的不計罰桿重打一次行為，與卡牌遊戲手牌的開局重抽</ref>｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（睡衣）｜'''職業：'''打手、輔助（睡衣）
+** '''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（睡衣）
 * 研討會成員兼問題學生，代號「白兔」。
 * 對密碼有著神奇的直覺，不管是物理型還是數位型的密碼鎖都能輕易破解，但本人沒有意識到其天賦價值。
 * 道德觀極為低下，曾經搞過把資料庫整個格式化的惡劣事蹟。
@@ -261,10 +265,11 @@
 ==== 各務千尋（各務チヒロ） ====
 * CV：山村響（日）/烤梨（中）/김현지（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''4月26日｜'''身高：'''160cm｜'''興趣：'''選購電子產品｜
-* '''武器：'''突擊步槍｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''打手
+* '''武器：'''突擊步槍｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}
 * 副部長，因部長兼職其他社團，現在是實質上的部長。
 * 以優秀的駭客專業協助千年、他校和企業網路安全系統的開發與維護。
-** 就駭客技術來說遠勝小玉、真紀、晴三人，即使三者聯手也沒法勝過。
+** 就駭客技術來說遠勝小玉、真紀、晴，即使三人聯手也沒法勝過。
 ** 訊息安全意識很強，常提醒能接觸到不少重要資料的老師要保護好數據資料，像是定期修改並設置複雜的登入密碼、平板電腦記得鎖定螢幕等等。
 * 由於工作性質總是在外協助維護伺服器、與企業簽訂安全協議，並常常在夜裡執行維護工作而熬夜。
 ** 所以在劇情上是貝里塔斯最晚也最少次登場，但老師能理解她的為人處世與工作重要性，這讓她感到十分欣慰。
@@ -281,7 +286,8 @@
 ==== 音瀬小玉（音瀬コタマ） ====
 * CV：高川みな（日）/嚴嚴子（中）/이은조（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''1月5日｜'''身高：'''158cm｜'''興趣：'''無線通訊、竊聽｜
-* '''武器：'''手槍「Echo Link」｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#DA8D34|3=貫穿}}（露營）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（露營）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（露營）｜'''職業：'''輔助
+* '''武器：'''手槍「Echo Link」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（露營）｜'''職業：'''輔助
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#DA8D34|3=貫穿}}（露營）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（露營）
 * 典型的網路宅，現實世界不擅長與他人對話，到網路上就會變得多話。
 ** 平時面無表情，實際上感情豐富，還意外的很有獻身精神。
 * 喜歡監聽他人對話，連老師也會被偷裝竊聽器和GPS，雖然因此被訓話仍死性不改。
@@ -302,7 +308,8 @@
 ==== 小塗真紀（小塗マキ） ====
 * CV：[[三上枝織]]（日）/金娜（中）/변혜숙（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''8月1日｜'''身高：'''149cm｜'''興趣：'''畫圖、玩遊戲｜
-* '''武器：'''機槍「Auto Lacquer」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}(露營)／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}(露營)｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（露營）｜'''職業：'''打手
+* '''武器：'''機槍「Auto Lacquer」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（露營）｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}(露營)／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}(露營)
 * 喜歡塗鴉的調皮少女，現時貝里塔斯的徽章就是由她設計。
 ** 會不分場所到處塗鴉，個人劇情中就曾經因此被關進派出所要老師過去撈人。
 * 《電腦新春行進曲》將髮型由糰子頭換成雙麻花辮之後人氣暴增，明明沒有實裝其討論度和二創圖數量卻超過了晴和小玉。
@@ -326,7 +333,8 @@
 ==== 小鈎晴（小鈎ハレ） ====
 * CV：貝原怜奈（日）/秦文靜（中）/이달래（韓）
 * '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''4月19日｜'''身高：'''153cm｜'''興趣：'''玩遊戲、看電影｜
-* '''武器：'''突擊步槍「Auto Aimer」｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（露營）｜'''職業：'''輔助
+* '''武器：'''突擊步槍「Auto Aimer」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（露營）｜'''職業：'''輔助
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}
 * 在千年學生中也是屈指可數的天才，為千年開發出許多先進機器，圍繞在身邊的無人機「雅典娜」便是她的傑作。
 ** 駭客能力仍然在陽葵和千尋之下。
 * 跟屬性相近的陽葵相比在社交上比較接近正常人。
@@ -353,7 +361,8 @@
 ==== 明星陽葵（明星ヒマリ） ====
 * CV：[[野上尤加奈|ゆかな]]（日）/王夢雅（中）/김채린（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''12月10日｜'''身高：'''162cm｜'''興趣：'''確認今天的運勢、所有的神祕事物｜
-* '''武器：'''手槍「高嶺之花」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#6633CC|3=彈力裝甲}}（臨戰）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''輔助、T.S（臨戰）
+* '''武器：'''手槍「高嶺之花」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''輔助、T.S（臨戰）
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#6633CC|3=彈力裝甲}}（臨戰）
 * 原貝里塔斯部長，因莉央要求任職特異現象搜查部部長。民間譯名為「日鞠」，通稱輪椅、otto。
 ** 因不明原因不良於行，平日全靠一張高科技輪椅代步。
 *** 從個人劇情中可知雙腳不是完全不能動，會用輪椅代步有很大可能只是為了保存體能。
@@ -412,7 +421,8 @@
 ==== 和泉元英美（和泉元エイミ） ====
 * CV：松永あかね（日）/梁瑞雪（中）/문지영（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''5月1日｜'''身高：'''167cm｜'''興趣：'''發呆、聽音樂｜
-* '''武器：'''霰彈槍「Multi Tactical」、狙擊槍（臨戰）｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#2D96D2|3=神秘}}（泳裝）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（泳裝）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（泳裝）｜'''職業：'''坦克、輔助（泳裝）、打手（臨戰）
+* '''武器：'''霰彈槍「Multi Tactical」、狙擊槍「Multi-Tactical Finisher」（臨戰）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（泳裝）｜'''職業：'''坦克、輔助（泳裝）、打手（臨戰）
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#2D96D2|3=神秘}}（泳裝）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（泳裝）
 * 部份翻譯為「艾米」。平時不常說話，總是像發呆那樣站在一邊，讓人猜不透她究竟在想些什麼。
 * 效率廚(無誤)，對研討會指派的任務傾向以最快速的方式完成。
 ** 從身上還貼著膏藥這點來看，她所謂的「效率」說穿了就是無腦突擊...<s>難怪是高防肉坦</s>
@@ -485,7 +495,8 @@
 ==== 白石詠葉(白石ウタハ) ====
 * CV：青地希望（日）/張若瑜（中）/손선영（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''11月13日｜'''身高：'''162cm｜'''興趣：'''發明、修理｜
-* '''武器：'''<s>砲臺</s> 衝鋒槍「Meister Zero」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#2D96D2|3=神秘}}（應援團）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（應援團）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（應援團）｜'''職業：'''打手
+* '''武器：'''<s>砲臺</s> 衝鋒槍「Meister Zero」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（應援團）｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#2D96D2|3=神秘}}（應援團）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（應援團）
 * 部長，部份譯名為「歌原」。
 ** 行動力強盛，對作為{{Ruby|巨匠|Maestro}}的身份執念深厚。
 ** 專精於硬體工程，主力是自製的全天後二足步行戰鬥用椅子「雷醬」和「雷醬二型」。
@@ -511,7 +522,8 @@
 ==== 貓塚響(猫塚ヒビキ) ====
 * CV：[[名塚佳織]]（日）/小N（中）/박시윤（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''4月2日｜'''身高：'''154cm｜'''興趣：'''購物、cosplay｜
-* '''武器：'''迫擊砲「Fancy Light」｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（應援團）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（應援團）｜'''職業：'''打手
+* '''武器：'''迫擊砲「Fancy Light」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（應援團）｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（應援團）
 * 有著優秀的工學才能，製作出各種各樣的發明，只是都會夾帶一兩個很奇怪的功能。
 ** 多半是自爆，有時是意味不明的藍牙或NFC機能。
 * 有Cosplay的興趣，會採購布料自行製作服裝，也因此負責應援團服裝的製作。
@@ -534,7 +546,8 @@
 ==== 豐見亞都梨(豊見コトリ) ====
 * CV：篠原なるみ（日）/竹子（中）/비주언（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''12月31日｜'''身高：'''151cm｜'''興趣：'''聊天｜
-* '''武器：'''機槍「Professor K」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}（應援團）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（應援團）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''輔助、打手（應援團）
+* '''武器：'''機槍「Professor K」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''輔助、打手（應援團）
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}（應援團）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#2D96D2|3=特殊裝甲}}（應援團）
 * 專精於機械工程學，同時對天文學和歷史也有很豐富的知識，民間譯名多為「[[南小鳥|小鳥]]」或「[[五河琴里|琴里]]」。
 * 喜歡對遇到的各種現象或他人的提問進行說明，然而說明的內容往往過度冗長甚至跑題而顯得聒噪又煩人。
 ** 意外的是，被提問自己的個人情報時反而會害羞到無法回答。
@@ -561,7 +574,8 @@
 ==== 美甘寧瑠(美甘ネル) ====
 * CV：[[小清水亞美]]（日）/二嬌（中）/김보민（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''8月17日｜'''身高：'''146cm｜'''興趣：'''勝利｜
-* '''武器：'''衝鋒槍｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}（兔女郎）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（兔女郎）、{{color|1=#6633CC|3=彈力裝甲}}（制服）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手、坦克（兔女郎）
+* '''武器：'''衝鋒槍「Twin Dragon」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手、坦克（兔女郎）
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}（兔女郎）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（兔女郎）、{{color|1=#6633CC|3=彈力裝甲}}（制服）
 * 領隊，代號[[機動戰士鋼彈00|{{ruby|00|Double O}}]]，外號「[[Artoria Pendragon (Fate)#寶具|誓約勝利的象徵]]」。通稱尼祿。
 * 千年最強戰力，擁有能跟弦生打成平手的強大實力，在狹窄空間近身作戰幾乎無人能敵，1-Vol.2-2裡有不少個人秀場。
 * 1-Vol.2-1對愛麗絲產生興趣便親自試探，以近身作戰的方式壓制對方，逼使其使用近乎同歸於盡的近距離炮擊才被擊退，那一戰散發出的殺氣令愛麗絲凡看到女僕裝就會害怕。
@@ -608,7 +622,8 @@
 ==== 一之瀬明日奈（一之瀬アスナ） ====
 * CV：[[長谷川育美]]（日）/梁爽（中）/김한나（韓）
 * '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''3月24日｜'''身高：'''167cm｜'''興趣：'''襲擊｜
-* '''武器：'''突擊步槍「Surprise Party」｜'''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#ED2C3D|3=爆炸}}（制服）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（制服）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手、輔助（兔女郎、制服）
+* '''武器：'''突擊步槍「Surprise Party」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手、輔助（兔女郎、制服）
+** '''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}、{{color|1=#ED2C3D|3=爆炸}}（制服）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（制服）
 * 代號01（[[仮面ライダーゼロワン|Zero One]]）。C&C的二把手，規定上如果寧瑠不在的話就會由她來管事。
 * 擁有野獸般的直覺，1-Vol.2單憑直覺就突破貝里塔斯和工程部的攔截，把桃井和綠剛好堵在路上<s>，然後正面吃了愛麗絲一發炮擊再起不能</s>。
 ** 執行任務時完全按照本能行動，集體行動時大伙也是讓她自由發揮，總是做出大量令人難以理解的行為，但每次都能取得好成果。
@@ -640,7 +655,8 @@
 ==== 角楯花凜（角楯カリン） ====
 * CV：[[沼倉愛美]]（日）/喵醬（中）/박하진（韓）
 * '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''2月2日｜'''身高：'''170cm｜'''興趣：'''清掃｜
-* '''武器：'''狙擊槍「Hawkeye」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#2D96D2|3=神秘}}（兔女郎）、{{color|1=#ED2C3D|3=爆炸}}（制服）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（兔女郎）｜'''職業：'''打手
+* '''武器：'''狙擊槍「Hawkeye」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>（兔女郎）｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#2D96D2|3=神秘}}（兔女郎）、{{color|1=#ED2C3D|3=爆炸}}（制服）／'''裝甲類型：'''{{color|1=#DA8D34|3=重裝甲}}
 * 代號02([[飛電或人#假面騎士Zero-Two（仮面ライダーゼロツー）|Zero Two]])。在C&C成員中相對接近常識人的存在，擔任寧瑠和朱音的暴走抑制器，然而她鬧起來也不比另外兩人好到哪裡去...
 * 擅長遠距離火力壓制，1-Vol.2就以長距離射擊把桃井和綠給壓制的不敢前進。
 ** 遭到詠葉和響的聯合反制，雖然藉著將詠葉當作肉盾讓響投鼠忌器一度扳回優勢，但隨著響改用照明彈干擾射線而無瑕壓制桃綠兩人。
@@ -664,7 +680,8 @@
 ==== 室笠朱音（室笠アカネ） ====
 * CV：原由実（日）/鍾可（中）/김이안（韓）
 * '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''4月1日｜'''身高：'''164cm｜'''興趣：'''清掃｜
-* '''武器：'''手槍「Silent Solution」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#2D96D2|3=神秘}}（兔女郎）、{{color|1=#ED2C3D|3=爆炸}}（制服）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（兔女郎）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（兔女郎、制服）｜'''職業：'''輔助、打手（兔女郎、制服）
+* '''武器：'''手槍「Silent Solution」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（兔女郎、制服）｜'''職業：'''輔助、打手（兔女郎、制服）
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#2D96D2|3=神秘}}（兔女郎）、{{color|1=#ED2C3D|3=爆炸}}（制服）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}、{{color|1=#DA8D34|3=重裝甲}}（兔女郎）
 * 代號03([[仮面ライダーアウトサイダーズ#假面騎士Zero-Three（仮面ライダーゼロスリー）|Zero Three]])。部份翻譯為「茜」。
 ** 成員中唯一明示具有女僕本職能力，也就是打掃和料理技能，精確地說原本就是女僕而理所當然入部。
 ** C&C真正管事的人，1-Vol.2由她負責與優香聯繫，寧瑠在遊戲間打電動也是她去把人抓回來。
@@ -687,9 +704,10 @@
 
 ==== 飛鳥馬季（飛鳥馬トキ） ====
 * CV：[[石川由依]]（日）/溯浔（中）/김연우（韓）
-* '''班級：'''1年級｜'''年紀：'''16歲｜'''生日：'''8月16日｜'''身高：'''165cm｜'''興趣：'''尋找中→觀看直播（暫定）、遊戲（暫定）、漫畫（暫定）（臨戰）｜
-* '''武器：'''突擊步槍「Secret Time」、手槍「Search & Recon」（臨戰）｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#DA8D34|3=貫穿}}（臨戰）／'''裝甲類型：'''{{color|1=#6633CC|3=彈力裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（兔女郎、臨戰）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手、輔助（臨戰）
-* 代號04(Zero Four)，部份翻譯為「時」，直屬莉央的貼身女僕兼護衛。
+* '''班級：'''1年級｜'''年紀：'''16歲｜'''生日：'''8月16日｜'''身高：'''165cm｜'''興趣：'''尋找中→{{Ruby|觀看直播、遊戲、漫畫|（皆為暫定）}}（臨戰）｜
+* '''武器：'''突擊步槍「Secret Time」、手槍「Search & Recon」（臨戰）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手、輔助（臨戰）
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}、{{color|1=#DA8D34|3=貫穿}}（臨戰）／'''裝甲類型：'''{{color|1=#6633CC|3=彈力裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（兔女郎、臨戰）
+* 代號04(Zero Four)，部份翻譯為「時」，莉央的直屬女僕兼護衛。
 ** 其實是莉央為了避免寧瑠抗命而準備的反制底牌，身上不僅搭載了特殊武裝，在允許下還可以進一步使用集中埃里都全計算能力以及電力的[[鋼鐵人#知名的裝甲|<s>寧瑠殲滅者</s>]]動力裝甲「阿比．舒<ref>其名源自於古巴比倫王，漢摩拉比之孫。</ref>」，藉著幾乎預知未來程度的計算能力彈開或迴避攻擊達到刀槍不入的效果。1-Vol.2-2後期攻克要塞都市埃里都的最大阻礙。
 *** 在C&C眾人的配合下被寧瑠扔進大幅加速的電梯裡，在無法迴避的狹窄環境下戰敗，但此舉也令寧瑠身受重傷而退場。
 ** 1-Vol.2-2結尾因為莉央跑路而無處可去，身為罪魁禍首的她厚著臉皮<s>外加鼻青臉腫的</s>來到C&C為寧瑠舉辦的出院慶祝派對中。
@@ -750,7 +768,8 @@
 ==== 花岡柚子(花岡ユズ) ====
 * CV：寺澤百花（日）/宅會（中）/장미（韓）
 * '''班級：'''1年級｜'''年紀：'''16歲｜'''生日：'''8月12日｜'''身高：'''150cm｜'''興趣：'''遊戲製作｜
-* '''武器：'''榴彈發射器｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}（女僕）、{{color|1=#2D96D2|3=神秘}}（臨戰）／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#6633CC|3=彈力裝甲}}（女僕）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（女僕、臨戰）｜'''職業：'''打手、輔助（臨戰）
+* '''武器：'''榴彈發射器「喵's Dash」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（女僕、臨戰）｜'''職業：'''打手、輔助（臨戰）
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#ED2C3D|3=爆炸}}（女僕）、{{color|1=#2D96D2|3=神秘}}（臨戰）／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#6633CC|3=彈力裝甲}}（女僕）
 * 部長，負責遊戲程序。
 ** 患有社交恐懼症，害怕和其他人打交道，平常習慣躲在<s>柚子[[廚|櫥]]</s>置物櫃裡面。
 *** 原由是製作的遊戲《{{ruby|神話·傳說·編年史|Tales Saga Chronicle}}》原型上傳到網上後遭到猛烈差評和人身攻擊，導致選擇躲在置物櫃裡試圖逃避這一切。
@@ -785,7 +804,8 @@
 ==== 才羽桃井(才羽モモイ) ====
 * CV：[[德井青空]]（日）/蘇枕袖（中）/정해은（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''12月8日｜'''身高：'''143cm｜'''興趣：'''遊戲｜
-* '''武器：'''突擊步槍「Unique Idea」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#6633CC|3=振動}}（女僕）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+* '''武器：'''突擊步槍「Unique Idea」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#6633CC|3=振動}}（女僕）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}
 * 才羽雙子姊姊，負責遊戲劇本，性格活潑，是遊戲開發部的{{ruby|氣氛營造者|Mood Maker}}。
 ** 鬼點子多，有時需要小綠幫忙踩刹車避免暴走。
 *** 社團實質上的骨幹，其他成員都是圍繞著她來行動，1-Vol.2-2受傷昏迷後社團馬上陷入群龍無首的境況
@@ -817,7 +837,8 @@
 ==== 才羽綠(才羽ミドリ) ====
 * CV：高田憂希（日）/閻麼麼（中）/천송이（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''12月8日｜'''身高：'''143cm｜'''興趣：'''畫圖｜
-* '''武器：'''狙擊槍「First Inspiration」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#6633CC|3=振動}}（女僕）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+* '''武器：'''狙擊槍「First Inspiration」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}、{{color|1=#6633CC|3=振動}}（女僕）／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}
 * 才羽雙子妹妹，負責遊戲插畫和視覺設計。相對於姊姊較為冷靜、內向。
 ** 擔任姐姐暴走時的煞車，但有時候自己提出的方案卻更為激進。
 ** 兩人合作時默契極佳，共同作戰時即使跟C&C的精英抗衡也不落下風
@@ -836,7 +857,8 @@
 ==== 天童愛麗絲(天童アリス) ====
 * CV：[[田中美海]]（日）/四白（中）/김가령（韓）
 * '''班級：'''1年級｜'''年紀：'''??歲｜'''生日：'''3月25日｜'''身高：'''152cm｜'''興趣：'''遊戲（尤其是RPG）｜
-* '''武器：'''軌道砲「Supernova」、突擊步槍「Supernova for Abi-Eshuh」（臨戰）；'''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}；'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（女僕）、{{Color|darkcyan|3=複合裝甲}}（臨戰）；'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>；'''職業：'''打手
+* '''武器：'''軌道砲「光之劍：Supernova」、突擊步槍「光之劍：Supernova for Abi-Eshuh」（臨戰）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（女僕）、{{Color|darkcyan|3=複合裝甲}}（臨戰）
 * 沉睡於自治區某個封鎖區域地下設施的謎之[[機器人]]，1-Vol.2裡由桃井、綠和老師尋獲。
 ** 剛出場時是全裸狀態，綠拿她自己的備用衣服換上。
 ** 台座上有疑似型號的「AL-1S」字樣，桃井以此將她命名為「愛麗絲」，本人也接受了。
@@ -887,7 +909,8 @@
 ==== 天童Kei(天童ケイ){{anchor| Kei_GDD }} ==== 
 * CV：[[田中美海]]（日）/四白（中）/김가령（韓）
 * '''班級：'''1年級｜'''年紀：'''??歲｜'''生日：'''3月25日｜'''身高：'''152cm｜'''興趣：'''照顧愛麗絲、打扮、遊戲（本人否認）｜
-* '''武器：'''軌道砲「Luminous Nova」｜'''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}／'''裝甲類型：'''{{Color|darkcyan|3=複合裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''輔助
+* '''武器：'''軌道砲「Luminous Nova」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''輔助
+** '''攻擊類型：'''{{color|1=#2D96D2|3=神秘}}／'''裝甲類型：'''{{Color|darkcyan|3=複合裝甲}}
 * 無名祭司在製造愛麗絲時留下的AI，啟動「無名諸神的王女」AL-1S用的鑰匙人格。
 ** 「Kei」是桃井唸錯Key而得到的稱呼，愛麗絲在1-Vol.2之後背棄了做為毀滅兵器AL-1S的存在理由與命運，失去本身意義下無奈接受這個新名號。
 *** 1-Vol.Ex-3與馬爾庫特再次對峙並互報家門時由愛麗絲親自冠上姓氏「天童」。
@@ -993,8 +1016,9 @@
 ==== 乙花堇(乙花スミレ) ====
 * CV：[[今井麻美]]（日）/昱頭（中）/김채하（韓）
 * '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''8月20日｜'''身高：'''167cm｜'''興趣：'''園藝、運動｜
-* '''武器：'''霰彈槍「千年製最新型啞鈴」｜'''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（打工）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（打工）｜'''職業：'''打手、輔助（打工）
-* 領隊。堅信「世界上所有事都可以用運動解決」；在理科生眾多的千年中罕見的肌肉笨蛋。
+* '''武器：'''霰彈槍「千年製最新型啞鈴」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（打工）｜'''職業：'''打手、輔助（打工）
+** '''攻擊類型：'''{{color|1=#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}、{{color|1=#ED2C3D|3=輕裝甲}}（打工）｜
+* 領隊，堅信「世界上所有事都可以用運動解決」，在理科生眾多的千年中罕見的肌肉笨蛋。
 ** 曾經為了補上在學科考試期間沒進行的訓練量而加重訓練強度，卻不慎把自己搞出脫水症狀。
 * 對老師的稱呼是「{{ruby|訓練師|トレーナー}}」。
 * 個性非常強勢，會把在千年內閒逛且無所事事的頭盔團抓過來強制運動，還包括因為好奇而問了一句的聖亞，是《Code Box 逼近千年的黑影 ～一個問題與兩個答案～》裡後半段小遊戲中聖亞不得不因此潛行逃亡的大敵(無誤)。
@@ -1020,18 +1044,19 @@
 ==== 野正莉(野正 レイ) ====
 * CV：稻垣好 (日)/?（中）/김서현（韓）
 * '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''8月9日｜'''身高：'''159cm｜'''興趣：'''觀賞體育活動、分析年鑑｜
-* '''武器：'''火箭砲「Moon Shot！」<ref>字面意思是向月球發射，用在棒球上意指指飛得極高、極遠的全壘打</ref>｜'''攻擊類型：'''{{color|1=#6633CC|3=振動}}／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+* '''武器：'''火箭砲「Moon Shot！」<ref>字面意思是向月球發射，用在棒球上意指指飛得極高、極遠的全壘打</ref>｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+** '''攻擊類型：'''{{color|1=#6633CC|3=振動}}／'''裝甲類型：'''{{color|1=#ED2C3D|3=輕裝甲}}
 * 原本是千年棒球社備受矚目的新社員，認知到自己能力仍有不足所以來訓練部求教。
 ** 理由是想打出令自己非常滿意的全壘打而入社<s>，然後就被堇給操得死去活來</s>。
-* 《Pray-Ball！～瞄準滿壘全壘打！～》支持的球隊是已經189連敗的柯基勇士隊，結尾利用電波訊號成功抓到犯人，抓捕過程中造成勇士隊4棒打者受傷。
+* 《Pray-Ball！～瞄準滿壘全壘打！～》支持的球隊是已經189連敗的柯基勇士隊，利用電波訊號成功抓到犯人，然而抓捕過程中造成勇士隊4棒打者受傷。
 ** 在老師的推薦下上場代打，結果打出逆轉滿貫砲而終結了勇士隊的連敗紀錄。
 *** 但根據戰鬥通行證的新聞跑馬燈所述，勇士隊在這次勝球後又踏上了連敗之路<s>果然是莉的責任嗎</s>……
-** 隔日接受發球機的打擊特訓結果仍被打敗讓莉完全理解不能<s>，官方四格裡還被發球機嘲諷</s>
-*** 同樣提及千年棒球隊連工程師部開發的發球機都贏不了。
+** 隔日用工程師部開發的發球機進行打擊特訓，結果一直被打敗讓莉完全理解不能<s>，官方四格裡還被發球機嘲諷</s>
+*** 同樣提及千年棒球隊也一樣贏不了。
 * 官方四格裡脫下帽T可看見其苗條的身材<s>，至於乳量是不是繪師特地加料無從得知</s>
-* 遊戲裡是常駐三星，EX技是4費範圍攻擊，段數很高，在防禦演習這種以攻擊次數為主的戰鬥裡非常有效
-** 基本技能是每擊倒4個敵人時會增加攻擊速度外，獲得一個「出局」(10秒冷卻時間)
-*** 與子技能相呼應的是每當集滿3個「出局」時會降低EX技1點費用(一回分)，子技能滿等時會降低3點
+* 遊戲裡是常駐三星，EX技是4費範圍攻擊，命中數18次可在防禦演習派上用場
+** 基本技能是每擊倒4個敵人就會增加攻擊速度，並獲得一個「出局」(10秒冷卻時間)
+*** 與子技能相呼應的是每當集滿3個「出局」時會一次性降低EX技1點費用，子技能滿等時會降低3點
 ** 子技能就算沒跟基本技相應下也有增加自身振動特效，滿等時66%
 
 === 疑似科學部 ===
@@ -1042,7 +1067,7 @@
 
 ==== 吾妻未來（吾妻ミライ） ====
 
-* 前部長，因涉嫌詐欺而被當時擔當審查員的莉央刪掉所有預算。
+* 前部長，因涉嫌詐欺而被當時擔當審查員的莉央刪除所有預算。
 ** 只剩下能量手環靠瞞過審查私下拍賣，讓阿拜多斯的茜香買下2個能量手環。<s>打工貓真命苦...又被騙了（？）</s>
 * 《Code Box 逼近千年的黑影 ～一個問題與兩個答案～》受笑咪咪教授僱用，為了報復研討會僱用頭盔團密謀破壞展覽會。
 ** 先是在工程師部對前衛君植入異常晶片導致爆走，後在遊戲開發部展覽中對製作的遊戲動手腳令現場暴動，小桃也因此嚎啕大哭起來。

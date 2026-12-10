@@ -38,7 +38,9 @@
 ==== 連河潔莉諾(連河チェリノ) ====
 
 * CV：[[丹下櫻]]<ref name=":1">丹下櫻早在2022年就提出過要辭演潔莉諾，但經過協商後暫時保留，直至2024年10月又一次提出辭演請求，日版官方暫時沿用舊配音直至2025年7/22由矢野妃菜喜接任</ref>→[[矢野妃菜喜]]<ref name=":1" />（日）/阿妄（中）/장미（韓）
-* '''班級：'''3年級｜'''武器：'''手槍｜'''攻擊類型：'''{{color|#DA8D34|3=貫穿}}、{{color|#ED2C3D|3=爆炸}}（溫泉）／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}、{{color|#DA8D34|3=重裝甲}}（溫泉）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（溫泉）｜'''職業：'''打手、T.S.（溫泉）
+* '''班級：'''3年級｜'''年紀：'''??歲｜'''生日：'''10月27日｜'''身高：'''128cm｜'''興趣：'''肅清、打雪仗｜
+* '''武器：'''手槍「肅清」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（溫泉）｜'''職業：'''打手、T.S.（溫泉）
+** '''攻擊類型：'''{{color|#DA8D34|3=貫穿}}、{{color|#ED2C3D|3=爆炸}}（溫泉）／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}、{{color|#DA8D34|3=重裝甲}}（溫泉）
 * 學生會長，同時兼任諸多<s>虛銜</s>職位，稱老師為「{{ruby|同志|Comrade}}」。
 ** 雖然掛著一大堆頭銜，基本上就是一個甩手掌櫃，把所有事務都丟給下屬辦理。
 ** 每周都會被革命推翻下台，但總能設法回到學生會長的位置。
@@ -65,7 +67,9 @@
 ==== 池倉瑪麗娜(池倉マリナ) ====
 
 * CV：平井祥惠（日）/張文鈺（中）/오로아（韓）
-* '''班級：'''2年級｜'''武器：'''衝鋒槍｜'''攻擊類型：'''{{color|#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}、{{color|#DA8D34|3=重裝甲}}（旗袍）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''坦克、打手（旗袍）
+* '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''11月4日｜'''身高：'''166cm｜'''興趣：'''散步、突擊｜
+* '''武器：'''衝鋒槍「巴拉萊卡」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''坦克、打手（旗袍）
+** '''攻擊類型：'''{{color|#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}、{{color|#DA8D34|3=重裝甲}}（旗袍）
 * 保安委員會會長，負責維持赤冬的治安。
 * 傳聞是以鐵血手段處罰違規學生的冷血人，實際上是沒有主見、只會盲目執行潔莉諾命令的笨蛋，甚至要做什麼事都要去找潔莉諾過問的程度。
 ** 有一次不慎摔破了潔莉諾胸像，陷入瞞報還是上報（然後被肅清）的死迴圈中，最後生出了取而代之的想法發起革命，<s>再一次</s>一度將潔莉諾逐出事務局。
@@ -87,7 +91,9 @@
 ==== 佐城智惠(佐城トモエ) ====
 
 * CV：厚木那奈美（日）/龐顯歡（中）/신송이（韓）
-* '''班級：'''3年級｜'''武器：'''狙擊槍｜'''攻擊類型：'''{{color|#DA8D34|3=貫穿}}、{{color|#2D96D2|3=神秘}}（旗袍）／'''裝甲類型：'''{{color|#2D96D2|3=特殊裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（旗袍）｜'''職業：'''輔助
+* '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''11月10日｜'''身高：'''165cm｜'''興趣：'''煽動｜
+* '''武器：'''狙擊槍｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（旗袍）｜'''職業：'''輔助
+** '''攻擊類型：'''{{color|#DA8D34|3=貫穿}}、{{color|#2D96D2|3=神秘}}（旗袍）／'''裝甲類型：'''{{color|#2D96D2|3=特殊裝甲}}
 * 秘書室長，潔莉諾的左臂右膀。民間翻譯為「[[巴御前 (Fate)|巴]]」。
 * 把潔莉諾寵壞的怪獸家長(無誤)。
 ** 並非盲信，對其認識是「好吃懶做」、「逆我者亡」，但依舊理所當然的順著當事人意思做事。
@@ -123,7 +129,9 @@
 ==== 天見和香(天見ノドカ) ====
 
 * CV：[[佐藤聰美]]（日）/晨寧溪（中）/손선영（韓）
-* '''班級：'''2年級｜'''武器：'''衝鋒槍｜'''攻擊類型：'''{{color|#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|#DA8D34|3=重裝甲}}、{{color|#2D96D2|3=特殊裝甲}}（溫泉）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''輔助、治癒師（溫泉）
+* '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''2月20日｜'''身高：'''147cm｜'''興趣：'''天體觀測｜
+* '''武器：'''衝鋒槍｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''輔助、治癒師（溫泉）
+** '''攻擊類型：'''{{color|#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|#DA8D34|3=重裝甲}}、{{color|#2D96D2|3=特殊裝甲}}（溫泉）
 * 喜歡使用望遠鏡觀察各種事物，'''包含老師'''。
 ** 因此停學處分的理由是「使用望遠鏡進行騷擾行為」。<s>赤冬版小玉，一個偷聽一個偷看</s>
 ** 完全沒有要反省自己作為跟蹤狂和偷窺的事實，加上老師會把她的犯行通報給赤冬，所以復學之事仍是遙遙無期。
@@ -141,7 +149,9 @@
 ==== 間宵時雨(間宵シグレ) ====
 
 * CV：河瀬茉希（日）/茉莉Chaton（中）/원에스더（韓）
-* '''班級：'''2年級｜'''武器：'''榴彈發射器｜'''攻擊類型：'''{{color|#ED2C3D|3=爆炸}}、{{color|#DA8D34|3=貫穿}}（溫泉）／'''裝甲類型：'''{{color|#DA8D34|3=重裝甲}}、{{color|#2D96D2|3=特殊裝甲}}（溫泉）｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（溫泉）｜'''職業：'''打手、治癒師（溫泉）
+* '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''1月22日｜'''身高：'''156cm｜'''興趣：'''製造自製飲料｜
+* '''武器：'''榴彈發射器「Spring Punch」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>、<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>（溫泉）｜'''職業：'''打手、治癒師（溫泉）
+** '''攻擊類型：'''{{color|#ED2C3D|3=爆炸}}、{{color|#DA8D34|3=貫穿}}（溫泉）／'''裝甲類型：'''{{color|#DA8D34|3=重裝甲}}、{{color|#2D96D2|3=特殊裝甲}}（溫泉）
 * 會自行製作康波特和莫爾斯<ref>使用蔓越苺等莓果搭配糖水製成的飲料，在俄羅斯一帶流行。</ref>當飲料，只是有時製作的飲料會不小心「發酵」了些。
 * 停學處分的理由是「在配給的康波特<ref>一種過去在中歐、東歐和南歐地區流行的非酒精飲料，1980年代後逐漸被果汁取代。</ref>裡加入酒精(伏特加)」。
 ** 據說這其實是故意製造一個進入特別班的藉口，以便就近照顧做為童年玩伴的和香。
@@ -178,7 +188,9 @@
 ==== 仁木安奈(仁木アンナ) ====
 
 * CV：高森奈津美（日）
-* '''班級：'''2年級｜'''武器：'''手槍｜'''攻擊類型：'''{{color|#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+* '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''3月10日｜'''身高：'''165cm｜'''興趣：'''回收利用、製作獎狀相框｜
+* '''武器：'''手槍「火藥式釘槍」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+** '''攻擊類型：'''{{color|#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}
 * 班長，曾經是備受矚目的機械工程專科副主任，但在被強行賦予的研究中出意外下編入
 ** 原因是被無理要求用低預算做出性能高強的潔莉諾專用戰車在巡迴時故障掉進泥淖裡
 * 以天才自居，論知識量和身手也不愧於天才之名<s>，雖然活動預告和立繪充滿了難以看出其睿智的豐富顏藝</s>
@@ -199,7 +211,9 @@
 ==== 二木依梨菜(二木エリナ) ====
 
 * CV：菱川花菜（日）
-* '''班級：'''2年級｜'''武器：'''手槍｜'''攻擊類型：'''{{color|#6633CC|3=振動}}／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''輔助
+* '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''2月8日｜'''身高：'''165cm｜'''興趣：'''烹飪、撿拾時尚雜誌｜
+* '''武器：'''手槍「偏僻地用護身槍73號」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''輔助
+** '''攻擊類型：'''{{color|#6633CC|3=振動}}／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}
 * 副班長，化學領域專精到能當上主管，本人討厭念書還很常惹麻煩
 ** 編入原因是被事務局指派要求低預算做汙水處理，用乙醇交差但忘了後續清理結果引發自治區一波地震
 ** 詞彙力很糟且很懶散，但一扯到化學就會提起精神發揮長處，料理能力也不錯所以接手183班伙食擔當
@@ -216,7 +230,9 @@
 
 ==== 古畑良奈(古畑ラナ) ====
 * CV：飯田ヒカル（日）
-* '''班級：'''1年級｜'''武器：'''霞彈槍｜'''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''T.S.
+* '''班級：'''1年級｜'''年紀：'''12歲｜'''生日：'''6月13日｜'''身高：'''135cm｜'''興趣：'''編織、攀岩｜
+* '''武器：'''霞彈槍「特別裁判」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''T.S.
+** '''攻擊類型：'''{{color|1=#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|1=#2D96D2|3=特殊裝甲}}
 * 電算管理專科，擔當安奈和依梨菜的裁判<s>，雖然表現一副看戲的樣子</s>
 ** 編入原因是入學測驗填寫的測驗紙讓電腦判斷出問題，潔莉諾在不知情下判以「竊盜」入班
 * 面無表情且鮮少發言，年紀是只比伊吹與心菜大的12歲，身高也只有135公分，劇情完全展露出人小鬼大的一面
@@ -261,7 +277,9 @@
 ==== 秋泉紅葉(秋泉モミジ) ====
 
 * CV：大亀あすか（日）/陳陽（中）/유영（韓）
-* '''班級：'''1年級｜'''武器：'''火箭發射器｜'''攻擊類型：'''{{color|#6633CC|3=振動}}／'''裝甲類型：'''{{color|#DA8D34|3=重裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+* '''班級：'''1年級｜'''年紀：'''15歲｜'''生日：'''8月7日｜'''身高：'''135cm｜'''興趣：'''收集漫畫｜
+* '''武器：'''火箭發射器「圖書館使用規定第七號」｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+** '''攻擊類型：'''{{color|#6633CC|3=振動}}／'''裝甲類型：'''{{color|#DA8D34|3=重裝甲}}
 * 圖書館司書，喜歡漫畫與同人誌。
 ** 經常為了擴充館藏向事務局申請購入新書，但申請內容全都是她自己想要的漫畫或同人誌而被駁回，然後又鍥而不捨的重複申請這樣不斷循環。
 ** 除了管理圖書之外也擔任愛瑠的漫畫助理協助作畫。
@@ -273,7 +291,9 @@
 ==== 姬木愛瑠(姫木メル) ====
 
 * CV：[[新井里美]]（日）/孫羽婷（中）/김나혜（韓）
-* '''班級：'''2年級｜'''武器：'''手槍｜'''攻擊類型：'''{{color|#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+* '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''12月21日｜'''身高：'''137cm｜'''興趣：'''畫漫畫、妄想｜
+* '''武器：'''手槍｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''打手
+** '''攻擊類型：'''{{color|#DA8D34|3=貫穿}}／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}
 * 以「{{ruby|梅爾莉|メルリー}}」作筆名出版同人誌的作家，但主題全是{{ruby|薔薇|BL}}系和{{ruby|百合|GL}}系。
 ** 作品人物全都是拿奇普托斯內的名人當原型，但因為太像本人導致作品一出版就引發大騷動，讓她即使在他校也是惡名昭彰。
 ** 有拖稿到死線將近才會奮發的習慣<s>，所以常發生開天窗或交稿後被紅葉吐槽的情形</s>
@@ -295,7 +315,9 @@
 ==== 荒楨八雲(荒楨ヤクモ) ====
 
 * CV：碧乃梨心（日）/?（中）/서다혜（韓）
-* '''班級：'''3年級｜'''武器：'''手槍｜'''攻擊類型：'''{{color|#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''輔助
+* '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''5月18日｜'''身高：'''144cm｜'''興趣：'''事業企劃書撰寫、鐵道路線分析｜
+* '''武器：'''手槍｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''輔助
+** '''攻擊類型：'''{{color|#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}
 * 部長，同時也是『赤熊』的總編輯，不知為何與事務局關係良好。
 * 表裡不一且陽奉陰違，善於藉此為自己牟利，例如同時刊登吹捧與諷刺潔莉諾的內容以擴大客群增加銷量。
 ** 了解愛瑠在尋找LUNA完結篇的相關情報後表示願意提供資訊，但要求對方要為出版部期刊畫稿並簽字立約；在知道LUNA同人誌完成後又改口要作為契約代價，不從就知會事務局強行履約。
@@ -314,7 +336,9 @@
 ==== 三善貴音(三善タカネ) ====
 
 * CV：春海百乃（日）/?（中）/윤은서（韓）
-* '''班級：'''2年級｜'''武器：'''手槍｜'''攻擊類型：'''{{color|#2D96D2|3=神秘}}／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''治癒師
+* '''班級：'''2年級｜'''年紀：'''16歲｜'''生日：'''6月18日｜'''身高：'''148cm｜'''興趣：'''閱讀、攝影、觀賞冰上曲棍球比賽｜
+* '''武器：'''手槍｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: red;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Striker</span>｜'''職業：'''治癒師
+** '''攻擊類型：'''{{color|#2D96D2|3=神秘}}／'''裝甲類型：'''{{color|#ED2C3D|3=輕裝甲}}
 * 負責評論書籍，但書評大多都是拐彎抹角而不太受歡迎。
 * 教科書式的[[傲嬌]]大小姐，情緒激動或語塞時會朝對方腳邊開槍。
 * 其言行、儀態與氣場容易被誤會是名門貴族，但本人堅稱自己只是「普通的赤冬學生」。<s>所以不擅長大小姐式的「喔～吼吼吼」笑聲</s>
@@ -341,13 +365,16 @@
 ==== 安守實里(安守ミノリ) ====
 
 * CV：菊池紗矢香（日）/劉十四（中）/박리나（韓）
-* '''班級：'''3年級｜'''武器：'''突擊步槍｜'''攻擊類型：'''{{color|#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|#2D96D2|3=特殊裝甲}}｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''打手
+* '''班級：'''3年級｜'''年紀：'''17歲｜'''生日：'''7月14日｜'''身高：'''158cm｜'''興趣：'''罷工、示威、黑箱操作｜
+* '''武器：'''突擊步槍「鋼鐵火炬」'''｜'''定位：'''<span style="display: inline-block;width: 60px;height: 20px;background-color: #006BFF;border-radius: 10px; text-align: center;line-height: 150%;font-size: 14px;color: white;">Special</span>｜'''職業：'''打手
+** 攻擊類型：'''{{color|#ED2C3D|3=爆炸}}／'''裝甲類型：'''{{color|#2D96D2|3=特殊裝甲}}
 * 部長；同時兼任工地業務、人資與現場指揮，通稱工頭。
 * 興趣是罷工、遊行，還有工作。
 ** 其工作團隊建設效率優秀，但本人時常與客戶起衝突而留下惡名。
 *** 堅持看錢辦事，面對賒帳的客戶寧願自毀建設也不給對方有佔便宜的機會。
 ** 在數次活動劇情中帶領工務部成員發起罷工與抗爭行動，但都輕易地就被收買。
 *** 1-Vol.4-2甚至還接受委託協助發起抗爭行動<s>，這不是傳說中的職業學生嗎？</s>
+*** <s>也因為這緣故每次官方一搞事就會舉著大聲公大量出沒在官方社群網站上</s>
 * 做為領導工人運動的頭子，本人也帶有濃厚馬克思主義，可以把童話故事賦予很奇怪的寓意。<s>這個人設在中國那邊真的沒問題嗎？</s>
 * ｛手動時代的終結｝展現學霸屬性。
 ** 潔莉諾為了測試RFC9001性能給了高難度數學題，躲在電腦裡面的實里輕鬆解題還覺得難度「很普通」，令同樣躲在裡面的八雲、貴音、愛瑠、紅葉很震驚。
