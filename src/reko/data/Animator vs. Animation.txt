@@ -35,7 +35,7 @@
 *** 但隨著AVG逐漸專注於主頻道反應影片和官方遊戲（下述）資訊，遊戲實況則是又開了個分頻道AVG+來發佈，<s>封面圖也沒有火柴人了</s>
 * 2007年曾與人合作{{ref|合作方為'''時年14歲'''的遊戲創作者Charles Yeh，<s>這群Flash創作者都是什麼少年怪物？！</s>}}推出一部基於前兩部動畫內容改編的Flash遊戲，讓玩家扮演動畫師的游標用各種繪圖工具制服火柴人
 ** {{censored|但火柴人打不死，反倒是游標會有生命限制<s>一定程度上還原了作中Alan容易老馬的部分</s>，除默認難度的vic外更有需要對抗TCO的高難度關卡}}
-* 於2025年初公佈正規官方遊戲《Animation VERSUS》（下称AVS）正在開發中的情報，並於同年三月底開啟Kickstarter眾籌，五小時內便<s>在各路熱情觀眾的狂暴注資下</s>完成13萬美金的基本籌款目標<s>順便把團隊成員的下巴都驚掉</s>，到眾籌活動結束時總共籌得<s>1{{ruby|柴萬|stickillion}}<ref>由主力開發者Muno慶祝眾籌大獲成功時提出，1 stickillion = 998416</ref></s>將近一百萬美金。目前暫定於28年6月發售
+* 於2025年初公佈正規官方遊戲《Animation VERSUS》（下称AVS）正在開發中的情報，並於同年三月底開啟Kickstarter眾籌，五小時內便<s>在各路熱情觀眾的狂暴注資下</s>完成13萬美金的基本籌款目標<s>順便把團隊成員的下巴都驚掉</s>，到眾籌活動臨近結束時籌得<s>1{{ruby|柴萬|stickillion}}<ref>由主力開發者Muno慶祝眾籌大獲成功時提出，1 stickillion = 998416</ref></s><s>將近一百萬美金</s>(最終已經超過一百萬零四萬美金)。目前暫定於28年6月發售
 ** 為類《Rivals of Aether》的像素風橫版格鬥遊戲，但結合以[[任天堂明星大亂鬥]]為代表的平台格鬥和[[快打旋風]]、[[聖騎士之戰]]等知名傳統格鬥的要素，同時亦有可以聯機協作的[[RogueLike|肉鴿]]模式和擁有專門的動畫過場、與動畫主系列同一舞台的劇情模式
 ** 初期可用角色陣容為六色，而TCO、TDL、vic、KO和兩名遊戲原創角色則作為眾籌達標獎勵陸續宣佈實裝
 
@@ -50,7 +50,7 @@
 * 通稱AvA，最初創作和最主要的系列，圍繞一名{{color|#a303fc||動畫師（Alan本人）}}和他{{color|#505050||筆}}{{color|#000000||下}}{{color|#FF0000||造}}{{color|#FF6600||物}}在電腦界面裡<s>打破[[第四面牆]]的家庭喧嘩</s>的衝突展開的連續劇
 ** 需要注意的是和衍生系列不同，'''第一個A代表的是{{ruby|Animator|動畫師}}而非{{ruby|Animation|火柴人}}'''
 ** {{censored|<s>一個火柴人引發的血案、滑鼠游標和三個兒子間的父子喧嘩、互聯網歷史上最強家庭糾紛、Alan電腦受害史</s>}}
-** 從AvA4開始，{{censored|隨著Alan和<s>末子</s>TSC<s>終於</s>達成和解，}}後續劇情逐漸脫離火柴人在電腦里反抗游標暴行的早期公式，更著重於他們在電腦/互聯網內外的恩怨衝突，<s>當然游標的動作戲和爆破Alan電腦的定番還是會有的……大概</s>
+** 從AvA4開始，{{censored|隨著Alan和<s>末子</s>TSC<s>終於</s>達成和解，}}後續劇情逐漸脫離火柴人在電腦里反抗游標暴行的早期公式，更著重於他們在電腦/互聯網內外的恩怨衝突、並為年少無知時惹下的禍收拾殘局，<s>當然游標的動作戲和爆破Alan電腦的定番還是會有的……大概</s>
 ** <s>到最新幾集已經變成火柴人超能力大戰的形狀了，Animation vs. Animation。Alan的存在感越來越低（悲）</s>
 * AvA5最初被分拆為EP1~4發佈，不過後來Alan重整系列，將整個AvA5四部曲定義為AvAS2，原本的AvA5 EP1~4隨之升格為AvA5~8
 ** 與之相應，AvA1~4被整體定義為S1，原定分為七部曲的AvA6則變成了S3
@@ -79,7 +79,7 @@
 |-
 | 6 || The Chosen One's Return<br>天選之子回歸 || 2018/10/28 || ''一位{{color|#000000||老朋友}}現身拯救了世界。''<br>書接前回，TCO堂堂回歸，給後輩們好好秀了一手五花八門的超能力後事了拂衣去{{censored|<s>不過可能因為光打這隻紅蜘蛛就耗了太多力氣，才會在後續集數裡被強化TDL占到上風</s>}} || [https://youtu.be/dL8F0B8Hj0o youtube]<br>[https://www.bilibili.com/video/BV1Rk4y1m7eP bilibili]
 |-
-| 7 || The Flashback<br>閃回 || 2019/3/11 || ''揭露{{color|#000000||TCO}}和{{color|#FF0000||TDL}}的過去。''<br>如題所示的回憶集，主要解釋了這兩隻柴{{censored|如何從AvA3末尾的藍屏爆炸中逃脫}}到AvA5發生前的一系列經緯<br>此後的重要舞台「外聯網」在此集初次亮相，同時也是系列首次出現<s>拉長製作周期的罪魁禍首之一</s>非橫版平面場景<br>{{censored|<s>事後看來這集的劇情留白確實不一般的多，在AvA11和AvM0的填補后尚有很多可寫的東西</s>}} || [https://youtu.be/_vfSvckpQWo youtube]<br>[https://www.bilibili.com/video/BV1R54y1S7ZL bilibili]
+| 7 || The Flashback<br>閃回 || 2019/3/11 || ''揭露{{color|#000000||TCO}}和{{color|#FF0000||TDL}}的過去。''<br>如題所示的回憶集，主要解釋了這兩隻柴{{censored|如何從AvA3末尾的藍屏爆炸中逃脫}}到AvA5發生前的一系列經緯<br>此後的重要舞台「外聯網」在此集初次亮相，同時也是系列首次出現<s>拉長製作周期的罪魁禍首之一</s>非橫版平面場景<br>{{censored|<s>事後看來這集的劇情留白確實不一般的多，在AvA11和AvM0的填補後尚有很多可寫的東西</s>}} || [https://youtu.be/_vfSvckpQWo youtube]<br>[https://www.bilibili.com/video/BV1R54y1S7ZL bilibili]
 |-
 | 8 || The Showdown<br>決戰 || 2020/10/24 || ''{{color|#000000||TCO}}和{{color|#FF0000||TDL}}間的史詩級決戰。''<br>確實是史詩級的<s>兄弟鬩墻</s>決戰，大多數時間裡先前一頭熱跟著TCO一起跳進白洞的五小隻都只能縮在一旁觀戰{{censored|不過也有Yellow手搓代碼把遊標拉來助陣，和TSC極限覺醒翻盤的高光時刻}}<br>題外話，雖然設定上是緊接著AvA5（18年8月）發生的事件，但製作使用的網頁素材是相對近期錄製的{{censored|所以會有中途掠過的推特趨勢裡出現'''COVID-19'''等18年不可能有的關鍵字的穿幫鏡頭，<s>在Youtube上的'''AvA8影片本身'''裡借力打力的部分更讓一眾考據者燒乾腦漿也解釋不清</s>}} || [https://youtu.be/3hgrw7QQpnE youtube]<br>[https://www.bilibili.com/video/BV1VD4y1U7WQ bilibili]
 |-
@@ -138,9 +138,9 @@
 |-
 | EP6 || Command Blocks<br>指令方塊 || 2018/4/18 || Yellow再次率先發現新大陸，這次是自學指令方塊，不過沒和兄弟一起玩而是拿去玩兄弟們（無誤<br>{{censored|和Red一起玩過頭差點釀成炸電腦的大禍，<s>還好[[成句/只要出問題，C4炸藥都能搞定|只要出問題，重啟都能搞定]]</s>}} || [https://www.youtube.com/watch?v=y5zW1c30MGQ youtube]<br>[https://www.bilibili.com/video/BV18C4y1h7qk bilibili]
 |-
-| EP7 || PVP<br>玩家對戰 || 2018/5/19 || 紅藍綠和橙黃同時在桌面上各自搭建建築，結果因為用地衝突產生矛盾進而局勢一再升級{{censored|，事件最後以Green被TSC失手誤殺告終}}<br>{{censored|……才怪，Green很快就在網頁內重生，結果兄弟們為他造了靈堂正在悼念，<s>從棺材裡詐尸</s>突然蹦出來的他因為嚇到兄弟們當場被Blue和TSC一柴一劍砍回網頁去了<s>[[隻狼：暗影雙死|隻柴：小綠雙死]]</s>}}<br><s>從此集開始，大家一提到Green就會想到史萊姆球</s> || [https://www.youtube.com/watch?v=z2sRTaa9lZU youtube]<br>[https://www.bilibili.com/video/BV1TC4y1h7Zq bilibili]
+| EP7 || PVP<br>玩家對戰 || 2018/5/19 || 紅藍綠和橙黃同時在桌面上各自搭建建築，結果因為用地衝突產生矛盾進而局勢一再升級{{censored|，事件最後以Green被TSC失手誤殺告終}}<br>{{censored|……才怪，Green很快就在網頁內重生，結果兄弟們為他造了靈堂正在悼念，<s>從棺材裡詐屍</s>突然蹦出來的他因為嚇到兄弟們當場被Blue和TSC一柴一劍砍回網頁去了<s>[[隻狼：暗影雙死|隻柴：小綠雙死]]</s>}}<br><s>從此集開始，大家一提到Green就會想到史萊姆球</s> || [https://www.youtube.com/watch?v=z2sRTaa9lZU youtube]<br>[https://www.bilibili.com/video/BV1TC4y1h7Zq bilibili]
 |-
-| EP8 || The Nether<br>地獄 || 2018/6/19 || Blue和Green吃蛋糕時遭遇天降僵尸豬人<ref>本集發佈時最新的MC版本為1.13，僵尸豬人變僵尸化豬布林是1.16的事了</ref>，從而發現了<s>不知為何會出現在</s>倉儲檔案夾裡的地獄門<br>Tips：不要亂打僵尸豬人，更不要在打了僵尸豬人的前提下衝進<s>刷怪率超高的</s>地獄要塞，<s>除非你和兄弟想當[[MMORPG#《魔獸世界》的Leeeeroy_Jenkins!|Leeeeroy Jenkins]]</s><br>最後藍綠依靠釣竿<s>提前預言了未來更新內容地</s>'''騎乘一隻地獄幽靈'''<ref>7年後的MCLive 2025中宣佈與地獄幽靈同族的飛行坐騎生物「快樂幽靈」，<s>一群人立即表示此事在Alan Becker作品中早有記載</s></ref>清怪同時返回地獄門，和地獄揮別時發現居然還有其他地獄門存在，以及一隻紫色的實心頭火柴人……？ || [https://www.youtube.com/watch?v=E7x2pH6yiL4 youtube]<br>[https://www.bilibili.com/video/BV1za4y1h7Bk bilibili]
+| EP8 || The Nether<br>地獄 || 2018/6/19 || Blue和Green吃蛋糕時遭遇天降殭屍豬人<ref>本集發佈時最新的MC版本為1.13，殭屍豬人變殭屍化豬布林是1.16的事了</ref>，從而發現了<s>不知為何會出現在</s>倉儲檔案夾裡的地獄門<br>Tips：不要亂打殭屍豬人，更不要在打了殭屍豬人的前提下衝進<s>刷怪率超高的</s>地獄要塞，<s>除非你和兄弟想當[[MMORPG#《魔獸世界》的Leeeeroy_Jenkins!|Leeeeroy Jenkins]]</s><br>最後藍綠依靠釣竿<s>提前預言了未來更新內容地</s>'''騎乘一隻地獄幽靈'''<ref>7年後的MCLive 2025中宣佈與地獄幽靈同族的飛行坐騎生物「快樂幽靈」，<s>一群人立即表示此事在Alan Becker作品中早有記載</s></ref>清怪同時返回地獄門，和地獄揮別時發現居然還有其他地獄門存在，以及一隻紫色的實心頭火柴人……？ || [https://www.youtube.com/watch?v=E7x2pH6yiL4 youtube]<br>[https://www.bilibili.com/video/BV1za4y1h7Bk bilibili]
 |-
 | EP9 || Villagers<br>村民 || 2018/7/19 || 書接前回，追著紫色火柴人「Purple」進入對方地獄門的Blue和Green來到一台Mac電腦內，發現該台電腦內存在著奉Purple為王的村民聚落，然後就被村民扛去上貢了（無誤）<br>{{censored|該村莊極其重視由Purple賞賜的地獄石英，藍綠二柴由於向村民分發前回采掘到的石英被Purple視為大不敬者投入大牢，不過用賄賂村民的方式成功逃獄並演變成向村民們大肆分發石英塊和金塊的狀況<br>Purple在發現村民們收集石英等建材是為了替自己改建宮殿後便認可了Blue和Green，分發<s>從[[四次元口袋]]裡掏出來的</s>王冠給他們，並邀請他們一起進入宮殿下的密室……}} || [https://www.youtube.com/watch?v=_fPhQLM4Iac youtube]<br>[https://www.bilibili.com/video/BV1UA411e79J bilibili]
 |-
@@ -150,7 +150,7 @@
 |-
 | EP12 || The Killer Bunny<br>殺手兔 || 2019/4/4 || ''{{color|#FF6600||Orange}}遭遇了邪惡的殺手兔，這隻兔子殺人的方式十分迂迴。''<br>書接前回，來到殺手兔領地的TSC不明真相下向對方打聽兄弟們去向，{{censored|被騙到綠林府邸內享用鴻門宴，但靠著<s>主角光環</s>強運有意無意地躲過一系列機關暗算，最後在殺手兔孤注一擲引爆府邸周圍暗藏的大量TNT時利用對方嗜好成功脫逃<br>與此同時四色那邊趁天候轉好成功收復空島，但在一切看似向好時Red被一隻漏網之魚的蜘蛛撲下高台，原來空島下面是一片海洋……}}<br>原標題為觀眾投票所起的「TNT Land/TNT大陸」，後修改為現標題，<s>但B站官方代理投稿標題目前還是舊的</s> || [https://www.youtube.com/watch?v=O3JPzQYJTZk youtube]<br>[https://www.bilibili.com/video/BV1Ez4y1D7ES bilibili]
 |-
-| EP13 || The Dolphin Kingdom<br>海豚王國 || 2019/5/11 || ''海豚王后被遠古深海守衛綁到海底遺跡裡了！''<br>書接前回，四色在海上以魚充飢時發現水底<s>的1.13海洋更新內容</s>別有天地，並得一隻海豚招待前往海底王國{{censored|，原來海底王國的海豚王后被遠古深海守衛劫走，海豚國王征召國民軍隊討伐未果<s>16條拿鐵劍的熱帶魚團滅前總共打出1點傷害</s>，無奈之下將救援任務委託給外來者<br>四色順利完成委託後得到前往當地地獄門的地圖，但半路被下行氣泡柱拖進海底峽谷還遭遇<s>飛翔荷蘭人號</s>沉尸追殺，走投無路之下闖入一死胡同洞穴，大家精疲力盡，Green更拿出五柴合照失聲痛哭……其實逃離殺手兔領地的TSC這時和他們只有一墻之隔，劇情在此中斷}}<br>{{censored|……才怪咧！}} || [https://www.youtube.com/watch?v=zRD4-cl9_OU youtube]<br>[https://www.bilibili.com/video/BV1o5411Y7an bilibili]
+| EP13 || The Dolphin Kingdom<br>海豚王國 || 2019/5/11 || ''海豚王后被遠古深海守衛綁到海底遺跡裡了！''<br>書接前回，四色在海上以魚充飢時發現水底<s>的1.13海洋更新內容</s>別有天地，並得一隻海豚招待前往海底王國{{censored|，原來海底王國的海豚王后被遠古深海守衛劫走，海豚國王征召國民軍隊討伐未果<s>16條拿鐵劍的熱帶魚團滅前總共打出1點傷害</s>，無奈之下將救援任務委託給外來者<br>四色順利完成委託後得到前往當地地獄門的地圖，但半路被下行氣泡柱拖進海底峽谷還遭遇<s>飛翔荷蘭人號</s>沉屍追殺，走投無路之下闖入一死胡同洞穴，大家精疲力盡，Green更拿出五柴合照失聲痛哭……其實逃離殺手兔領地的TSC這時和他們只有一墻之隔，劇情在此中斷}}<br>{{censored|……才怪咧！}} || [https://www.youtube.com/watch?v=zRD4-cl9_OU youtube]<br>[https://www.bilibili.com/video/BV1o5411Y7an bilibili]
 |-
 | EP14 || Cave Spider Roller Coaster<br>洞穴蜘蛛與過山車 || 2019/9/21 || ''和過山車那集差不多，但是多了蜘蛛。''<br>書接前回，火柴幫在錯綜複雜的洞穴內尋找TSC來時的地獄門，中途兄弟們卻一個個失蹤{{censored|被洞穴蜘蛛綁走上貢去了<br>Blue和Green成功救回即將變成洞穴蜘蛛女王美餐的兄弟們，然後就被蜘蛛大軍追殺著逃進廢棄礦井，展開一段極其驚險刺激的高速礦車追逐戰}}<br>S1的收官集，某種意義上正如影片簡介所言，就是EP3加上大量洞穴蜘蛛，有許多複用EP3素材的地方，但即使如此，由於同一鏡頭內圖層和角色過多，該集還是耗費了數個月才製作完成<s>雖然和S3及其後劇集一比這根本不算什麼</s><br>於2023/10/18成為Youtube上播放數最高的Minecraft相關影片（截止編輯時共4.5億次），並超過無印成為Alan頻道上最多播放的影片 || [https://www.youtube.com/watch?v=pCBP4M08ndE youtube]<br>[https://www.bilibili.com/video/BV1n5411e7ud bilibili]
 |-
@@ -164,7 +164,7 @@
 |-
 | EP18 || Texture Pack<br>纹理包 || 2020/6/13 || ''{{color|#ffcc00||Yellow}}和{{color|#cc0000||Red}}亂換所有方塊的纹理，讓大家的生活一片混亂''<br>Red偶然發現Yellow在MC纹理貼圖資料夾內搞東搞西，若干大膽嘗試後一拍即合決定一起修改各種材質來惡搞其他兄弟<s>啊不就EP6威力加強版<s><br>{{censored|惡作劇被橙綠藍揭穿後五色直接在貼圖資料夾內大打出手，最後所有MC方塊和物件都被他們攪成一副掉SAN模樣……}} || [https://www.youtube.com/watch?v=ZXUCbK3Au4k youtube]<br>[https://www.bilibili.com/video/BV1Ng4y1i71y bilibili]
 |-
-| EP19 || Lucky Blocks<br>幸運方塊 || 2020/9/6 || ''基於人氣Mod<ref>即同名mod，添加了破壞後會隨機生成物品或觸發事件的幸運方塊，因其隨機性富於節目效果成為大量MC實況主的影片題材，其熱度曆久不衰</ref>創作。''<br>S2收官集，<s>繼上一集之後，Yellow再度玩過火整出事</s><br>在五色發現<s>不知為何會突然出現在原版遊戲裡的</s>幸運方塊後，Yellow私底下一通研究把<s>界伏盒</s>幸運方塊內的光球拆出來為所欲為，結果反讓光球奪舍自己身體大鬧一場<s>而且還會柴傳柴</s>{{censored|，一通亂戰後好不容易將光球「請」回來處，結果玩心未盡的TSC掏出顆綠寶石幸運方塊……}}<br><s>{{censored|在MC裡打出Terraria<ref>與MC並稱方塊建造類沙盒生存雙壁的2D像素遊戲，相比MC更偏重於戰鬥和PVE部分</ref>的效果、繼無印後Red再次一挑四但是反向、超級小豬從諸神黃昏轉職天蓬元帥}}<br>合成帽、地獄疙瘩法杖、[[進擊的巨人|立體機動裝置]]、[[仮面ライダー鎧武|大橙丸]]、海晶弓、火花魔棒、TNT箭……這幸運方塊裡頭怎麼什麼都有<ref>按理來說原版幸運方塊Mod里是不會開出這種縫合道具的</ref></s> || [https://www.youtube.com/watch?v=en5KyaRyRbw youtube]<br>[https://www.bilibili.com/video/BV1gK4y1a7io bilibili]
+| EP19 || Lucky Blocks<br>幸運方塊 || 2020/9/6 || ''基於人氣Mod<ref>即同名mod，添加了破壞後會隨機生成物品或觸發事件的幸運方塊，因其隨機性富於節目效果成為大量MC實況主的影片題材，其熱度歷久不衰</ref>創作。''<br>S2收官集，<s>繼上一集之後，Yellow再度玩過火整出事</s><br>在五色發現<s>不知為何會突然出現在原版遊戲裡的</s>幸運方塊後，Yellow私底下一通研究把<s>界伏盒</s>幸運方塊內的光球拆出來為所欲為，結果反讓光球奪舍自己身體大鬧一場<s>而且還會柴傳柴</s>{{censored|，一通亂戰後好不容易將光球「請」回來處，結果玩心未盡的TSC掏出顆綠寶石幸運方塊……}}<br><s>{{censored|在MC裡打出Terraria<ref>與MC並稱方塊建造類沙盒生存雙壁的2D像素遊戲，相比MC更偏重於戰鬥和PVE部分</ref>的效果、繼無印後Red再次一挑四但是反向、超級小豬從諸神黃昏轉職天蓬元帥}}<br>合成帽、地獄疙瘩法杖、[[進擊的巨人|立體機動裝置]]、[[仮面ライダー鎧武|大橙丸]]、海晶弓、火花魔棒、TNT箭……這幸運方塊裡頭怎麼什麼都有<ref>按理來說原版幸運方塊Mod里是不會開出這種縫合道具的</ref></s> || [https://www.youtube.com/watch?v=en5KyaRyRbw youtube]<br>[https://www.bilibili.com/video/BV1gK4y1a7io bilibili]
 |-
 ! colspan="5"|<center>'''Season 3'''</center>
 |-
@@ -176,7 +176,7 @@
 |-
 | EP23 || Titan Ravager<br>泰坦劫毀獸 || 2021/5/22 || ''見鬼，有什麼東西一直在吃莊稼……''<br>書接前回，Yellow和Blue被聽命於KO的豬布林蠻兵趕入路邊地獄門暫且躲避，試圖新建地獄門脫離圍攻<s>然後就學到了什麼叫地獄串門<ref>地獄中移動一格相當於在主世界移動八格，因此如果在主世界建造的傳送門間距太近，是有可能從同一個地獄內傳送門出來的</ref></s>未果，這時一隻村民趕來向他們<s>病急亂投醫</s>求助<br>{{censored|原來一隻身形巨大的泰坦劫毀獸正大肆襲擊這一帶的村莊，Yellow看破其實牠只是肚子餓在覓食而已，並在Blue和村民們協力下蓋出一台自動投食機把牠餵飽，結果牠帶來的全家老小差點把村民吃下肚，給了趕來的KO以「身體力行」手段說得村民們和黃藍二柴<ref>{{censored|嚴格來說Yellow比較像是看到KO權杖上的指令方塊後決定將計就計，Blue則是不知所以但保持戒備地被拖著走}}</ref>的機會……}}<br><s>泰坦劫毀獸造成的傷害堪比玩家掠奪村莊資源，黃藍組合從此集起獲得「工業革命組」的稱號</s><br>題外話，由於此集劇情和農業相關，發佈日又恰逢「雜交水稻之父」[https://zh.wikipedia.org/zh-tw/%E8%A2%81%E9%9A%86%E5%B9%B3 袁隆平]先生逝世，B站彈幕一度被不合時宜的悼詞淹沒…… || [https://www.youtube.com/watch?v=L_Z7lQTtJK8 youtube]<br>[https://www.bilibili.com/video/BV1ef4y1Y7C3 bilibili]
 |-
-| EP24 || Lush Caves<br>蒼郁洞窟 || 2021/6/12 || ''{{color|#FF6600||Orange}}和{{color|#cc0000||Red}}在洞穴深處遇到了某個東西，不是伏守者。''<br>書接EP22，觸發傳送信標故障傳送到不知何處的沙漠中後，TSC和Red饑寒交迫下互相推卸責任進而大打出手，格鬥過程中<s>順帶無雙了一圈周圍刷出的怪物</s>不慎落入杜鵑樹下的深洞……<br><s>《一格飽食度》《饑寒交迫》、怪物：你們不要再打辣、從地表打到新版洞窟、兩分鐘內速通1.17版本更新內容</s><br>{{censored|在蒼郁洞窟的美景感染下TSC終於冷靜下來並和Red重歸於好，然後就遇到了在這個世界裡遊玩的人類玩家「alexcrafter28」。借道對方桌面返回ALANSPC後，紅橙二柴又立刻迎上了剛巧趕來盜取MC圖標的Purple……}}<br>{{censored|系列首次有Alan以外的人類角色登場<ref>不計算僅以線上聊天形式出現的Programmer021和Darren Schwartz的話</ref>，<s>當你對別人說你玩麥塊時有兩個火柴人從遊戲跳進你的電腦還用電郵把自己發去一個陌生地址，最好真的有人願意相信你</s>}} || [https://www.youtube.com/watch?v=yPCSUE0-4qI youtube]<br>[https://www.bilibili.com/video/BV1Y64y167Sa bilibili]
+| EP24 || Lush Caves<br>蒼鬱洞窟 || 2021/6/12 || ''{{color|#FF6600||Orange}}和{{color|#cc0000||Red}}在洞穴深處遇到了某個東西，不是伏守者。''<br>書接EP22，觸發傳送信標故障傳送到不知何處的沙漠中後，TSC和Red饑寒交迫下互相推卸責任進而大打出手，格鬥過程中<s>順帶無雙了一圈周圍刷出的怪物</s>不慎落入杜鵑樹下的深洞……<br><s>《一格飽食度》《饑寒交迫》、怪物：你們不要再打辣、從地表打到新版洞窟、兩分鐘內速通1.17版本更新內容</s><br>{{censored|在蒼鬱洞窟的美景感染下TSC終於冷靜下來並和Red重歸於好，然後就遇到了在這個世界裡遊玩的人類玩家「alexcrafter28」。借道對方桌面返回ALANSPC後，紅橙二柴又立刻迎上了剛巧趕來盜取MC圖標的Purple……}}<br>{{censored|系列首次有Alan以外的人類角色登場<ref>不計算僅以線上聊天形式出現的Programmer021和Darren Schwartz的話</ref>，<s>當你對別人說你玩麥塊時有兩個火柴人從遊戲跳進你的電腦還用電郵把自己發去一個陌生地址，最好真的有人願意相信你</s>}} || [https://www.youtube.com/watch?v=yPCSUE0-4qI youtube]<br>[https://www.bilibili.com/video/BV1Y64y167Sa bilibili]
 |-
 | EP25 || [[最終幻想系列|The Ultimate Weapon]]<br>終極武器 || 2021/8/28 || ''MC的遊戲圖標不只能讓你變成創造模式。'' || [https://www.youtube.com/watch?v=8kiPjEeTaW4 youtube]<br>[https://www.bilibili.com/video/BV1Z3411B7r3 bilibili]
 |-
@@ -194,7 +194,7 @@
 |-
 | EP31 || Ultimate Minecart Race<br>終極礦車競賽 || 2023/5/27 || <s>舊活新整其二，EP3的PVP排位賽版本</s><br>拿鏟子划船式加速、水下礦車用三叉戟跟TNT加速、乾脆放棄礦車自己嗑藥跑，各種奇怪招式紛紛盡出<s>……這還是礦車賽嗎？</s><br>{{censored|全員同時到達終點後為冠軍獎盃歸屬爭個你死我活，Yellow無奈下把金盃變成四個，獎台也變成平起平坐的模樣<s>但好「兇」弟們依舊不肯放過彼此</s>}} || [https://www.youtube.com/watch?v=mOo9iTx0aMQ youtube]<br>[https://www.bilibili.com/video/BV1Wh4y1s7Zd bilibili]
 |-
-| EP32 || The Chef<br>廚師 || 2023/9/16 || ''MC的料理很無聊，是時候該升級了。'' || [https://www.youtube.com/watch?v=7UPEJjZ0UAE youtube]<br>[https://www.bilibili.com/video/BV1Kp4y1P7sn bilibili]
+| EP32 || The Chef<br>廚師 || 2023/9/16 || ''MC的料理很無聊，是時候該升級了。'' <br> Alan在AVG提到團隊製作撲滅甜甜圈油火動畫時差點畫錯用潑水方法，幸好有人查到這是讓火勢加劇的大忌！最終修改成使用泥土方塊覆蓋油火。|| [https://www.youtube.com/watch?v=7UPEJjZ0UAE youtube]<br>[https://www.bilibili.com/video/BV1Kp4y1P7sn bilibili]
 |-
 | EP33 || Lucky Block Staff<br>幸運方塊權杖 || 2023/12/23 || ''{{color|#cc0000||Red}}用幸運方塊做了個小實驗……''<br>眾柴拿權杖跟諸多方塊配對測試，途中一度摸出幸運方塊，但想起之前（EP19）的事後紛紛搖頭……然後那顆幸運方塊就被Red好奇之餘撿走、趁著Yellow睡覺偷走權杖擅自配對去了<s>不出意料又出事了</s><br>{{censored|幸運光球驚喜返場並奪舍幸運方塊權杖造出大量權杖複製品大鬧一番，<s>實質上的EP19威力加強Pro Max版</s>。群戰密度之高、動畫工作量之大甚至讓主要負責編導的Alan和SKim都親自下場支援作畫工作}}<br><s>KO知道後會就權杖用法沉思Part 1</s> || [https://www.youtube.com/watch?v=vlVUVsx6BYY youtube]<br>[https://www.bilibili.com/video/BV1FQ4y1g7eL bilibili]
 |-
@@ -329,7 +329,7 @@
 |-
 | 11 || Autocorrect<br>自動修正 || 2022/11/19 || 只是火柴幫為正在給友人寫郵件的Alan修改錯字{{censored|但愈演愈烈，Green加入後更直接把口語化的原文整個打掉重寫成超正式公函，讓Alan哭笑不得地要他們收手}} || [https://www.youtube.com/shorts/_cIrUjcorDM youtube]<br>[https://www.bilibili.com/video/BV11G4y1V7oq bilibili]
 |-
-| 12 || Hangman<ref>一種猜單詞遊戲，一方出一個單詞或短語作為題目，另一方逐個猜測題目中含有什麼字母，若猜對則將字母填上題目，若猜錯則出題方在題目邊的絞刑架上畫出一筆，當絞刑架上畫出完整的小人時即宣告遊戲結束。</ref> <br>上吊的人|| 2022/11/26 || Alan和火柴幫一起玩吊人遊戲{{censored|<s>並不經意間讓絞刑架上的小人一時復活，把他們吓得四散奔逃</s>}}<br>順便一提，題目是{{censored|Alan大學時的課題影片標題「My Paper crane flew away」}} || [https://www.youtube.com/shorts/5746SJTnpn8 youtube]<br>[https://www.bilibili.com/video/BV1A44y1S7nP bilibili]
+| 12 || Hangman<ref>一種猜單詞遊戲，一方出一個單詞或短語作為題目，另一方逐個猜測題目中含有什麼字母，若猜對則將字母填上題目，若猜錯則出題方在題目邊的絞刑架上畫出一筆，當絞刑架上畫出完整的小人時即宣告遊戲結束。</ref> <br>上吊的人|| 2022/11/26 || Alan和火柴幫一起玩吊人遊戲{{censored|<s>並不經意間讓絞刑架上的小人一時復活，把他們嚇得四散奔逃</s>}}<br>順便一提，題目是{{censored|Alan大學時的課題影片標題「My Paper crane flew away」}} || [https://www.youtube.com/shorts/5746SJTnpn8 youtube]<br>[https://www.bilibili.com/video/BV1A44y1S7nP bilibili]
 |-
 | 13 || Power Outage<br>停電 || 2022/12/17 || 關於紅黃藍在沙發上自娛自樂時桌面突然漆黑一片的事{{censored|，原來是Green為打碟爆改顯示設置，接下來四色便開心地蹦起了迪<br>其時為深夜十一點，TSC再次被吵到睡不著覺<s>人稱再臨處刑曲三代目</s>}} || [https://www.youtube.com/shorts/Qx6lTY8UnPw youtube]<br>[https://www.bilibili.com/video/BV1144y1Z7ZZ bilibili]
 |-
@@ -634,7 +634,7 @@
 ** 過著平時和TSC合作完成作品，閒暇時和火柴幫一起{{ruby|玩樂|友情對打}}的生活，在ViraBot入侵等大事件中更一同並肩作戰。<s>當然偶爾也會仗著自己擁有電腦操控權，惡趣味發作地拿遊標玩弄他們</s>
 ** 和火柴幫關係好到會'''因為他們在電腦關機時感覺很不舒服就幾乎全天候開著電腦的地步'''，也曾在AS43中因為<s>原因不明的</s>情緒低落得到他們的關懷
 ** <s>不過雖然性格比早年間柔和了很多，但火柴幫亂搞他的工作或重要文件弄得太過火的話還是會生氣的</s>
-* 除了電腦，手機和遊戲機等設備若接在電腦上也會被火柴人闖入<s>並亂搞</s>，不時就會因此被吓一跳<ref>如VS寶可夢中只是下樓拿了個午餐，剛開的[[寶可夢_(遊戲版本介紹)#第四世代|心金]]存檔就被TSC直接打通關；AS31時被Yellow的惡作劇吓到差點摔機等</ref>
+* 除了電腦，手機和遊戲機等設備若接在電腦上也會被火柴人闖入<s>並亂搞</s>，不時就會因此被嚇一跳<ref>如VS寶可夢中只是下樓拿了個午餐，剛開的[[寶可夢_(遊戲版本介紹)#第四世代|心金]]存檔就被TSC直接打通關；AS31時被Yellow的惡作劇吓到差點摔機等</ref>
 * 雖然電腦經常被自己畫出來的火柴人破壞，給人以總是老馬的印象，其實戰力意外強悍，反應能力、操作鍵鼠的手速和點擊精確度都很高，在一眾火柴人的磨煉（和/或毆打）下也能和他們打幾個來回
 ** {{censored|在AvA8中收拾先前被ViraBot和TCO破壞的軟體界面碎片時收到Yellow從TDL的終端發送的求援信息，經由對方臨時編寫的動畫師戰鬥程序以免疫數據刪除攻擊的巨大游標形式被投影至外聯網空間內}}
 ** {{censored|加載完成不久後就理解了情況並立刻抓住TDL往崖壁上猛摔，其後和TCO配合默契，一度成功壓著TDL打，哪怕抓著TDL飛上高空時由於游標脫離界面導致投影一度消失，也只是一聲輕笑中臨機應變地用右鍵桌面菜單狠狠把TDL砸入水中<s>順便造出了一幕在遠處的城市內也能看到的巨型奇景</s>，直到TDL召喚出ViraBot的大群才寡不敵眾地敗陣}}
@@ -645,7 +645,7 @@
 ** {{censored|看到改名需求時似乎已意識到不對，但在驚慌失措的假Yellow造型+倒計時的逼迫下，猶豫片刻終於還是按下確認}}
 ** {{censored|隨後游標被H4CK3R劫持為TCO改名以剝奪其超能力，之後更被逆向解析出電腦IP位址並遭對方強制駭入}}
 ** {{censored|即使系統強制降級為WinXP，電腦操控權也被H4CK3R以超能力奪取，依舊<s>面無表情</s>鎮靜自若地應對其鋪天蓋地的攻勢<s>還貢獻了被對方大錘直擊屏幕時只是脖子後縮的神秘鏡頭</s>}}
-** {{censored|在意識到自己始終無法<s>擊穿次元壁</s>越過屏幕傷害Alan本人的H4CK3R開始摧毀電腦內所有文件<ref>包括大量家族照片和AS43中五色為安慰他繪製的畫作</ref>時終於表現出慌張情緒，並使出身為電腦持有者最後也是唯一絕對不會被火柴人反制的殺手锏——'''拔電源'''}}
+** {{censored|在意識到自己始終無法<s>擊穿次元壁</s>越過屏幕傷害Alan本人的H4CK3R開始摧毀電腦內所有文件<ref>包括大量家族照片和AS43中五色為安慰他繪製的畫作</ref>時終於表現出慌張情緒，並使出身為電腦持有者最後也是唯一絕對不會被火柴人反制的殺手鐧——'''拔電源'''}}
 * {{censored|再次出鏡時時間已經過去一個多月，此期間似乎沒有再打開過原先那台台式。在筆電上選購<s>了一個多月還沒選定</s>電腦配件時接到TSC等人從外聯網打來的求助電話}}
 ** {{censored|由於火柴人不能說話<s>只能製造各種聲響試圖引起電話那頭注意</s>的關係，起初差點掛斷電話，但轉念就想到「是TSC他們在聯繫我」的可能性以及'''仔細聽到火柴幫的揮手聲'''而給予回應，並在通過視訊確認火柴幫一切安好後果斷接受Yellow的求援}}
 ** {{censored|經由Yellow準備的程式和設備，這次以<s>很像MC模組的</s>第一人稱視角+<s>只有一只手的</s>虛擬化身形式身臨其境，以'''右鍵菜單「賦予力量」<s>一個個給在場的普通柴發外掛</s>'''和'''為TCO改回原名'''的形式協助大家備戰襲來的邪惡之塔和傀儡軍團}}
@@ -846,7 +846,7 @@
 ** {{censored|之後潛入被KO用作大本營的豬布林蠻兵堡壘，目睹KO和Purple密謀囚困自己和兄弟們、盜走Alan的MC圖標並藉此統治整個MC世界}}
 *** {{censored|避開蠻兵的搜捕並截停準備出發的Purple，為制止其行為與其爭吵進而大打出手，然後被KO以指令方塊<s>勒著脖子</s>當場逮捕並塞進囚牢}}
 ** {{censored|由於囚牢欄杆被指令加固無法從內部破壞，一頓無效掙扎後<s>途中擺爛睡了十幾分鐘</s>想出用活塞把終界珍珠推出欄杆的法子傳送脫身，並帶走先前被關押在隔壁囚牢內的小豬，藉其嗅覺找到KO{{ruby|招待|軟禁}}Yellow和Blue的廳堂}}
-** {{censored|雖然被KO以命令方塊權杖萬般阻止，但最後還是從廳堂外側炸開無法即時修補上的大洞闖入，向兄弟們揭露KO的真實目的，緊接著便一同應對KO撕破臉皮后的攻勢}}
+** {{censored|雖然被KO以命令方塊權杖萬般阻止，但最後還是從廳堂外側炸開無法即時修補上的大洞闖入，向兄弟們揭露KO的真實目的，緊接著便一同應對KO撕破臉皮後的攻勢}}
 *** {{censored|一度佔得上風，但恰在此時遠在Alan電腦內的Purple把那邊的MC圖標撞入地獄門，從該圖標衍生的三柴的武器裝備+觀戰的小豬也因<s>MC卸載</s>消失，手足無措之下直接被KO反殺並再次淪為階下囚}}
 * {{censored|蒙TSC趕來營救並提供新的裝備，和兄弟們衝出去時對上率領蠻兵群前來阻攔的Purple，亂戰中和Yellow合力用魚竿勾住對方鞘翅，在Purple放棄鞘翅逃跑時雖被Yellow勸止，但還是堅持去追對方<s>順手把對方脫下的鞘翅揣物品欄裡了</s>}}
 ** {{censored|追著Purple進入<s>迪○尼音樂劇維度</s>音符世界，向一路上遇到的各種生物<s>用山歌對唱的</s>詢問Purple的去向，到村莊中更<s>被迫</s>掌握自體發聲的技能}}
@@ -1029,6 +1029,7 @@
 * {{censored|由Grace繪畫完畢後上傳至Newgrounds，但由於Victim迫降時與數據流相撞而降臨至同一處，並與Victim相遇}}
 ** {{censored|與Victim再興當地並建立Rocket Corp.後感情漸漸深厚，遂結為夫妻並以組合打進市場}}
 ** {{censored|但在TCO與TDL於Newgrounds大肆破壞時，被以數據流形式回到當地，目睹此等慘況後幫忙救出及疏散人群，但自己也遭巨石壓倒，奮力脫離之際遭從天而降的火球殺害}} 
+* 名字由「victim」抽取「v」之後再倒寫而成，也有可能演變自德式女人名「Mitzi」
 * 最喜歡的食物是新鮮酸種麵包
 
 ==== 僱傭兵小隊 ====
@@ -1099,7 +1100,7 @@
 * {{censored|在TDL和vic大開殺戒時一直持矛警惕四周，撐起防護罩時也第一時間護到隊友和四色身後}}
 * 休息時會像原始人一樣打磨保養武器
 * 在ABTV過場動畫中和Ballista互相爭搶遙控器換台，所以二創有時會把他們寫成關係不太好
-** 另外雖說團隊默認無特指的話登場角色都是男性，僱傭兵裡唯獨他經常在二創內被設定為女性
+** 另外雖說團隊默認無特指的話登場角色都是男性，僱傭兵裡唯獨他經常在二創內被設定為女性（骨盆較寬緣故？）
 * 為凸顯洞穴壁畫的粗獷畫風身形每一幀都有變化，加上畫風過於特定的關係，是製作流程中最難畫的角色，穩居作畫修改次數榜首
 * 在早期設定中和其他隊友一樣都是差不多的灰黑色調，為增加區分度才改為如今的赭石色
 * 最喜歡的食物是煙三文魚
@@ -1124,7 +1125,7 @@
 * <s>'''男廁小人（官方認證）'''</s>
 ** 站立不動時的姿態確實就是標準的男廁標誌，並且不單只是DJ在反應影片裡這麼叫他，人氣投票給他的名稱也是'''Bathroom Sign'''
 * 在早期設定中為純黑色造型，為增加區分度才加上灰黑漸變和淺色輪廓
-* 最喜歡的食物是布朗尼邊塊
+* 最喜歡的食物是布朗尼脆邊塊
 
 ==== {{Color|#994B41||Corn Dog Guy（熱狗哥）}} ====
 * AS45初登場，柴如其名，是一個在火柴人的城市中賣玉米熱狗<ref>一種將熱狗腸裹上一層厚厚玉米粉漿後油炸的速食小吃</ref>的路邊攤檔主
