@@ -32,13 +32,13 @@
 |-
 | ✞Luck & Logic || 2015年-2018年 || 
 |-
-| ✞ReBIRTH for you || 2020年-2026年 || 卡圖主打Q版人物，不論是原創還是聯動<br>2026年7月22日宣布預定2026年10月結束營運。
+| ✞ReBIRTH for you || 2020年-2026年 || 卡圖主打Q版人物，不論是原創還是聯動<br>2026年7月22日宣布2026年10月結束營運。
 |-
 | Dream Order || 2024年- || 以日本職棒(NPB)為主題的卡片遊戲，<s>能玩的球員卡</s>
 |-
 | hololive OFFICIAL CARD GAME{{color|red||※}} || 2024年- || 以[[hololive]]為主題的卡片遊戲
 |-
-| 五等分の花嫁 カードゲーム || 2024年- || 以五等分的新娘為主題的卡片遊戲
+| ✞五等分の花嫁 カードゲーム || 2024年- || 以五等分的新娘為主題的卡片遊戲<br>2026年12月2日宣布預定2027年1月結束營運。
 |-
 | [[LoveLive! 官方卡片遊戲|LoveLive! Series Official Card Game]] || 2025年- || [https://llofficial-cardgame.com/ 2024年8月18日突然公開]的TCG<br><s>重啟版的SIC</s>
 |-
@@ -57,7 +57,7 @@
 |-
 | [[少女☆歌劇 Revue Starlight]] || 2017年- || 第三個跨媒體聯企劃，也是目前主要長期營運的企劃之一<br>主要圍繞舞台劇相關的演出
 |-
-| ✞[[From ARGONAVIS]] || 2018年-2026年 || 舊企劃名為《ARGONAVIS from BanG Dream!》，為男團版的BanG Dream! 
+| [[From ARGONAVIS]]{{color|red||※}} || 2018年-2025年 || 舊企劃名為《ARGONAVIS from BanG Dream!》，為男團版的BanG Dream! <br>2022年脫離BanG Dream!成為獨立企劃<br>2025年正式宣佈企劃無限期中止
 |-
 | [[D4DJ]]{{color|red||※}} || 2019年-2024年 || 第四個跨媒體聯企劃，也是目前主要長期營運的企劃之一<br>與《BanG Dream!》主打樂團不同，主打DJ團活動<br><s>木谷親女兒，手遊幾乎隨時都在連動、營運赤字還是出了二期動畫</s><br>2024年6月20日宣布營運轉移至Donuts
 |-
@@ -215,13 +215,13 @@
 |-
 | [[百慕達三角～多彩田園曲～]] || 2019年1月12日 || Seven Arcs Pictures || 13 || [[卡片戰鬥先導者]]衍生作，講述五名人魚少女相遇的故事
 |-
-| [[卡片戰鬥先導者overDress]] || 2021年4月3日 || rowspan="3" | Kinema Citrus<br>Gift Animation<br>STUDIOJEMI || 25 || 製作公司再次替換，播放模式也更改成一季13話的分割放送
+| [[卡片戰鬥先導者overDress]] || 2021年4月3日 || rowspan="4" | Kinema Citrus<br>Gift Animation<br>STUDIOJEMI || 25 || 製作公司再次替換，播放模式也更改成一季13話的分割放送
 |-
 | 卡片戰鬥先導者will+Dress || 2022年7月5日 || 38 || 上者的續篇，實質上算是同一部作品
 |-
 | [[卡片戰鬥先導者Divine Z]] || 2024年1月13日 || 66 || 上者的續篇(ry
 |-
-| カードファイト!! ヴァンガード ベールリフト || 2027年X月X日 || Kinema citrus ||  || 
+| カードファイト!! ヴァンガード ベールリフト || 2027年1月9日 ||  || 
 |-
 | みにヴぁん ら～じ || 2021年7月6日 || OLE || 短篇動畫 || 26 || 
 |-
