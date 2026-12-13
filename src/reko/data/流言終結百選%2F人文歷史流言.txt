@@ -3,7 +3,7 @@
 |-
 |style="text-align:center;" |這是一個<s>內容永遠都不夠的</s>詞條，歡迎有興趣的朋友加以補<s>不</s>完
 |-
-|style="text-align:center;" |<s>這是一個有關近年常見的[[瓦拉齊亞之夜|流言]]合集，如有下列內容有強烈興趣以至有新的重要觀點題出，可至[http://next.nagatoyuki.org/myth/ 流言終結板]討論</s>本條目起始目的就是減少月經文
+|style="text-align:center;" |這是一個有關近年常見的[[瓦拉齊亞之夜|流言]]合集，如有下列內容有強烈興趣以至有新的重要觀點題出，可至[http://next.nagatoyuki.org/myth/ 流言終結板]討論<s>本條目起始目的就是減少月經文</s>
 |-
 |style="text-align:center;" |'''後方標記☆的為尚無解說內容的條目，歡迎大家補完並刪除標記；標記※者表示目前無解，或是永遠無解。'''
 |}

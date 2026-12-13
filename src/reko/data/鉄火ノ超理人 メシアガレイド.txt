@@ -1,0 +1,54 @@
+{{h0|鐵火超理人Mesiaga-Lade（{{ruby|鉄火ノ超理人|てっかのちょうりにん}} メシアガレイド）}}
+
+{| class="wikitable" style="font-size:small; margin:0px auto; text-align:center;">
+|本條目內含劇透，沒看過原著<s>又不想'''（待補）'''</s>的話請不要看下去。
+|-
+|上一部：[[角醒ハンターオメガホーン]]
+|}
+
+{{Infobox
+| bodystyle = width:350px;
+| image = 
+<tabber> 
+|-|
+主視覺圖=[[檔案:Mesiaga_lade_00.jpg|300px]]
+</tabber>
+}}
+
+== 解說 ==
+* [[PROJECT R.E.D.]]系列第三作，預定2027年起播映
+** '''名字中的「{{ruby|超|ちょう}}理人」'''與'''「廚師（{{ruby|料|りょう}}理人）」'''讀音相近，<s>所以理所當然地</s>以「料理」及「[[冷兵器|刀]][[刀劍亂舞|劍]]」作主題
+*** <s>雖然看起來是想玩《[[中華一番]]》的料理界梗，不過在官方公布資訊時更多網友首先想到的是以拳腳代替餐具的《美食獵人（トリコ）》</s>
+*** <s>以廚刀作為武器的靈感但願不是來自BBC電視劇《莎士比亞重現（ShakespeaRe-Told）》的{{youtube|Ux102IOce_0|馬克白大廚}}…</s>
+<!-- === 與前作的關係 ===
+== 故事簡介 ==
+<blockquote></blockquote>
+== 登場[[角色]] ==
+=== 前作登場角色 ===
+== 用語 ==
+=== 裝備 ===
+== 音樂 ==
+=== 主題曲 ===
+== 其他媒體 ==
+=== 電影 ===
+=== 特別篇 === -->
+
+== 連結 ==
+* [[PROJECT R.E.D.]]
+** [[角醒ハンターオメガホーン]]：前作
+* <s>[[仮面ライダーカブト]]</s>
+* <s>[[中華一番]]</s> 
+* <s>[[殺人料理]]</s>
+<br>
+
+* 外部連結
+** [https://www.tv-asahi.co.jp/RED/mesiagalade/ 朝日官網]
+** [https://www.toei.co.jp/entertainment/tv/MesiagaLade/detail/index.html 東映官網] 
+<!-- ** 維基百科條目：[[wikipedia:ja: |日文]]、[[wikipedia:zh: |中文]] -->
+
+== 回應 ==
+{{pcomment|talkpage}} 
+
+== 注釋 ==
+<references />
+{{PROJECT R.E.D.}}
