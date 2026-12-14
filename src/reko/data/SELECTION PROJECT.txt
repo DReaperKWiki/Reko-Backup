@@ -318,9 +318,11 @@
 * '''爆進FiRE SESSION'''（GAPsCAPs/BD4）
 
 == 外部連結 ==
-
 * [https://pjselection.com/ 官方網站] （已關閉）
 * [https://x.com/pj_selection 官方推特]
+
+== 回應 ==
+{{pcomment|talkpage}} 
 
 == 備註 ==
 <references/>
