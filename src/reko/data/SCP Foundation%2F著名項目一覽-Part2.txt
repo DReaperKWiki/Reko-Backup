@@ -531,7 +531,7 @@
 ** 以[http://www.scp-wiki.net/the-s-c-plastics-hub S&C Plastics]等作品聞名的作者Ihp則延續了盜取團結號的歡樂熱血風格寫下[http://www.scp-wiki.net/SCP-2117 SCP-2117]（失竊的團結號），所以現在基金會有兩個團結號。
 *** <s>就連諾倫三女神之力也贏不了上層敘事，從團結變成分裂的象徵了</s>
 
-=== {{Scp|SCP-2747}} 正如其下，其上亦然 ===
+=== {{Scp|SCP-2747}} 正如其下，其上亦然/As below, so above ===
 * 一種會在各個討論平台引起「討論不存在的作品」現象的現象，作品們通常都極盡詳盡、圖文並茂，但事後詢問甚至逼問涉及的現實人物卻都不認識那些作品
 ** 分析部門於是假設世上存有一種名為「anafabula」的效應，又可以稱為「逆敘事」，它會在後續敘事中對一些關鍵產生反應並使該敘事不存在，且此效應具有穿透至多個敘事層的強度
 *** 從蒐集到的不存在作品中可以隱約得知會同時存在多個不限於以下的關鍵字：黑色、尖銳物、陰暗表述、虛實表述、數字「7」等<s>那會被幹掉的作品應該很多欸</s>
@@ -542,9 +542,10 @@
 *** {{censored|此處便是有關2747對付「5」字為尊的存在（舊版SCP-2454）的記載，並藉著效應把該事蹟徹底化作不存在的玩笑，而作中的女士形象也成為其形象之基礎}}
 ** {{censored|在「Isorropia計畫」中讓3812在其眼皮子下大搞藝術<s>人還怪好的勒，甚至因此被同好硬是搞了配對</s>}}
 ** {{censored|因同樣以「7」為據而曾經以「黑荊棘女士（the lady of black thorns）」之名用敘事層打擊封印001「深紅之王」，並以可見但無法互動的方式加固在塔樓內（SCP-5317）}}
-** {{censored|在雲國分部被Dr.wengwan（㜲婉）記載於《超然颂歌》中，是為「七角噬元神（Sevenfold Destroyers）」而以別名聞名海外}}
-* <s>{{Scp|SCP-6445|The Fourfold Destroyer}}對該名胡亂挪用名稱的強國人表示抗議</s>
-*<s>失落媒體製造者</s>
+** {{censored|在記載「呂墨非（Murphy Law/{{Scp|SCP-3143}}）」的《呂墨非的{{ruby|冷硬派冒險奇譚|<s>[[JOJO的奇妙冒險|奇妙冒險]]</s>}}（{{Scp|recovered-media-the-hard-boiled-adventures-of-murphy-law|The Hard-Boiled Adventures of Murphy Law}}）》的最後一頁（第七頁），原本應該刊登《呂墨非與內殿黑山（Murphy Law And The Black Hills Of Adytum）》的一頁卻被離奇銷毀，被認為是2747的所為}}
+** {{censored|雲國分部Dr.wengwan（㜲婉）的《超然颂歌》中也以「'''七角噬元神'''/七重毀滅者（The sevenfold Destroyer）」的別名出現}}
+*** {{censored|<s>{{Scp|SCP-6445|The Fourfold Destroyer}}就此回流的英文名表示抗議</s>}}
+* <s>失落媒體製造者</s>
 * {{censored|<s>「既然有娘化形象就不要怪我們{{ruby|敘事層面打擊|<s>產出色色作品</s>}}了！！」←非常正義地把很是變態的話語如是說著</s>}}
 
 ==={{Scp|SCP-2790}} 我是你值得擁有的烏賊/you've got a Squid in me===
