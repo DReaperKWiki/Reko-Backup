@@ -230,12 +230,17 @@
 [[檔案:Bristol META.png|x200px]]
 * 圖鑑編號：M062，艦種：驅逐，SSR。
 * 在2026年6月的META信標戰中作為解析報酬實裝。
-<!--
+
 ==={{anchor|Kersaint_META}}[[碧藍航線/登場人物一覽-自由鳶尾&維希教廷#Kersaint|凱爾聖]](META)（ケルサン(META)/Kersaint META）===
 [[檔案:Kersaint META.png|x200px]]
-* 圖鑑編號：M0XX，艦種：驅逐，SR。
+* 圖鑑編號：M067，艦種：驅逐，SR。
 * 於2026年12月至2027年1月的「世界巡游」作為報酬登場。
--->
+
+==={{anchor|Le_Terrible_META}}[[碧藍航線/登場人物一覽-自由鳶尾&維希教廷#Le_Terrible|可怖]](META)（ル・テリブル(META)/Le Terrible META）===
+[[檔案:Le_Terrible META.png|x200px]]
+* 圖鑑編號：M068，艦種：驅逐，SSR。
+* 在2026年12月的META信標戰中作為解析報酬實裝。
+
 === {{anchor|La_Galissonnière_META}}[[碧藍航線/登場人物一覽-自由鳶尾&維希教廷#La_Galissonnière|拉·加利索尼埃]](META)（クイーン・エリザベス(META)/La Galissonnière META） ===
 [[檔案:La Galissonnière META.png|x200px]]
 * 圖鑑編號：M020，艦種：重巡，SSR。
@@ -317,6 +322,11 @@
 [[檔案:Gangut META.png|x200px]]
 * 圖鑑編號：M057，艦種：戰艦，SSR。
 * 於活動「春色旅籠Online」中登場，透過限時建造或關卡打撈入手。
+
+=== {{anchor|Clemenceau_META}}[[碧藍航線/登場人物一覽-自由鳶尾&維希教廷#Gangut|克萊蒙梭]](META)（クレマンソー(META)/Clemenceau META） ===
+[[檔案:Clemenceau META.png|x200px]]
+* 圖鑑編號：M069，艦種：戰艦，SSR。
+* 於活動「私の主人公へ」中登場，透過限時建造或關卡打撈入手。
 
 ==={{anchor|Elbe_META}}[[碧藍航線/登場人物一覽-鐵血#Elbe|易北]](META)（エルベ(META)/Elbe META）===
 [[檔案:Elbe META.png|x200px]]
@@ -429,6 +439,11 @@
 ==={{anchor|Akagi_META}}[[碧藍航線/登場人物一覽-重櫻#Akagi|赤城]](META)（あかぎ(META)/Akagi META）===
 [[檔案:Akagi META.png|x200px]]
 * 於活動「絳染む丹華の詠歌」劇情中初次登場。
+
+==={{anchor|Z46_META}}[[碧藍航線/登場人物一覽-鐵血#Z46|Z46]](META)（Z46 META）===
+[[檔案:Z46 META.png|x200px]]
+* 於活動「私の主人公へ」劇情中初次登場。
+
 <!--
 ==={{anchor|Soobrazitelny_META}}[[碧藍航線/登場人物一覽-北方聯合#Soobrazitelny|靈敏]](META)（ソオブラジーテリヌイ(META)/Soobrazitelny META）===
 [[檔案:Soobrazitelny META.png|x200px]]
