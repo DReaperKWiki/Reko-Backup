@@ -157,6 +157,18 @@
 |-
 ! width="80px" | 12月22日
 | Youtube頻道訂閱數突破90萬人。
+|}
+
+=== 2026年 ===
+{| class="wikitable" style="width:90%; margin:auto" align="center"
+! width="80px" | 7月18日
+| 發表新服裝
+|-
+! width="80px" | 7月19日
+| 成立音樂品牌企劃「The Wildcard Club」
+|-
+! width="80px" | 12月20日
+| 舉行WrestleTuber 2026企劃。
 <!---
 
 

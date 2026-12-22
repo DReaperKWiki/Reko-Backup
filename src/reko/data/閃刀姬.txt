@@ -51,7 +51,7 @@
 * 從小規模遭遇戰到大兵團作戰，各種各樣的戰鬥在紛爭區域的各地各處反覆地上演著。 「蕾伊」在接到了戰鬥開始的報告後，通過使用專門研發的軍用機「海格力士底座」上搭載著的「閃刀機」開啟了軍事行動「閃略」。
 ** 漸漸地，敵國也秘密開發出了新的「閃刀姬」——「羅潔」。
 * 蕾伊對和自己境遇相同的少女的出現而感到困惑，但是羅潔卻無視她這樣的反應，裝備上了超越一般規格的巨型強化兵器「希格」。
-** 在這壓倒性的力量面前，「零衣」陷入了無法逃脫的絕境。在激戰中，蕾伊通過「閃刀」感受到藏在羅潔心靈深處的慟哭之情，於是使用最後的力量解除了「篝火」的安全限制……
+** 在這壓倒性的力量面前，「蕾伊」陷入了無法逃脫的絕境。在激戰中，蕾伊通過「閃刀」感受到藏在羅潔心靈深處的慟哭之情，於是使用最後的力量解除了「篝火」的安全限制……
 * 她手中的赤紅之劍究竟能否斬斷那已然歪斜的命運絲線呢？
 ----- 以下為《VBEX 2026》的補充
 * 為了國家而互相交鋒的少女——蕾伊與羅潔，被賦予'''「唯有她們能使用的特殊力量」'''。
@@ -91,11 +91,11 @@
 | image = 
 <tabber> 
 |-| 
-初版卡圖=[[檔案:Sky Striker Ace - Raye.png|250px]]
+初版卡圖=[[檔案:Sky Striker Ace - Raye.png|250px|right]]
 |-| 
-漫畫畫風卡圖=[[File:Sky Striker Ace - Raye 2nd HD.png|250px]]
+漫畫畫風卡圖=[[File:Sky Striker Ace - Raye 2nd HD.png|250px|right]]
 |-| 
-QCAC卡圖=[[檔案:Sky Striker Ace - Raye (3rd).jpg|250px]]
+QCAC卡圖=[[檔案:Sky Striker Ace - Raye (3rd).jpg|250px|right]]
 </tabber>
 }}
 * 本家核心之一，目前大部分所有連接怪獸都是以她為基礎的武裝型態，自身擁有二速直接特召【閃刀姬】連接怪獸的能力（除了《希格》），配合本家卡可以打出特殊的Combo。
@@ -108,6 +108,9 @@ QCAC卡圖=[[檔案:Sky Striker Ace - Raye (3rd).jpg|250px]]
 * <s>與[[遊☆戯☆王 ARC-V|某部遊戲王動畫]]的[[柊柚子#赤馬蕾|同名角色]]絕無任何關係。</s>
 
 * 於Premium Pack 2023中收錄漫畫《OCG STORIES》畫風的異畫版卡圖；2025年的QCAC中又收錄第三版卡圖形象（為異畫《增援》中的蕾伊單人形象），並很快就在同年的Master Duel中實裝。
+
+* 名字是取自「A6M 零式戰鬥機」。
+
 ==== 卡片資訊  ====
 * 效果怪獸<br>闇屬性／戰士族／等級4／攻擊力1500／守備力1500
 * 效果：「閃刀姬—蕾伊」的①②的效果每回合各只能使用1次。
@@ -121,9 +124,9 @@ QCAC卡圖=[[檔案:Sky Striker Ace - Raye (3rd).jpg|250px]]
 | image = 
 <tabber> 
 |-| 
-初版卡圖=[[檔案:Sky Striker Ace - Roze.png|250px]]
+初版卡圖=[[檔案:Sky Striker Ace - Roze.png|250px|right]]
 |-| 
-漫畫畫風卡圖=[[檔案:Sky_Striker_Ace_-_Roze_2nd.png|250px]]
+漫畫畫風卡圖=[[檔案:Sky_Striker_Ace_-_Roze_2nd.png|250px|right]]
 </tabber>
 }}
 
@@ -133,6 +136,9 @@ QCAC卡圖=[[檔案:Sky Striker Ace - Raye (3rd).jpg|250px]]
 ** 名字實際上是日文Zero（ゼロ）的倒轉，對應蕾伊的名字是零，她則是相反對立的存在。
 ** <s>自登場後憑藉軍裝+白毛+雙馬尾的形象獲得大量人氣，又因為與蕾伊相愛相殺的關係在喜歡百合的玩家間呼聲很高。</s>
 * 於Premium Pack 2024中收錄漫畫《OCG STORIES‎‎》畫風的異畫版卡圖。
+
+* 名字是也取自「零式戰鬥機」，同時也包含了法語的「玫瑰（rosé）」。
+** 結合其出身是敵國對蕾伊的複製，具體原型是被美國擄獲的「[[艦隊Collection/登場敵艦一覽#北方棲姬|古賀零式]]」。
 ==== 卡片資訊  ====
 * 效果怪獸<br>光屬性／戰士族／等級4／攻擊力1500／守備力1500
 * 效果：「閃刀姬-羅潔」的①②的效果每回合各只能使用1次。
@@ -147,6 +153,7 @@ QCAC卡圖=[[檔案:Sky Striker Ace - Raye (3rd).jpg|250px]]
 ** 看得出來是希望玩家用【閃刀姬】本家怪獸將其擊破<s>以救出老婆羅潔</s>。
 
 * 造型上有些許希格的影子，但在Master Duel的動畫中證實為羅潔所在國家製造的量產機，於希格被擊破以後集體出動以圍剿蕾伊與羅潔。
+* 名字是取自盟軍對「A6M3 零式艦戰三二型」的代號「Hamp」。
 ==== 卡片資訊  ====
 * 效果怪獸<br>闇屬性／機械族／等級8／攻擊力2500／守備力2500
 ** 規則上，這張卡也視為「閃刀」卡牌。
@@ -239,6 +246,7 @@ QCAC卡圖=[[檔案:Sky Striker Ace - Raye (3rd).jpg|250px]]
 {{-}}
 
 === 閃刀機—艾迪爾軍刀（{{ruby|閃刀機|せんどうき}}ーアディルセイバー） ===
+[[檔案:Sky_Striker_Mecha_-_Adil_Saber.png|250px|right]]
 * 收錄於26PP，出自《[[遊☆戯☆王 OCG STORIES|OCG STORIES]]》漫畫閃刀姬篇中登場的艾露隆與派隆，在統合意識後成為的戰鬥機器人「艾迪爾軍刀」。
 
 * 效果而言專門強化【閃刀】怪獸攻擊力的輔助向怪獸<s>，也就是強化版《艾露隆》</s>。
@@ -292,9 +300,9 @@ QCAC卡圖=[[檔案:Sky Striker Ace - Raye (3rd).jpg|250px]]
 | image = 
 <tabber> 
 |-| 
-卡圖1=[[檔案:Sky Striker Ace - Kagari.jpg|250px]]
+卡圖1=[[檔案:Sky Striker Ace - Kagari.jpg|250px]right]]
 |-| 
-卡圖2=[[檔案:Sky Striker Ace - Kagari 2nd.png|250px]]
+卡圖2=[[檔案:Sky Striker Ace - Kagari 2nd.png|250px|right]]
 </tabber>
 }}
 * 蕾伊的炎屬性武裝，通稱為火刀，專屬閃刀術式是「後燃器（アフターバーナー）」{{ref|根據配套魔法卡得知|group1}}。
@@ -323,9 +331,9 @@ QCAC卡圖=[[檔案:Sky Striker Ace - Raye (3rd).jpg|250px]]
 | image = 
 <tabber> 
 |-| 
-卡圖1=[[檔案:Sky Striker Ace - Shizuku.png|250px]]
+卡圖1=[[檔案:Sky Striker Ace - Shizuku.png|250px|right]]
 |-| 
-卡圖2=[[檔案:Sky Striker Ace - Shizuku 2nd.jpg|250px]]
+卡圖2=[[檔案:Sky Striker Ace - Shizuku 2nd.jpg|250px|right]]
 </tabber>
 }}
 * 蕾伊的水屬性武裝，通稱為水刀/水閃，專屬必殺技是「干擾波（ジャミングウェーブ）」{{ref||group1}}。
@@ -357,9 +365,9 @@ QCAC卡圖=[[檔案:Sky Striker Ace - Raye (3rd).jpg|250px]]
 | image = 
 <tabber> 
 |-| 
-卡圖1=[[檔案:Sky Striker Ace - Hayate.jpg|250px]]
+卡圖1=[[檔案:Sky Striker Ace - Hayate.jpg|250px|right]]
 |-| 
-卡圖2=[[檔案:Sky Striker Ace - Hayate (2nd).jpg|250px]]
+卡圖2=[[檔案:Sky Striker Ace - Hayate (2nd).jpg|250px|right]]
 </tabber>
 }}
 
@@ -407,7 +415,7 @@ QCAC卡圖=[[檔案:Sky Striker Ace - Raye (3rd).jpg|250px]]
 * 在故事背景中象徵著羅潔所在國家對兵器力量的追求，使用這個機甲即便是犧牲己方的戰力也毫不留情的方針。
 ** 在漫畫《OCG STORIES》以及Master Duel的動畫中展示的希格體型都十分巨大，有著足以毀滅一座城市的力量。
 
-* 名字是取自數學符號中的「∑（Sigma）」。
+* 名字是取自數學符號中的「∑（Sigma）」及盟軍對零式戰鬥機的代號「Zeke」。
 
 * 《[[Master Duel]]》在2025年也為希格製作了登場動畫，而算上《希格》，本家已經有5個怪獸登場動畫+3個魔法卡效果動畫。
 ==== 卡片資訊  ====
@@ -566,11 +574,11 @@ QCAC卡圖=[[檔案:Sky Striker Ace - Raye (3rd).jpg|250px]]
 | image = 
 <tabber> 
 |-| 
-卡圖1=[[檔案:Sky Striker Mobilize - Engage!.png|250px]]
+卡圖1=[[檔案:Sky Striker Mobilize - Engage!.png|250px|right]]
 |-| 
-卡圖2=[[檔案:Sky Striker Mobilize Engage! 2nd.png|250px]]
+卡圖2=[[檔案:Sky Striker Mobilize Engage! 2nd.png|250px|right]]
 |-| 
-LOCH=[[檔案:Sky Striker Mobilize - Engage!(LOCH).jpg|250px]]
+LOCH=[[檔案:Sky Striker Mobilize - Engage!(LOCH).jpg|250px|right]]
 </tabber>
 }}
 
@@ -639,6 +647,7 @@ LOCH=[[檔案:Sky Striker Mobilize - Engage!(LOCH).jpg|250px]]
 * 因為可以跟《閃刀起動》、《篝火》配合做出LINK-2，所以目前同樣被限1。
 ** MD中這張卡則被放寬為無限制卡，未知是否會在OCG中跟進。
 *** MD在2025年12月底宣布將此卡再度限一，可能是因為【闇咪】即將登陸MD的緣故。
+* 卡名是取自「F/A-18 大黃蜂戰鬥攻擊機」。
 ==== 卡片資訊  ====
 * 速攻魔法
 * 效果：
@@ -651,6 +660,7 @@ LOCH=[[檔案:Sky Striker Mobilize - Engage!(LOCH).jpg|250px]]
 ** 通常是為了干擾對方發動怪獸效果的動作，在自己的回合也可以抓對手的怪獸來作為《希格》的素材不用還給對手。
 ** <s>由於本家有太多卡可以快速將此卡上手，目前被限2。</s>2022年10月表被放三，已解除限制。
 * DDS2的卡盒套裝中收錄了這張卡的異圖（+超框）版本，為本家第2張有異圖的魔法卡。
+* 卡名是取自「P-61 黑寡婦夜間戰鬥機」。
 ==== 卡片資訊  ====
 * 速攻魔法
 * 效果：
@@ -663,6 +673,7 @@ LOCH=[[檔案:Sky Striker Mobilize - Engage!(LOCH).jpg|250px]]
 ** 由於不具備賺卡或干擾能力，也不能保證先攻護航，結果而言【閃刀姬】本家如今并不會携帶這張卡，反而是其他牌組會投入。
 
 * 卡圖中蕾伊引爆了某樣東西，一般認為是擊破了羅潔的外裝甲，才有了上面的一幕。
+* 卡名是取自「F-15 鷹式戰鬥機」。
 ==== 卡片資訊  ====
 * 速攻魔法
 * 效果：
@@ -673,6 +684,7 @@ LOCH=[[檔案:Sky Striker Mobilize - Engage!(LOCH).jpg|250px]]
 [[檔案:Sky Striker Mecha - Shark Cannon.jpg|250px|right]]
 * 可以將對方墓地的怪獸除外<s>刨墳</s>，追加效果是可以直接特殊召喚到自己的場上，既能干擾對方利用墓地資源，也可以利用拉上來的怪獸作為素材展開。
 ** 在不能除外的場合<ref>如《王宮的鐵壁》或《聖遺物-朗基努斯》的效果期間</ref>，只要墓地有三張以上魔法卡仍能發動，此時強制使用追加效果。
+* 卡名是取自「F-20 虎鯊戰鬥機」。
 ==== 卡片資訊  ====
 * 速攻魔法
 * 效果：
@@ -682,7 +694,7 @@ LOCH=[[檔案:Sky Striker Mobilize - Engage!(LOCH).jpg|250px]]
 === 閃刀機構—海格力士底座（{{ruby|閃刀機構|せんとうきこう}}－ハーキュリーベース）  ===
 [[檔案:Sky Striker Mecharmory - Hercules Base.png|250px|right]]
 * 本家裝備魔法，能提供連擊效果也能在破壞怪獸後抽1張<s>，但最常見的用處是為了</s>將此卡送墓可以回收【閃刀姬】連接怪獸<s>，前兩個效果反而成了隱藏效果</s>。
-* 「ハーキュリーベース／Hercules」源自希臘神話中的大力神海格力士（Heracles）。
+* 卡名是取自「C-130大力神（[[Hēraklēs_(Fate)|Heracles]]）運輸機」。
 ==== 卡片資訊  ====
 * 裝備魔法
 * 效果：自己的主要怪獸區域沒有怪獸的場合才能發動這張卡。
@@ -691,7 +703,7 @@ LOCH=[[檔案:Sky Striker Mobilize - Engage!(LOCH).jpg|250px]]
 *# 場上的這張卡被卡牌效果送去墓地的場合，以「閃刀機構 海格力士底座」以外的自己墓地裡1～3張「閃刀」卡牌為對象才能發動。令那些卡牌返回牌組。
 {{-}}
 
-=== 閃刀機—多用途戰機（{{ruby|閃刀機関|せんとうきかん}}－マルチロール）  ===
+=== 閃刀機關—多用途戰機（{{ruby|閃刀機関|せんとうきかん}}－マルチロール）  ===
 [[檔案:Sky Striker Mecha Modules - Multirole.png|250px|right]]
 * <s>又被稱作「跳樓機」，是因為</s>卡圖描繪出蕾伊從上空跳下，穿過面板著裝。
 * 可以將場上1卡送墓，以保證自己回合中發動魔法卡的時候對手不能連鎖開效果，同時也是【閃刀】本家魔法的重要回收手段，任一方的結束階段都能根據本回合使用的【閃刀】魔法卡數量將墓地的【閃刀】魔法卡抓回場上（離場時會被除外）。
@@ -699,6 +711,7 @@ LOCH=[[檔案:Sky Striker Mobilize - Engage!(LOCH).jpg|250px]]
 * 通常會跟水刀的效果配合，不但可以抓墓地也變相把牌組中的【閃刀】魔法卡一起放置場上。
 ** 不過在《Master Duel》中變成結束階段最先處理的效果，上面的Combo不知為何變得無法實現。
 *** 直到2022年11月官方才修正遊戲令到此Combo可以在《Master Duel》中實現，官方也特別註明修正後玩家可以使用這Combo。
+* 卡名出自「多用途作戰飛機（multirole combat aircraft／MRCA）」。
 ==== 卡片資訊  ====
 * 永續魔法
 * 效果：
