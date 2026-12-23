@@ -300,7 +300,7 @@ QCAC卡圖=[[檔案:Sky Striker Ace - Raye (3rd).jpg|250px|right]]
 | image = 
 <tabber> 
 |-| 
-卡圖1=[[檔案:Sky Striker Ace - Kagari.jpg|250px]right]]
+卡圖1=[[檔案:Sky Striker Ace - Kagari.jpg|250px|right]]
 |-| 
 卡圖2=[[檔案:Sky Striker Ace - Kagari 2nd.png|250px|right]]
 </tabber>
