@@ -531,6 +531,7 @@ Ruler、Avenger、Aler Ego<br>
 
 
 {| class="wikitable sortable" style="margin:auto;"
+|+
 |-
 ! scope="col" |
 ! scope="col" | 章節名/副標題
@@ -544,13 +545,15 @@ Ruler、Avenger、Aler Ego<br>
 | {{censored|奈須蘑菇？}}
 |
 |-
-! rowspan="4"| 命運三女神編 <br>運命の三女神編
-! colspan="4"| 命運操控者訴說 衪們願不再受限制{{ref|運命の操り手は語った。 彼らに制限はないように と}}
+! rowspan="5" | 命運三女神編 <br>運命の三女神編
+! colspan="4" | 命運操控者訴說 衪們願不再受限制{{ref|運命の操り手は語った。 彼らに制限はないように と}}
 |-
 | [[鄉愁永巡刻盤 過去．迦勒底]]
 | 郷愁永巡刻盤 パスト･カルデア
 | {{censored|櫻井光？}}
 | {{youtube|OMrBD64d3pA|PV}}<br>主題曲：命を選べるか<br>主唱：Nona*<br>旁白CV：羊宮妃那（[[Urðr (Fate)|烏爾德]]）
+|-
+! colspan="4" |元旦閑話
 |}
 
 == Fate/Grand Order Arcade ==
